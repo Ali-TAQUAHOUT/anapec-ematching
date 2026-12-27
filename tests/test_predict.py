@@ -20,7 +20,7 @@ def pair(**seeker) -> dict:
 
 
 def test_home(client):
-    assert client.get("/").json()["docs"] == "/faux"
+    assert client.get("/").json()["docs"] == "/docs"
 
 
 def test_predict_strong_and_weak(client):
