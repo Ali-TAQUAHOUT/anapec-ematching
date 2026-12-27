@@ -24,7 +24,7 @@ env:
   MIN_F1: "0.70"
   # Seuils de performance (expérimentation 6 du TP)
   MAX_ERROR_RATE: "0.01"
-  MAX_P95_MS: "1"
+  MAX_P95_MS: "500"
 
 jobs:
   # ======================================

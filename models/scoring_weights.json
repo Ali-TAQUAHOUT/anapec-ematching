@@ -9,7 +9,7 @@
  "threshold": 0.82,
  "model_version": "scorer-v1",
  "source": "défaut",
- "mlflow_run_id": "2ea526a8056a4aba9ef6be3c7e0310bd",
+ "mlflow_run_id": "7bfa2c36b409479496729b9cff3c4db9",
  "ndcg_val": 0.6962,
  "ndcg_test": 0.7579,
  "f1_macro_test": 0.7571,
