@@ -1,0 +1,77 @@
+{
+  "offer": {
+    "id": "O001",
+    "metier": "Développeur web",
+    "min_education_level": 0,
+    "min_experience_years": 1,
+    "region": "Tanger-Tétouan-Al Hoceïma",
+    "remote_ok": true,
+    "requirements": [
+      {
+        "min_level": 3,
+        "required": false,
+        "skill": "JavaScript",
+        "weight": 5
+      },
+      {
+        "min_level": 2,
+        "required": true,
+        "skill": "Git",
+        "weight": 4
+      },
+      {
+        "min_level": 2,
+        "required": false,
+        "skill": "React",
+        "weight": 5
+      },
+      {
+        "min_level": 2,
+        "required": false,
+        "skill": "HTML/CSS",
+        "weight": 3
+      },
+      {
+        "min_level": 2,
+        "required": false,
+        "skill": "PostgreSQL",
+        "weight": 2
+      }
+    ],
+    "title": "Développeur web (poste 1)"
+  },
+  "seeker": {
+    "education_level": 3,
+    "experience_years": 5.5,
+    "id": "S0001",
+    "metier": "Développeur web",
+    "mobile": true,
+    "region": "Souss-Massa",
+    "skills": [
+      {
+        "level": 3,
+        "name": "JavaScript"
+      },
+      {
+        "level": 3,
+        "name": "react.js"
+      },
+      {
+        "level": 2,
+        "name": "REST API"
+      },
+      {
+        "level": 3,
+        "name": "Git"
+      },
+      {
+        "level": 2,
+        "name": "TypeScript"
+      },
+      {
+        "level": 2,
+        "name": "Séries temporelles"
+      }
+    ]
+  }
+}

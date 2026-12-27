@@ -1,0 +1,94 @@
+# taxonomy_version: 2026.11.1
+# canonical<TAB>category<TAB>synonymes (séparés par ;) — alias de <=3 caractères : sensibles à la casse
+Python	langage	python3;py3
+Java	langage	java se;java ee;jee;j2ee
+JavaScript	langage	js;ecmascript;es6
+TypeScript	langage	ts
+C++	langage	cpp
+C#	langage	csharp;c sharp;.net;dotnet
+PHP	langage	php7;php8
+SQL	langage	t-sql;pl/sql;requêtes sql
+R	langage	langage r;r language;r programming
+Go	langage	golang;langage go
+Kotlin	langage
+Scala	langage
+Bash	langage	shell scripting;scripts shell
+HTML/CSS	web	html;css;html5;css3
+React	web	reactjs;react.js;react js
+Angular	web	angularjs;angular.js
+Vue.js	web	vuejs;vue js
+Node.js	web	nodejs;node js;express.js
+Django	web
+Flask	web
+FastAPI	web	fast api
+Spring Boot	web	springboot;spring framework
+Laravel	web
+REST API	web	api rest;restful;api restful;services rest;web services
+GraphQL	web
+PostgreSQL	données	postgres;postgresql;psql
+MySQL	données	mariadb
+MongoDB	données	mongo;nosql
+Redis	données
+Elasticsearch	données	elastic search;opensearch
+pandas	données	dataframes
+NumPy	données	numpy
+Apache Spark	données	spark;pyspark
+Hadoop	données
+Apache Airflow	données	airflow
+Apache Kafka	données	kafka
+ETL	données	extract transform load;pipelines de données;data pipelines;pipelines etl
+Power BI	données	powerbi;power bi desktop
+Tableau	données	tableau software;tableau desktop
+Data Warehouse	données	entrepôt de données;entrepôts de données;datawarehouse;data warehousing
+Machine Learning	ia	apprentissage automatique;apprentissage statistique;ML;modèles prédictifs
+Deep Learning	ia	apprentissage profond;réseaux de neurones;neural networks;réseaux neuronaux
+NLP	ia	traitement automatique du langage naturel;traitement du langage naturel;natural language processing;TAL;traitement automatique des langues
+Computer Vision	ia	vision par ordinateur;vision artificielle;traitement d'images;image processing
+PyTorch	ia	torch
+TensorFlow	ia	keras
+scikit-learn	ia	sklearn;scikit learn
+Transformers	ia	hugging face;huggingface;bert;modèles transformers
+LLM	ia	large language model;large language models;grand modèle de langage;grands modèles de langage;modèles de langage;LLMs
+RAG	ia	retrieval augmented generation;retrieval-augmented generation;génération augmentée par récupération
+spaCy	ia
+OCR	ia	reconnaissance optique de caractères;reconnaissance de caractères;tesseract;paddleocr
+MLOps	ia	mlflow;déploiement de modèles;model deployment
+Statistiques	ia	statistics;analyse statistique;statistiques descriptives;statistique inférentielle
+Séries temporelles	ia	time series;forecasting
+XGBoost	ia	gradient boosting;lightgbm
+Docker	devops	conteneurisation;conteneurs;containers;docker compose
+Kubernetes	devops	k8s;helm
+Git	devops	github;gitlab;gestion de versions;version control;bitbucket
+CI/CD	devops	intégration continue;déploiement continu;github actions;jenkins;gitlab ci
+Linux	devops	ubuntu;debian;administration linux;unix
+AWS	cloud	amazon web services;ec2;s3
+Azure	cloud	microsoft azure
+Google Cloud	cloud	gcp;google cloud platform
+Terraform	devops	infrastructure as code;iac
+Ansible	devops
+n8n	devops	automatisation de workflows;workflow automation;zapier
+Nginx	devops	reverse proxy
+Flutter	mobile	dart
+React Native	mobile
+Android	mobile	android studio
+iOS	mobile	swift;swiftui
+Cybersécurité	sécurité	cybersecurity;sécurité informatique;sécurité des systèmes d'information;ssi
+Tests d'intrusion	sécurité	pentest;penetration testing;pentesting;ethical hacking
+OWASP	sécurité	owasp top 10
+SIEM	sécurité	splunk;supervision de la sécurité
+Tests unitaires	qualité	unit testing;pytest;junit;tests automatisés;automated testing
+Selenium	qualité	cypress;tests end-to-end;tests e2e
+Agile	méthodes	scrum;kanban;méthodes agiles
+UML	méthodes	modélisation uml;merise
+Gestion de projet	méthodes	project management;pilotage de projet
+Excel	bureautique	microsoft excel;tableaux croisés dynamiques;vba
+SAP	gestion	erp;sap erp
+Comptabilité	gestion	accounting;comptabilité générale;comptabilité analytique
+Marketing digital	marketing	digital marketing;marketing en ligne;webmarketing
+SEO	marketing	référencement naturel;search engine optimization;référencement
+Google Analytics	marketing	web analytics
+Gestion de la paie	rh	payroll;paie
+Recrutement	rh	talent acquisition;sourcing
+Communication	soft	communication orale;communication écrite
+Travail en équipe	soft	teamwork;esprit d'équipe
+Leadership	soft	management d'équipe;encadrement d'équipe;team lead

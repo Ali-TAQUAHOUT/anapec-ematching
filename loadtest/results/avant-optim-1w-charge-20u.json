@@ -1,0 +1,12 @@
+{
+ "label": "1w-charge-20u",
+ "users": 20,
+ "duration_s": 20.2,
+ "requests": 2596,
+ "throughput_rps": 128.8,
+ "avg_ms": 42.8,
+ "p50_ms": 31.0,
+ "p95_ms": 118.5,
+ "p99_ms": 175.7,
+ "error_rate_pct": 0.0
+}

@@ -1,0 +1,86 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "anapec-ematching"
+version = "0.1.0"
+description = "Prototype e-matching ANAPEC : rapprochement explicable offres / chercheurs d'emploi"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.115,<1",
+    "uvicorn[standard]>=0.30",
+    "pydantic>=2.7,<3",
+    "numpy>=1.26",
+    "prometheus-client>=0.20",
+    "prometheus-fastapi-instrumentator>=7",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8",
+    "pytest-cov>=5",
+    "httpx>=0.27",
+    "ruff>=0.6",
+    "black>=24",
+    "mlflow>=3",
+    "scikit-learn>=1.4",
+    "pre-commit>=3.7",
+    "pyyaml>=6",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+ematching = ["data/*.tsv"]
+
+# --------------------------------------------------------------------------
+# Qualité du code : black formate, ruff vérifie (voir .pre-commit-config.yaml)
+# --------------------------------------------------------------------------
+[tool.black]
+line-length = 88
+target-version = ["py311"]
+
+[tool.ruff]
+line-length = 88
+target-version = "py311"
+src = ["src", "tests", "scripts", "loadtest", "performance"]
+
+[tool.ruff.lint]
+select = [
+    "E",   # pycodestyle (erreurs)
+    "W",   # pycodestyle (avertissements)
+    "F",   # pyflakes
+    "I",   # tri des imports
+    "B",   # bugbear : bugs probables
+    "UP",  # modernisation de la syntaxe
+    "N",   # conventions de nommage
+    "S",   # bandit : sécurité
+    "C4",  # compréhensions
+    "SIM", # simplifications
+    "PT",  # bonnes pratiques pytest
+]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S101", "S105", "S106"]  # assert et clés factices autorisés
+"scripts/*" = ["S311"]                # random déterministe : jeu de données
+"loadtest/*" = ["S311"]               # random : choix des requêtes, pas de sécurité
+
+# --------------------------------------------------------------------------
+# Tests et couverture
+# --------------------------------------------------------------------------
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "scripts", "performance"]
+addopts = "-q --cov=ematching --cov-report=term-missing --cov-report=xml --cov-fail-under=85"
+filterwarnings = ["ignore::DeprecationWarning"]
+
+[tool.coverage.run]
+source = ["src/ematching"]
+branch = true
+relative_files = true
+
+[tool.coverage.report]
+exclude_lines = ["pragma: no cover", "if __name__ == .__main__.:"]

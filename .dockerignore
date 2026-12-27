@@ -1,0 +1,16 @@
+.git
+.github
+.venv
+__pycache__
+*.pyc
+var
+mlruns
+mlflow.db
+htmlcov
+.coverage
+coverage.xml
+.pytest_cache
+.ruff_cache
+loadtest
+tests
+docs

@@ -1,0 +1,1666 @@
+[
+ {
+  "id": "O001",
+  "metier": "Développeur web",
+  "min_education_level": 0,
+  "min_experience_years": 1,
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "remote_ok": true,
+  "requirements": [
+   {
+    "min_level": 3,
+    "required": false,
+    "skill": "JavaScript",
+    "weight": 5
+   },
+   {
+    "min_level": 2,
+    "required": true,
+    "skill": "Git",
+    "weight": 4
+   },
+   {
+    "min_level": 2,
+    "required": false,
+    "skill": "React",
+    "weight": 5
+   },
+   {
+    "min_level": 2,
+    "required": false,
+    "skill": "HTML/CSS",
+    "weight": 3
+   },
+   {
+    "min_level": 2,
+    "required": false,
+    "skill": "PostgreSQL",
+    "weight": 2
+   }
+  ],
+  "title": "Développeur web (poste 1)"
+ },
+ {
+  "id": "O002",
+  "metier": "Data scientist",
+  "min_education_level": 4,
+  "min_experience_years": 0,
+  "region": "Fès-Meknès",
+  "remote_ok": false,
+  "requirements": [
+   {
+    "min_level": 3,
+    "required": false,
+    "skill": "pandas",
+    "weight": 3
+   },
+   {
+    "min_level": 3,
+    "required": false,
+    "skill": "Machine Learning",
+    "weight": 3
+   },
+   {
+    "min_level": 4,
+    "required": false,
+    "skill": "scikit-learn",
+    "weight": 3
+   },
+   {
+    "min_level": 3,
+    "required": false,
+    "skill": "SQL",
+    "weight": 3
+   }
+  ],
+  "title": "Data scientist (poste 2)"
+ },
+ {
+  "id": "O003",
+  "metier": "Ingénieur DevOps",
+  "min_education_level": 0,
+  "min_experience_years": 5,
+  "region": "Marrakech-Safi",
+  "remote_ok": false,
+  "requirements": [
+   {
+    "min_level": 3,
+    "required": false,
+    "skill": "Kubernetes",
+    "weight": 3
+   },
+   {
+    "min_level": 2,
+    "required": false,
+    "skill": "Docker",
+    "weight": 3
+   },
+   {
+    "min_level": 3,
+    "required": false,
+    "skill": "Git",
+    "weight": 4
+   },
+   {
+    "min_level": 3,
+    "required": true,
+    "skill": "Terraform",
+    "weight": 5
+   }
+  ],
+  "title": "Ingénieur DevOps (poste 3)"
+ },
+ {
+  "id": "O004",
+  "metier": "Chargé de marketing digital",
+  "min_education_level": 4,
+  "min_experience_years": 0,
+  "region": "Marrakech-Safi",
+  "remote_ok": false,
+  "requirements": [
+   {
+    "min_level": 4,
+    "required": true,
+    "skill": "SEO",
+    "weight": 5
+   },
+   {
+    "min_level": 4,
+    "required": false,
+    "skill": "Communication",
+    "weight": 3
+   },
+   {
+    "min_level": 2,
+    "required": false,
+    "skill": "Google Analytics",
+    "weight": 3
+   },
+   {
+    "min_level": 4,
+    "required": false,
+    "skill": "Marketing digital",
+    "weight": 3
+   },
+   {
+    "min_level": 4,
+    "required": false,
+    "skill": "Power BI",
+    "weight": 1
+   }
+  ],
+  "title": "Chargé de marketing digital (poste 4)"
+ },
+ {
+  "id": "O005",
+  "metier": "Comptable",
+  "min_education_level": 2,
+  "min_experience_years": 2,
+  "region": "Marrakech-Safi",
+  "remote_ok": false,
+  "requirements": [
+   {
+    "min_level": 4,
+    "required": true,
+    "skill": "Excel",
+    "weight": 5
+   },
+   {
+    "min_level": 3,
+    "required": false,
+    "skill": "Comptabilité",
+    "weight": 5
+   },
+   {
+    "min_level": 4,
+    "required": true,
+    "skill": "Gestion de la paie",
+    "weight": 5
+   }
+  ],
+  "title": "Comptable (poste 5)"
+ },
+ {
+  "id": "O006",
+  "metier": "Chargé de recrutement",
+  "min_education_level": 4,
+  "min_experience_years": 5,
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "remote_ok": false,
+  "requirements": [
+   {
+    "min_level": 2,
+    "required": false,
+    "skill": "Recrutement",
+    "weight": 3
+   },
+   {
+    "min_level": 4,
+    "required": false,
+    "skill": "Communication",
+    "weight": 3
+   },
+   {
+    "min_level": 2,
+    "required": false,
+    "skill": "Gestion de la paie",
+    "weight": 3
+   },
+   {
+    "min_level": 3,
+    "required": false,
+    "skill": "Leadership",
+    "weight": 1
+   },
+   {
+    "min_level": 2,
+    "required": false,
+    "skill": "Gestion de projet",
+    "weight": 2
+   }
+  ],
+  "title": "Chargé de recrutement (poste 6)"
+ },
+ {
+  "id": "O007",
+  "metier": "Développeur web",
+  "min_education_level": 4,
+  "min_experience_years": 3,
+  "region": "Souss-Massa",
+  "remote_ok": true,
+  "requirements": [
+   {
+    "min_level": 4,
+    "required": true,
+    "skill": "SQL",
+    "weight": 4
+   },
+   {
+    "min_level": 2,
+    "required": false,
+    "skill": "Git",
+    "weight": 4
+   },
+   {
+    "min_level": 4,
+    "required": false,
+    "skill": "REST API",
+    "weight": 5
+   },
+   {
+    "min_level": 2,
+    "required": true,
+    "skill": "React",
+    "weight": 4
+   }
+  ],
+  "title": "Développeur web (poste 7)"
+ },
+ {
+  "id": "O008",
+  "metier": "Data scientist",
+  "min_education_level": 2,
+  "min_experience_years": 2,
+  "region": "Marrakech-Safi",
+  "remote_ok": false,
+  "requirements": [
+   {
+    "min_level": 4,
+    "required": false,
+    "skill": "Machine Learning",
+    "weight": 3
+   },
+   {
+    "min_level": 2,
+    "required": false,
+    "skill": "pandas",
+    "weight": 3
+   },
+   {
+    "min_level": 3,
+    "required": false,
+    "skill": "Python",
+    "weight": 3
+   },
+   {
+    "min_level": 2,
+    "required": false,
+    "skill": "SQL",
+    "weight": 3
+   },
+   {
+    "min_level": 4,
+    "required": false,
+    "skill": "Statistiques",
+    "weight": 3
+   }
+  ],
+  "title": "Data scientist (poste 8)"
+ },
+ {
+  "id": "O009",
+  "metier": "Ingénieur DevOps",
+  "min_education_level": 2,
+  "min_experience_years": 5,
+  "region": "Souss-Massa",
+  "remote_ok": true,
+  "requirements": [
+   {
+    "min_level": 4,
+    "required": false,
+    "skill": "Git",
+    "weight": 3
+   },
+   {
+    "min_level": 3,
+    "required": true,
+    "skill": "Docker",
+    "weight": 5
+   },
+   {
+    "min_level": 4,
+    "required": false,
+    "skill": "Kubernetes",
+    "weight": 3
+   },
+   {
+    "min_level": 4,
+    "required": true,
+    "skill": "Linux",
+    "weight": 5
+   },
+   {
+    "min_level": 3,
+    "required": true,
+    "skill": "Terraform",
+    "weight": 5
+   },
+   {
+    "min_level": 4,
+    "required": true,
+    "skill": "CI/CD",
+    "weight": 5
+   },
+   {
+    "min_level": 2,
+    "required": false,
+    "skill": "AWS",
+    "weight": 1
+   },
+   {
+    "min_level": 2,
+    "required": false,
+    "skill": "Ansible",
+    "weight": 3
+   }
+  ],
+  "title": "Ingénieur DevOps (poste 9)"
+ },
+ {
+  "id": "O010",
+  "metier": "Chargé de marketing digital",
+  "min_education_level": 0,
+  "min_experience_years": 5,
+  "region": "Casablanca-Settat",
+  "remote_ok": false,
+  "requirements": [
+   {
+    "min_level": 3,
+    "required": false,
+    "skill": "SEO",
+    "weight": 5
+   },
+   {
+    "min_level": 3,
+    "required": true,
+    "skill": "Communication",
+    "weight": 4
+   },
+   {
+    "min_level": 2,
+    "required": true,
+    "skill": "Marketing digital",
+    "weight": 4
+   },
+   {
+    "min_level": 4,
+    "required": false,
+    "skill": "Google Analytics",
+    "weight": 5
+   },
+   {
+    "min_level": 4,
+    "required": false,
+    "skill": "Power BI",
+    "weight": 1
+   }
+  ],
+  "title": "Chargé de marketing digital (poste 10)"
+ },
+ {
+  "id": "O011",
+  "metier": "Comptable",
+  "min_education_level": 2,
+  "min_experience_years": 2,
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "remote_ok": true,
+  "requirements": [
+   {
+    "min_level": 2,
+    "required": false,
+    "skill": "Excel",
+    "weight": 4
+   },
+   {
+    "min_level": 4,
+    "required": true,
+    "skill": "Gestion de la paie",
+    "weight": 4
+   },
+   {
+    "min_level": 2,
+    "required": true,
+    "skill": "Comptabilité",
+    "weight": 4
+   }
+  ],
+  "title": "Comptable (poste 11)"
+ },
+ {
+  "id": "O012",
+  "metier": "Chargé de recrutement",
+  "min_education_level": 3,
+  "min_experience_years": 3,
+  "region": "Casablanca-Settat",
+  "remote_ok": false,
+  "requirements": [
+   {
+    "min_level": 4,
+    "required": false,
+    "skill": "Gestion de la paie",
+    "weight": 3
+   },
+   {
+    "min_level": 4,
+    "required": false,
+    "skill": "Excel",
+    "weight": 3
+   },
+   {
+    "min_level": 4,
+    "required": true,
+    "skill": "Recrutement",
+    "weight": 4
+   },
+   {
+    "min_level": 4,
+    "required": false,
+    "skill": "Travail en équipe",
+    "weight": 3
+   },
+   {
+    "min_level": 2,
+    "required": false,
+    "skill": "Gestion de projet",
+    "weight": 2
+   }
+  ],
+  "title": "Chargé de recrutement (poste 12)"
+ },
+ {
+  "id": "O013",
+  "metier": "Développeur web",
+  "min_education_level": 4,
+  "min_experience_years": 3,
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "remote_ok": true,
+  "requirements": [
+   {
+    "min_level": 3,
+    "required": true,
+    "skill": "React",
+    "weight": 5
+   },
+   {
+    "min_level": 4,
+    "required": false,
+    "skill": "JavaScript",
+    "weight": 3
+   },
+   {
+    "min_level": 3,
+    "required": false,
+    "skill": "Node.js",
+    "weight": 5
+   },
+   {
+    "min_level": 4,
+    "required": false,
+    "skill": "SQL",
+    "weight": 3
+   },
+   {
+    "min_level": 2,
+    "required": false,
+    "skill": "Git",
+    "weight": 3
+   },
+   {
+    "min_level": 4,
+    "required": false,
+    "skill": "REST API",
+    "weight": 5
+   },
+   {
+    "min_level": 2,
+    "required": false,
+    "skill": "TypeScript",
+    "weight": 2
+   }
+  ],
+  "title": "Développeur web (poste 13)"
+ },
+ {
+  "id": "O014",
+  "metier": "Data scientist",
+  "min_education_level": 0,
+  "min_experience_years": 2,
+  "region": "Souss-Massa",
+  "remote_ok": false,
+  "requirements": [
+   {
+    "min_level": 4,
+    "required": false,
+    "skill": "pandas",
+    "weight": 4
+   },
+   {
+    "min_level": 2,
+    "required": true,
+    "skill": "Machine Learning",
+    "weight": 4
+   },
+   {
+    "min_level": 3,
+    "required": true,
+    "skill": "SQL",
+    "weight": 5
+   },
+   {
+    "min_level": 2,
+    "required": false,
+    "skill": "Power BI",
+    "weight": 2
+   },
+   {
+    "min_level": 3,
+    "required": false,
+    "skill": "Git",
+    "weight": 3
+   }
+  ],
+  "title": "Data scientist (poste 14)"
+ },
+ {
+  "id": "O015",
+  "metier": "Ingénieur DevOps",
+  "min_education_level": 2,
+  "min_experience_years": 0,
+  "region": "Fès-Meknès",
+  "remote_ok": true,
+  "requirements": [
+   {
+    "min_level": 3,
+    "required": false,
+    "skill": "Git",
+    "weight": 3
+   },
+   {
+    "min_level": 4,
+    "required": false,
+    "skill": "Terraform",
+    "weight": 5
+   },
+   {
+    "min_level": 3,
+    "required": false,
+    "skill": "Linux",
+    "weight": 5
+   },
+   {
+    "min_level": 4,
+    "required": true,
+    "skill": "Docker",
+    "weight": 5
+   },
+   {
+    "min_level": 3,
+    "required": false,
+    "skill": "CI/CD",
+    "weight": 5
+   },
+   {
+    "min_level": 4,
+    "required": true,
+    "skill": "Kubernetes",
+    "weight": 5
+   },
+   {
+    "min_level": 4,
+    "required": false,
+    "skill": "Ansible",
+    "weight": 2
+   },
+   {
+    "min_level": 3,
+    "required": false,
+    "skill": "Nginx",
+    "weight": 3
+   }
+  ],
+  "title": "Ingénieur DevOps (poste 15)"
+ },
+ {
+  "id": "O016",
+  "metier": "Chargé de marketing digital",
+  "min_education_level": 4,
+  "min_experience_years": 2,
+  "region": "Marrakech-Safi",
+  "remote_ok": false,
+  "requirements": [
+   {
+    "min_level": 4,
+    "required": true,
+    "skill": "Marketing digital",
+    "weight": 4
+   },
+   {
+    "min_level": 3,
+    "required": false,
+    "skill": "SEO",
+    "weight": 3
+   },
+   {
+    "min_level": 2,
+    "required": true,
+    "skill": "Google Analytics",
+    "weight": 4
+   },
+   {
+    "min_level": 4,
+    "required": true,
+    "skill": "Communication",
+    "weight": 5
+   },
+   {
+    "min_level": 2,
+    "required": false,
+    "skill": "Power BI",
+    "weight": 1
+   },
+   {
+    "min_level": 4,
+    "required": false,
+    "skill": "Gestion de projet",
+    "weight": 3
+   }
+  ],
+  "title": "Chargé de marketing digital (poste 16)"
+ },
+ {
+  "id": "O017",
+  "metier": "Comptable",
+  "min_education_level": 3,
+  "min_experience_years": 1,
+  "region": "Souss-Massa",
+  "remote_ok": false,
+  "requirements": [
+   {
+    "min_level": 3,
+    "required": true,
+    "skill": "Gestion de la paie",
+    "weight": 4
+   },
+   {
+    "min_level": 2,
+    "required": false,
+    "skill": "Comptabilité",
+    "weight": 5
+   },
+   {
+    "min_level": 4,
+    "required": true,
+    "skill": "Excel",
+    "weight": 4
+   },
+   {
+    "min_level": 3,
+    "required": false,
+    "skill": "Communication",
+    "weight": 1
+   }
+  ],
+  "title": "Comptable (poste 17)"
+ },
+ {
+  "id": "O018",
+  "metier": "Chargé de recrutement",
+  "min_education_level": 2,
+  "min_experience_years": 0,
+  "region": "Casablanca-Settat",
+  "remote_ok": true,
+  "requirements": [
+   {
+    "min_level": 2,
+    "required": false,
+    "skill": "Excel",
+    "weight": 3
+   },
+   {
+    "min_level": 3,
+    "required": false,
+    "skill": "Gestion de la paie",
+    "weight": 5
+   },
+   {
+    "min_level": 4,
+    "required": true,
+    "skill": "Recrutement",
+    "weight": 5
+   },
+   {
+    "min_level": 4,
+    "required": true,
+    "skill": "Communication",
+    "weight": 5
+   },
+   {
+    "min_level": 4,
+    "required": false,
+    "skill": "Leadership",
+    "weight": 3
+   }
+  ],
+  "title": "Chargé de recrutement (poste 18)"
+ },
+ {
+  "id": "O019",
+  "metier": "Développeur web",
+  "min_education_level": 0,
+  "min_experience_years": 2,
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "remote_ok": true,
+  "requirements": [
+   {
+    "min_level": 2,
+    "required": false,
+    "skill": "Node.js",
+    "weight": 4
+   },
+   {
+    "min_level": 3,
+    "required": false,
+    "skill": "React",
+    "weight": 5
+   },
+   {
+    "min_level": 3,
+    "required": false,
+    "skill": "SQL",
+    "weight": 3
+   },
+   {
+    "min_level": 3,
+    "required": false,
+    "skill": "REST API",
+    "weight": 3
+   },
+   {
+    "min_level": 2,
+    "required": false,
+    "skill": "Git",
+    "weight": 3
+   },
+   {
+    "min_level": 2,
+    "required": false,
+    "skill": "JavaScript",
+    "weight": 5
+   }
+  ],
+  "title": "Développeur web (poste 19)"
+ },
+ {
+  "id": "O020",
+  "metier": "Data scientist",
+  "min_education_level": 4,
+  "min_experience_years": 5,
+  "region": "Souss-Massa",
+  "remote_ok": false,
+  "requirements": [
+   {
+    "min_level": 3,
+    "required": false,
+    "skill": "SQL",
+    "weight": 3
+   },
+   {
+    "min_level": 2,
+    "required": false,
+    "skill": "Machine Learning",
+    "weight": 3
+   },
+   {
+    "min_level": 3,
+    "required": false,
+    "skill": "Python",
+    "weight": 5
+   },
+   {
+    "min_level": 4,
+    "required": true,
+    "skill": "scikit-learn",
+    "weight": 4
+   },
+   {
+    "min_level": 2,
+    "required": true,
+    "skill": "pandas",
+    "weight": 5
+   }
+  ],
+  "title": "Data scientist (poste 20)"
+ },
+ {
+  "id": "O021",
+  "metier": "Ingénieur DevOps",
+  "min_education_level": 2,
+  "min_experience_years": 2,
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "remote_ok": false,
+  "requirements": [
+   {
+    "min_level": 4,
+    "required": true,
+    "skill": "Terraform",
+    "weight": 4
+   },
+   {
+    "min_level": 2,
+    "required": true,
+    "skill": "CI/CD",
+    "weight": 5
+   },
+   {
+    "min_level": 2,
+    "required": false,
+    "skill": "Git",
+    "weight": 5
+   },
+   {
+    "min_level": 2,
+    "required": true,
+    "skill": "Kubernetes",
+    "weight": 5
+   },
+   {
+    "min_level": 4,
+    "required": true,
+    "skill": "Linux",
+    "weight": 5
+   },
+   {
+    "min_level": 2,
+    "required": false,
+    "skill": "Docker",
+    "weight": 4
+   },
+   {
+    "min_level": 2,
+    "required": false,
+    "skill": "AWS",
+    "weight": 3
+   }
+  ],
+  "title": "Ingénieur DevOps (poste 21)"
+ },
+ {
+  "id": "O022",
+  "metier": "Chargé de marketing digital",
+  "min_education_level": 2,
+  "min_experience_years": 3,
+  "region": "Casablanca-Settat",
+  "remote_ok": false,
+  "requirements": [
+   {
+    "min_level": 2,
+    "required": false,
+    "skill": "Communication",
+    "weight": 4
+   },
+   {
+    "min_level": 2,
+    "required": false,
+    "skill": "Google Analytics",
+    "weight": 3
+   },
+   {
+    "min_level": 3,
+    "required": true,
+    "skill": "SEO",
+    "weight": 5
+   },
+   {
+    "min_level": 3,
+    "required": false,
+    "skill": "Gestion de projet",
+    "weight": 1
+   }
+  ],
+  "title": "Chargé de marketing digital (poste 22)"
+ },
+ {
+  "id": "O023",
+  "metier": "Comptable",
+  "min_education_level": 3,
+  "min_experience_years": 2,
+  "region": "Rabat-Salé-Kénitra",
+  "remote_ok": false,
+  "requirements": [
+   {
+    "min_level": 4,
+    "required": false,
+    "skill": "SAP",
+    "weight": 4
+   },
+   {
+    "min_level": 3,
+    "required": false,
+    "skill": "Gestion de la paie",
+    "weight": 3
+   },
+   {
+    "min_level": 4,
+    "required": false,
+    "skill": "Excel",
+    "weight": 3
+   },
+   {
+    "min_level": 3,
+    "required": false,
+    "skill": "Communication",
+    "weight": 2
+   },
+   {
+    "min_level": 4,
+    "required": false,
+    "skill": "Travail en équipe",
+    "weight": 3
+   }
+  ],
+  "title": "Comptable (poste 23)"
+ },
+ {
+  "id": "O024",
+  "metier": "Chargé de recrutement",
+  "min_education_level": 0,
+  "min_experience_years": 1,
+  "region": "Souss-Massa",
+  "remote_ok": false,
+  "requirements": [
+   {
+    "min_level": 2,
+    "required": false,
+    "skill": "Gestion de la paie",
+    "weight": 5
+   },
+   {
+    "min_level": 4,
+    "required": false,
+    "skill": "Communication",
+    "weight": 3
+   },
+   {
+    "min_level": 4,
+    "required": false,
+    "skill": "Excel",
+    "weight": 3
+   },
+   {
+    "min_level": 4,
+    "required": true,
+    "skill": "Recrutement",
+    "weight": 4
+   },
+   {
+    "min_level": 2,
+    "required": false,
+    "skill": "Leadership",
+    "weight": 1
+   },
+   {
+    "min_level": 2,
+    "required": false,
+    "skill": "Travail en équipe",
+    "weight": 3
+   }
+  ],
+  "title": "Chargé de recrutement (poste 24)"
+ },
+ {
+  "id": "O025",
+  "metier": "Développeur web",
+  "min_education_level": 3,
+  "min_experience_years": 2,
+  "region": "Rabat-Salé-Kénitra",
+  "remote_ok": false,
+  "requirements": [
+   {
+    "min_level": 4,
+    "required": true,
+    "skill": "Node.js",
+    "weight": 5
+   },
+   {
+    "min_level": 3,
+    "required": false,
+    "skill": "JavaScript",
+    "weight": 4
+   },
+   {
+    "min_level": 3,
+    "required": false,
+    "skill": "Git",
+    "weight": 3
+   },
+   {
+    "min_level": 2,
+    "required": false,
+    "skill": "PostgreSQL",
+    "weight": 1
+   }
+  ],
+  "title": "Développeur web (poste 25)"
+ },
+ {
+  "id": "O026",
+  "metier": "Data scientist",
+  "min_education_level": 3,
+  "min_experience_years": 0,
+  "region": "Casablanca-Settat",
+  "remote_ok": true,
+  "requirements": [
+   {
+    "min_level": 3,
+    "required": false,
+    "skill": "scikit-learn",
+    "weight": 3
+   },
+   {
+    "min_level": 4,
+    "required": true,
+    "skill": "Python",
+    "weight": 5
+   },
+   {
+    "min_level": 2,
+    "required": true,
+    "skill": "Machine Learning",
+    "weight": 4
+   },
+   {
+    "min_level": 4,
+    "required": false,
+    "skill": "SQL",
+    "weight": 3
+   },
+   {
+    "min_level": 4,
+    "required": false,
+    "skill": "Deep Learning",
+    "weight": 1
+   }
+  ],
+  "title": "Data scientist (poste 26)"
+ },
+ {
+  "id": "O027",
+  "metier": "Ingénieur DevOps",
+  "min_education_level": 2,
+  "min_experience_years": 1,
+  "region": "Marrakech-Safi",
+  "remote_ok": true,
+  "requirements": [
+   {
+    "min_level": 4,
+    "required": true,
+    "skill": "Docker",
+    "weight": 5
+   },
+   {
+    "min_level": 2,
+    "required": false,
+    "skill": "CI/CD",
+    "weight": 3
+   },
+   {
+    "min_level": 4,
+    "required": false,
+    "skill": "Linux",
+    "weight": 3
+   },
+   {
+    "min_level": 3,
+    "required": false,
+    "skill": "Ansible",
+    "weight": 3
+   }
+  ],
+  "title": "Ingénieur DevOps (poste 27)"
+ },
+ {
+  "id": "O028",
+  "metier": "Chargé de marketing digital",
+  "min_education_level": 3,
+  "min_experience_years": 0,
+  "region": "Marrakech-Safi",
+  "remote_ok": true,
+  "requirements": [
+   {
+    "min_level": 4,
+    "required": false,
+    "skill": "Google Analytics",
+    "weight": 3
+   },
+   {
+    "min_level": 3,
+    "required": false,
+    "skill": "Communication",
+    "weight": 3
+   },
+   {
+    "min_level": 4,
+    "required": false,
+    "skill": "Marketing digital",
+    "weight": 3
+   },
+   {
+    "min_level": 4,
+    "required": false,
+    "skill": "Gestion de projet",
+    "weight": 1
+   }
+  ],
+  "title": "Chargé de marketing digital (poste 28)"
+ },
+ {
+  "id": "O029",
+  "metier": "Comptable",
+  "min_education_level": 0,
+  "min_experience_years": 0,
+  "region": "Marrakech-Safi",
+  "remote_ok": true,
+  "requirements": [
+   {
+    "min_level": 2,
+    "required": false,
+    "skill": "Excel",
+    "weight": 5
+   },
+   {
+    "min_level": 3,
+    "required": false,
+    "skill": "Comptabilité",
+    "weight": 4
+   },
+   {
+    "min_level": 3,
+    "required": false,
+    "skill": "Gestion de la paie",
+    "weight": 5
+   }
+  ],
+  "title": "Comptable (poste 29)"
+ },
+ {
+  "id": "O030",
+  "metier": "Chargé de recrutement",
+  "min_education_level": 4,
+  "min_experience_years": 2,
+  "region": "Fès-Meknès",
+  "remote_ok": false,
+  "requirements": [
+   {
+    "min_level": 2,
+    "required": false,
+    "skill": "Gestion de la paie",
+    "weight": 4
+   },
+   {
+    "min_level": 4,
+    "required": false,
+    "skill": "Excel",
+    "weight": 4
+   },
+   {
+    "min_level": 2,
+    "required": false,
+    "skill": "Recrutement",
+    "weight": 5
+   },
+   {
+    "min_level": 4,
+    "required": false,
+    "skill": "Leadership",
+    "weight": 1
+   }
+  ],
+  "title": "Chargé de recrutement (poste 30)"
+ },
+ {
+  "id": "O031",
+  "metier": "Développeur web",
+  "min_education_level": 0,
+  "min_experience_years": 5,
+  "region": "Rabat-Salé-Kénitra",
+  "remote_ok": false,
+  "requirements": [
+   {
+    "min_level": 3,
+    "required": true,
+    "skill": "Node.js",
+    "weight": 4
+   },
+   {
+    "min_level": 3,
+    "required": false,
+    "skill": "React",
+    "weight": 3
+   },
+   {
+    "min_level": 3,
+    "required": false,
+    "skill": "REST API",
+    "weight": 3
+   },
+   {
+    "min_level": 3,
+    "required": false,
+    "skill": "JavaScript",
+    "weight": 5
+   },
+   {
+    "min_level": 3,
+    "required": false,
+    "skill": "Git",
+    "weight": 4
+   },
+   {
+    "min_level": 4,
+    "required": false,
+    "skill": "Python",
+    "weight": 2
+   },
+   {
+    "min_level": 2,
+    "required": false,
+    "skill": "PostgreSQL",
+    "weight": 3
+   }
+  ],
+  "title": "Développeur web (poste 31)"
+ },
+ {
+  "id": "O032",
+  "metier": "Data scientist",
+  "min_education_level": 2,
+  "min_experience_years": 0,
+  "region": "Casablanca-Settat",
+  "remote_ok": false,
+  "requirements": [
+   {
+    "min_level": 2,
+    "required": false,
+    "skill": "Machine Learning",
+    "weight": 3
+   },
+   {
+    "min_level": 3,
+    "required": true,
+    "skill": "SQL",
+    "weight": 4
+   },
+   {
+    "min_level": 2,
+    "required": false,
+    "skill": "pandas",
+    "weight": 5
+   },
+   {
+    "min_level": 3,
+    "required": false,
+    "skill": "scikit-learn",
+    "weight": 5
+   },
+   {
+    "min_level": 2,
+    "required": false,
+    "skill": "NumPy",
+    "weight": 3
+   },
+   {
+    "min_level": 3,
+    "required": false,
+    "skill": "Power BI",
+    "weight": 3
+   }
+  ],
+  "title": "Data scientist (poste 32)"
+ },
+ {
+  "id": "O033",
+  "metier": "Ingénieur DevOps",
+  "min_education_level": 2,
+  "min_experience_years": 0,
+  "region": "Souss-Massa",
+  "remote_ok": false,
+  "requirements": [
+   {
+    "min_level": 2,
+    "required": true,
+    "skill": "Kubernetes",
+    "weight": 4
+   },
+   {
+    "min_level": 2,
+    "required": true,
+    "skill": "CI/CD",
+    "weight": 5
+   },
+   {
+    "min_level": 2,
+    "required": false,
+    "skill": "Docker",
+    "weight": 4
+   },
+   {
+    "min_level": 3,
+    "required": false,
+    "skill": "Git",
+    "weight": 3
+   }
+  ],
+  "title": "Ingénieur DevOps (poste 33)"
+ },
+ {
+  "id": "O034",
+  "metier": "Chargé de marketing digital",
+  "min_education_level": 4,
+  "min_experience_years": 2,
+  "region": "Souss-Massa",
+  "remote_ok": true,
+  "requirements": [
+   {
+    "min_level": 2,
+    "required": false,
+    "skill": "SEO",
+    "weight": 3
+   },
+   {
+    "min_level": 2,
+    "required": false,
+    "skill": "Communication",
+    "weight": 5
+   },
+   {
+    "min_level": 3,
+    "required": false,
+    "skill": "Marketing digital",
+    "weight": 4
+   },
+   {
+    "min_level": 4,
+    "required": true,
+    "skill": "Google Analytics",
+    "weight": 5
+   },
+   {
+    "min_level": 4,
+    "required": false,
+    "skill": "Excel",
+    "weight": 3
+   }
+  ],
+  "title": "Chargé de marketing digital (poste 34)"
+ },
+ {
+  "id": "O035",
+  "metier": "Comptable",
+  "min_education_level": 2,
+  "min_experience_years": 0,
+  "region": "Fès-Meknès",
+  "remote_ok": false,
+  "requirements": [
+   {
+    "min_level": 4,
+    "required": true,
+    "skill": "Gestion de la paie",
+    "weight": 5
+   },
+   {
+    "min_level": 3,
+    "required": true,
+    "skill": "Excel",
+    "weight": 5
+   },
+   {
+    "min_level": 2,
+    "required": true,
+    "skill": "Comptabilité",
+    "weight": 5
+   },
+   {
+    "min_level": 2,
+    "required": false,
+    "skill": "SAP",
+    "weight": 3
+   },
+   {
+    "min_level": 3,
+    "required": false,
+    "skill": "Communication",
+    "weight": 1
+   }
+  ],
+  "title": "Comptable (poste 35)"
+ },
+ {
+  "id": "O036",
+  "metier": "Chargé de recrutement",
+  "min_education_level": 2,
+  "min_experience_years": 3,
+  "region": "Casablanca-Settat",
+  "remote_ok": false,
+  "requirements": [
+   {
+    "min_level": 3,
+    "required": false,
+    "skill": "Excel",
+    "weight": 3
+   },
+   {
+    "min_level": 2,
+    "required": false,
+    "skill": "Gestion de la paie",
+    "weight": 3
+   },
+   {
+    "min_level": 3,
+    "required": true,
+    "skill": "Communication",
+    "weight": 5
+   },
+   {
+    "min_level": 2,
+    "required": true,
+    "skill": "Recrutement",
+    "weight": 5
+   },
+   {
+    "min_level": 2,
+    "required": false,
+    "skill": "Travail en équipe",
+    "weight": 1
+   },
+   {
+    "min_level": 2,
+    "required": false,
+    "skill": "Leadership",
+    "weight": 1
+   }
+  ],
+  "title": "Chargé de recrutement (poste 36)"
+ },
+ {
+  "id": "O037",
+  "metier": "Développeur web",
+  "min_education_level": 0,
+  "min_experience_years": 0,
+  "region": "Rabat-Salé-Kénitra",
+  "remote_ok": false,
+  "requirements": [
+   {
+    "min_level": 4,
+    "required": false,
+    "skill": "React",
+    "weight": 4
+   },
+   {
+    "min_level": 4,
+    "required": false,
+    "skill": "REST API",
+    "weight": 5
+   },
+   {
+    "min_level": 2,
+    "required": false,
+    "skill": "Node.js",
+    "weight": 3
+   },
+   {
+    "min_level": 3,
+    "required": false,
+    "skill": "Docker",
+    "weight": 3
+   }
+  ],
+  "title": "Développeur web (poste 37)"
+ },
+ {
+  "id": "O038",
+  "metier": "Data scientist",
+  "min_education_level": 3,
+  "min_experience_years": 5,
+  "region": "Fès-Meknès",
+  "remote_ok": true,
+  "requirements": [
+   {
+    "min_level": 2,
+    "required": false,
+    "skill": "SQL",
+    "weight": 4
+   },
+   {
+    "min_level": 2,
+    "required": true,
+    "skill": "pandas",
+    "weight": 5
+   },
+   {
+    "min_level": 2,
+    "required": true,
+    "skill": "Machine Learning",
+    "weight": 5
+   },
+   {
+    "min_level": 3,
+    "required": true,
+    "skill": "Python",
+    "weight": 5
+   },
+   {
+    "min_level": 2,
+    "required": false,
+    "skill": "NumPy",
+    "weight": 2
+   },
+   {
+    "min_level": 4,
+    "required": false,
+    "skill": "Docker",
+    "weight": 1
+   }
+  ],
+  "title": "Data scientist (poste 38)"
+ },
+ {
+  "id": "O039",
+  "metier": "Ingénieur DevOps",
+  "min_education_level": 0,
+  "min_experience_years": 5,
+  "region": "Casablanca-Settat",
+  "remote_ok": false,
+  "requirements": [
+   {
+    "min_level": 2,
+    "required": true,
+    "skill": "Docker",
+    "weight": 4
+   },
+   {
+    "min_level": 4,
+    "required": false,
+    "skill": "Terraform",
+    "weight": 3
+   },
+   {
+    "min_level": 2,
+    "required": false,
+    "skill": "Git",
+    "weight": 3
+   },
+   {
+    "min_level": 2,
+    "required": true,
+    "skill": "Kubernetes",
+    "weight": 4
+   },
+   {
+    "min_level": 4,
+    "required": true,
+    "skill": "Linux",
+    "weight": 4
+   },
+   {
+    "min_level": 4,
+    "required": false,
+    "skill": "AWS",
+    "weight": 1
+   },
+   {
+    "min_level": 4,
+    "required": false,
+    "skill": "Python",
+    "weight": 1
+   }
+  ],
+  "title": "Ingénieur DevOps (poste 39)"
+ },
+ {
+  "id": "O040",
+  "metier": "Chargé de marketing digital",
+  "min_education_level": 3,
+  "min_experience_years": 3,
+  "region": "Rabat-Salé-Kénitra",
+  "remote_ok": false,
+  "requirements": [
+   {
+    "min_level": 3,
+    "required": true,
+    "skill": "Communication",
+    "weight": 5
+   },
+   {
+    "min_level": 3,
+    "required": true,
+    "skill": "SEO",
+    "weight": 5
+   },
+   {
+    "min_level": 3,
+    "required": false,
+    "skill": "Google Analytics",
+    "weight": 3
+   },
+   {
+    "min_level": 3,
+    "required": true,
+    "skill": "Marketing digital",
+    "weight": 5
+   },
+   {
+    "min_level": 4,
+    "required": false,
+    "skill": "Excel",
+    "weight": 2
+   },
+   {
+    "min_level": 2,
+    "required": false,
+    "skill": "Power BI",
+    "weight": 3
+   }
+  ],
+  "title": "Chargé de marketing digital (poste 40)"
+ }
+]

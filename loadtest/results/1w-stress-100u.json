@@ -1,0 +1,12 @@
+{
+ "label": "1w-stress-100u",
+ "users": 100,
+ "duration_s": 25.4,
+ "requests": 5762,
+ "throughput_rps": 226.6,
+ "avg_ms": 250.9,
+ "p50_ms": 216.2,
+ "p95_ms": 562.4,
+ "p99_ms": 695.0,
+ "error_rate_pct": 0.0
+}

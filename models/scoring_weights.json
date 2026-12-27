@@ -1,0 +1,18 @@
+{
+ "weights": {
+  "coverage": 0.35,
+  "level": 0.25,
+  "experience": 0.15,
+  "education": 0.1,
+  "location": 0.15
+ },
+ "threshold": 0.82,
+ "model_version": "scorer-v1",
+ "source": "défaut",
+ "mlflow_run_id": "2ea526a8056a4aba9ef6be3c7e0310bd",
+ "ndcg_val": 0.6962,
+ "ndcg_test": 0.7579,
+ "f1_macro_test": 0.7571,
+ "taxonomy_version": "2026.11.1",
+ "dataset_sha256": "d88be7ec723401605d0c56e3707727f92518570faf123d411c2afe0ac2893206"
+}

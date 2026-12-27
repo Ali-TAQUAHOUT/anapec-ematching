@@ -1,0 +1,45 @@
+name: Test de charge JMeter
+
+# Déclenché à la main contre un environnement de recette (jamais la production).
+on:
+  workflow_dispatch:
+    inputs:
+      host:
+        description: "Hôte de l'API de recette"
+        required: true
+      port:
+        description: "Port"
+        default: "8000"
+      users:
+        description: "Utilisateurs virtuels"
+        default: "50"
+      duration:
+        description: "Durée en secondes"
+        default: "120"
+
+permissions:
+  contents: read
+
+jobs:
+  jmeter:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: JMeter (conteneur)
+        env:
+          HOST: ${{ inputs.host }}
+          PORT: ${{ inputs.port }}
+          USERS: ${{ inputs.users }}
+          DURATION: ${{ inputs.duration }}
+          API_KEY: ${{ secrets.LOADTEST_API_KEY }}
+        run: |
+          mkdir -p loadtest/results
+          docker run --rm -v "$PWD/loadtest:/tests" -w /tests justb4/jmeter:5.5 \
+            -n -t /tests/charge.jmx \
+            -Jhost="$HOST" -Jport="$PORT" -Jusers="$USERS" -Jduration="$DURATION" \
+            -Japikey="$API_KEY" \
+            -l /tests/results/charge.jtl -e -o /tests/report
+      - uses: actions/upload-artifact@v6
+        with:
+          name: rapport-jmeter
+          path: loadtest/report

@@ -1,0 +1,9762 @@
+[
+ {
+  "education_level": 3,
+  "experience_years": 5.5,
+  "id": "S0001",
+  "metier": "Développeur web",
+  "mobile": true,
+  "region": "Souss-Massa",
+  "skills": [
+   {
+    "level": 3,
+    "name": "JavaScript"
+   },
+   {
+    "level": 3,
+    "name": "react.js"
+   },
+   {
+    "level": 2,
+    "name": "REST API"
+   },
+   {
+    "level": 3,
+    "name": "Git"
+   },
+   {
+    "level": 2,
+    "name": "TypeScript"
+   },
+   {
+    "level": 2,
+    "name": "Séries temporelles"
+   }
+  ]
+ },
+ {
+  "education_level": 5,
+  "experience_years": 3.0,
+  "id": "S0002",
+  "metier": "Data scientist",
+  "mobile": false,
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "skills": [
+   {
+    "level": 3,
+    "name": "Python"
+   },
+   {
+    "level": 5,
+    "name": "Machine Learning"
+   },
+   {
+    "level": 3,
+    "name": "Git"
+   },
+   {
+    "level": 1,
+    "name": "Google Analytics"
+   }
+  ]
+ },
+ {
+  "education_level": 1,
+  "experience_years": 7.5,
+  "id": "S0003",
+  "metier": "Ingénieur DevOps",
+  "mobile": false,
+  "region": "Casablanca-Settat",
+  "skills": [
+   {
+    "level": 2,
+    "name": "Docker"
+   },
+   {
+    "level": 2,
+    "name": "helm"
+   },
+   {
+    "level": 4,
+    "name": "github actions"
+   },
+   {
+    "level": 3,
+    "name": "Terraform"
+   },
+   {
+    "level": 4,
+    "name": "AWS"
+   },
+   {
+    "level": 1,
+    "name": "Python"
+   },
+   {
+    "level": 2,
+    "name": "Nginx"
+   },
+   {
+    "level": 3,
+    "name": "OWASP"
+   },
+   {
+    "level": 2,
+    "name": "microsoft azure"
+   }
+  ]
+ },
+ {
+  "education_level": 1,
+  "experience_years": 5.0,
+  "id": "S0004",
+  "metier": "Chargé de marketing digital",
+  "mobile": false,
+  "region": "Fès-Meknès",
+  "skills": [
+   {
+    "level": 5,
+    "name": "SEO"
+   },
+   {
+    "level": 2,
+    "name": "Google Analytics"
+   },
+   {
+    "level": 4,
+    "name": "Power BI"
+   },
+   {
+    "level": 1,
+    "name": "Cybersécurité"
+   },
+   {
+    "level": 2,
+    "name": "modélisation uml"
+   }
+  ]
+ },
+ {
+  "education_level": 2,
+  "experience_years": 10.0,
+  "id": "S0005",
+  "metier": "Comptable",
+  "mobile": false,
+  "region": "Casablanca-Settat",
+  "skills": [
+   {
+    "level": 2,
+    "name": "Comptabilité"
+   },
+   {
+    "level": 3,
+    "name": "Excel"
+   },
+   {
+    "level": 3,
+    "name": "SAP"
+   },
+   {
+    "level": 2,
+    "name": "Communication"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 2.0,
+  "id": "S0006",
+  "metier": "Chargé de recrutement",
+  "mobile": true,
+  "region": "Marrakech-Safi",
+  "skills": [
+   {
+    "level": 2,
+    "name": "talent acquisition"
+   },
+   {
+    "level": 3,
+    "name": "paie"
+   },
+   {
+    "level": 2,
+    "name": "Communication"
+   },
+   {
+    "level": 5,
+    "name": "Excel"
+   },
+   {
+    "level": 1,
+    "name": "pilotage de projet"
+   }
+  ]
+ },
+ {
+  "education_level": 5,
+  "experience_years": 2.5,
+  "id": "S0007",
+  "metier": "Développeur web",
+  "mobile": false,
+  "region": "Fès-Meknès",
+  "skills": [
+   {
+    "level": 2,
+    "name": "JavaScript"
+   },
+   {
+    "level": 3,
+    "name": "React"
+   },
+   {
+    "level": 5,
+    "name": "Node.js"
+   },
+   {
+    "level": 3,
+    "name": "REST API"
+   },
+   {
+    "level": 1,
+    "name": "TypeScript"
+   },
+   {
+    "level": 2,
+    "name": "html5"
+   },
+   {
+    "level": 2,
+    "name": "pentesting"
+   }
+  ]
+ },
+ {
+  "education_level": 1,
+  "experience_years": 5.5,
+  "id": "S0008",
+  "metier": "Data scientist",
+  "mobile": true,
+  "region": "Marrakech-Safi",
+  "skills": [
+   {
+    "level": 2,
+    "name": "python3"
+   },
+   {
+    "level": 4,
+    "name": "requêtes sql"
+   },
+   {
+    "level": 3,
+    "name": "scikit-learn"
+   },
+   {
+    "level": 3,
+    "name": "apprentissage profond"
+   },
+   {
+    "level": 3,
+    "name": "powerbi"
+   }
+  ]
+ },
+ {
+  "education_level": 4,
+  "experience_years": 5.5,
+  "id": "S0009",
+  "metier": "Ingénieur DevOps",
+  "mobile": false,
+  "region": "Souss-Massa",
+  "skills": [
+   {
+    "level": 4,
+    "name": "helm"
+   },
+   {
+    "level": 3,
+    "name": "Linux"
+   },
+   {
+    "level": 3,
+    "name": "Python"
+   },
+   {
+    "level": 3,
+    "name": "Google Analytics"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 1.5,
+  "id": "S0010",
+  "metier": "Chargé de marketing digital",
+  "mobile": false,
+  "region": "Fès-Meknès",
+  "skills": [
+   {
+    "level": 2,
+    "name": "webmarketing"
+   },
+   {
+    "level": 4,
+    "name": "SEO"
+   },
+   {
+    "level": 3,
+    "name": "Google Analytics"
+   },
+   {
+    "level": 5,
+    "name": "Communication"
+   },
+   {
+    "level": 3,
+    "name": "Excel"
+   }
+  ]
+ },
+ {
+  "education_level": 1,
+  "experience_years": 2.0,
+  "id": "S0011",
+  "metier": "Comptable",
+  "mobile": true,
+  "region": "Casablanca-Settat",
+  "skills": [
+   {
+    "level": 5,
+    "name": "Comptabilité"
+   },
+   {
+    "level": 3,
+    "name": "tableaux croisés dynamiques"
+   },
+   {
+    "level": 4,
+    "name": "SAP"
+   },
+   {
+    "level": 3,
+    "name": "Gestion de la paie"
+   },
+   {
+    "level": 2,
+    "name": "Travail en équipe"
+   },
+   {
+    "level": 1,
+    "name": "Java"
+   }
+  ]
+ },
+ {
+  "education_level": 4,
+  "experience_years": 11.5,
+  "id": "S0012",
+  "metier": "Chargé de recrutement",
+  "mobile": false,
+  "region": "Fès-Meknès",
+  "skills": [
+   {
+    "level": 3,
+    "name": "Recrutement"
+   },
+   {
+    "level": 3,
+    "name": "Gestion de la paie"
+   },
+   {
+    "level": 5,
+    "name": "communication écrite"
+   },
+   {
+    "level": 2,
+    "name": "Excel"
+   },
+   {
+    "level": 1,
+    "name": "Leadership"
+   }
+  ]
+ },
+ {
+  "education_level": 2,
+  "experience_years": 11.5,
+  "id": "S0013",
+  "metier": "Développeur web",
+  "mobile": false,
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "skills": [
+   {
+    "level": 5,
+    "name": "JavaScript"
+   },
+   {
+    "level": 4,
+    "name": "Node.js"
+   },
+   {
+    "level": 5,
+    "name": "REST API"
+   },
+   {
+    "level": 4,
+    "name": "Git"
+   },
+   {
+    "level": 4,
+    "name": "SQL"
+   },
+   {
+    "level": 3,
+    "name": "TypeScript"
+   },
+   {
+    "level": 1,
+    "name": "Docker"
+   },
+   {
+    "level": 2,
+    "name": "HTML/CSS"
+   },
+   {
+    "level": 2,
+    "name": "Python"
+   }
+  ]
+ },
+ {
+  "education_level": 4,
+  "experience_years": 6.0,
+  "id": "S0014",
+  "metier": "Data scientist",
+  "mobile": true,
+  "region": "Souss-Massa",
+  "skills": [
+   {
+    "level": 4,
+    "name": "SQL"
+   },
+   {
+    "level": 2,
+    "name": "pandas"
+   },
+   {
+    "level": 4,
+    "name": "sklearn"
+   },
+   {
+    "level": 5,
+    "name": "Machine Learning"
+   },
+   {
+    "level": 2,
+    "name": "neural networks"
+   },
+   {
+    "level": 4,
+    "name": "Docker"
+   },
+   {
+    "level": 1,
+    "name": "statistics"
+   },
+   {
+    "level": 3,
+    "name": "Android"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 12.0,
+  "id": "S0015",
+  "metier": "Ingénieur DevOps",
+  "mobile": false,
+  "region": "Souss-Massa",
+  "skills": [
+   {
+    "level": 3,
+    "name": "Docker"
+   },
+   {
+    "level": 3,
+    "name": "Kubernetes"
+   },
+   {
+    "level": 2,
+    "name": "Linux"
+   },
+   {
+    "level": 3,
+    "name": "Git"
+   },
+   {
+    "level": 5,
+    "name": "Terraform"
+   },
+   {
+    "level": 3,
+    "name": "AWS"
+   },
+   {
+    "level": 4,
+    "name": "Python"
+   },
+   {
+    "level": 3,
+    "name": "reverse proxy"
+   },
+   {
+    "level": 3,
+    "name": "torch"
+   },
+   {
+    "level": 2,
+    "name": "Django"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 8.5,
+  "id": "S0016",
+  "metier": "Chargé de marketing digital",
+  "mobile": false,
+  "region": "Souss-Massa",
+  "skills": [
+   {
+    "level": 5,
+    "name": "webmarketing"
+   },
+   {
+    "level": 3,
+    "name": "SEO"
+   },
+   {
+    "level": 5,
+    "name": "web analytics"
+   },
+   {
+    "level": 4,
+    "name": "Communication"
+   },
+   {
+    "level": 2,
+    "name": "Power BI"
+   },
+   {
+    "level": 2,
+    "name": "SQL"
+   },
+   {
+    "level": 4,
+    "name": "apprentissage automatique"
+   }
+  ]
+ },
+ {
+  "education_level": 2,
+  "experience_years": 9.5,
+  "id": "S0017",
+  "metier": "Comptable",
+  "mobile": false,
+  "region": "Rabat-Salé-Kénitra",
+  "skills": [
+   {
+    "level": 5,
+    "name": "comptabilité analytique"
+   },
+   {
+    "level": 3,
+    "name": "Excel"
+   },
+   {
+    "level": 5,
+    "name": "sap erp"
+   },
+   {
+    "level": 4,
+    "name": "paie"
+   },
+   {
+    "level": 1,
+    "name": "Communication"
+   },
+   {
+    "level": 4,
+    "name": "Travail en équipe"
+   }
+  ]
+ },
+ {
+  "education_level": 2,
+  "experience_years": 7.0,
+  "id": "S0018",
+  "metier": "Chargé de recrutement",
+  "mobile": true,
+  "region": "Fès-Meknès",
+  "skills": [
+   {
+    "level": 1,
+    "name": "Recrutement"
+   },
+   {
+    "level": 3,
+    "name": "Gestion de la paie"
+   },
+   {
+    "level": 3,
+    "name": "Communication"
+   },
+   {
+    "level": 5,
+    "name": "microsoft excel"
+   },
+   {
+    "level": 3,
+    "name": "Gestion de projet"
+   },
+   {
+    "level": 3,
+    "name": "Java"
+   },
+   {
+    "level": 1,
+    "name": "torch"
+   }
+  ]
+ },
+ {
+  "education_level": 4,
+  "experience_years": 3.0,
+  "id": "S0019",
+  "metier": "Développeur web",
+  "mobile": false,
+  "region": "Fès-Meknès",
+  "skills": [
+   {
+    "level": 4,
+    "name": "JavaScript"
+   },
+   {
+    "level": 2,
+    "name": "React"
+   },
+   {
+    "level": 1,
+    "name": "Node.js"
+   },
+   {
+    "level": 4,
+    "name": "Git"
+   },
+   {
+    "level": 2,
+    "name": "SQL"
+   },
+   {
+    "level": 3,
+    "name": "Python"
+   },
+   {
+    "level": 2,
+    "name": "C++"
+   }
+  ]
+ },
+ {
+  "education_level": 4,
+  "experience_years": 8.5,
+  "id": "S0020",
+  "metier": "Data scientist",
+  "mobile": false,
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "skills": [
+   {
+    "level": 2,
+    "name": "Python"
+   },
+   {
+    "level": 4,
+    "name": "SQL"
+   },
+   {
+    "level": 4,
+    "name": "scikit-learn"
+   },
+   {
+    "level": 2,
+    "name": "apprentissage statistique"
+   },
+   {
+    "level": 1,
+    "name": "apprentissage profond"
+   },
+   {
+    "level": 1,
+    "name": "Docker"
+   },
+   {
+    "level": 2,
+    "name": "statistique inférentielle"
+   },
+   {
+    "level": 2,
+    "name": "spaCy"
+   }
+  ]
+ },
+ {
+  "education_level": 1,
+  "experience_years": 7.5,
+  "id": "S0021",
+  "metier": "Ingénieur DevOps",
+  "mobile": true,
+  "region": "Fès-Meknès",
+  "skills": [
+   {
+    "level": 5,
+    "name": "déploiement continu"
+   },
+   {
+    "level": 5,
+    "name": "Git"
+   },
+   {
+    "level": 5,
+    "name": "Terraform"
+   },
+   {
+    "level": 2,
+    "name": "Ansible"
+   },
+   {
+    "level": 3,
+    "name": "Python"
+   }
+  ]
+ },
+ {
+  "education_level": 5,
+  "experience_years": 3.5,
+  "id": "S0022",
+  "metier": "Chargé de marketing digital",
+  "mobile": true,
+  "region": "Souss-Massa",
+  "skills": [
+   {
+    "level": 4,
+    "name": "Marketing digital"
+   },
+   {
+    "level": 2,
+    "name": "Gestion de projet"
+   },
+   {
+    "level": 2,
+    "name": "Kotlin"
+   },
+   {
+    "level": 2,
+    "name": "airflow"
+   }
+  ]
+ },
+ {
+  "education_level": 1,
+  "experience_years": 11.5,
+  "id": "S0023",
+  "metier": "Comptable",
+  "mobile": false,
+  "region": "Fès-Meknès",
+  "skills": [
+   {
+    "level": 2,
+    "name": "Comptabilité"
+   },
+   {
+    "level": 3,
+    "name": "sap erp"
+   },
+   {
+    "level": 3,
+    "name": "Gestion de la paie"
+   },
+   {
+    "level": 2,
+    "name": "Communication"
+   },
+   {
+    "level": 2,
+    "name": "Transformers"
+   }
+  ]
+ },
+ {
+  "education_level": 4,
+  "experience_years": 4.5,
+  "id": "S0024",
+  "metier": "Chargé de recrutement",
+  "mobile": false,
+  "region": "Casablanca-Settat",
+  "skills": [
+   {
+    "level": 4,
+    "name": "Recrutement"
+   },
+   {
+    "level": 3,
+    "name": "Gestion de la paie"
+   },
+   {
+    "level": 3,
+    "name": "microsoft excel"
+   },
+   {
+    "level": 1,
+    "name": "iOS"
+   },
+   {
+    "level": 1,
+    "name": "tests automatisés"
+   }
+  ]
+ },
+ {
+  "education_level": 4,
+  "experience_years": 10.5,
+  "id": "S0025",
+  "metier": "Développeur web",
+  "mobile": false,
+  "region": "Fès-Meknès",
+  "skills": [
+   {
+    "level": 3,
+    "name": "JavaScript"
+   },
+   {
+    "level": 5,
+    "name": "Node.js"
+   },
+   {
+    "level": 4,
+    "name": "Git"
+   },
+   {
+    "level": 5,
+    "name": "t-sql"
+   },
+   {
+    "level": 1,
+    "name": "TypeScript"
+   },
+   {
+    "level": 2,
+    "name": "XGBoost"
+   }
+  ]
+ },
+ {
+  "education_level": 2,
+  "experience_years": 2.5,
+  "id": "S0026",
+  "metier": "Data scientist",
+  "mobile": false,
+  "region": "Souss-Massa",
+  "skills": [
+   {
+    "level": 5,
+    "name": "python3"
+   },
+   {
+    "level": 5,
+    "name": "pl/sql"
+   },
+   {
+    "level": 5,
+    "name": "pandas"
+   },
+   {
+    "level": 5,
+    "name": "apprentissage automatique"
+   },
+   {
+    "level": 4,
+    "name": "Git"
+   },
+   {
+    "level": 2,
+    "name": "fast api"
+   }
+  ]
+ },
+ {
+  "education_level": 2,
+  "experience_years": 1.5,
+  "id": "S0027",
+  "metier": "Ingénieur DevOps",
+  "mobile": false,
+  "region": "Souss-Massa",
+  "skills": [
+   {
+    "level": 3,
+    "name": "Docker"
+   },
+   {
+    "level": 3,
+    "name": "helm"
+   },
+   {
+    "level": 2,
+    "name": "jenkins"
+   },
+   {
+    "level": 3,
+    "name": "infrastructure as code"
+   },
+   {
+    "level": 2,
+    "name": "scripts shell"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 9.0,
+  "id": "S0028",
+  "metier": "Chargé de marketing digital",
+  "mobile": false,
+  "region": "Rabat-Salé-Kénitra",
+  "skills": [
+   {
+    "level": 5,
+    "name": "Google Analytics"
+   },
+   {
+    "level": 2,
+    "name": "Communication"
+   },
+   {
+    "level": 2,
+    "name": "Gestion de projet"
+   },
+   {
+    "level": 1,
+    "name": "R"
+   },
+   {
+    "level": 1,
+    "name": "C++"
+   }
+  ]
+ },
+ {
+  "education_level": 4,
+  "experience_years": 6.0,
+  "id": "S0029",
+  "metier": "Comptable",
+  "mobile": false,
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "skills": [
+   {
+    "level": 4,
+    "name": "microsoft excel"
+   },
+   {
+    "level": 4,
+    "name": "SAP"
+   },
+   {
+    "level": 5,
+    "name": "paie"
+   },
+   {
+    "level": 2,
+    "name": "teamwork"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 3.0,
+  "id": "S0030",
+  "metier": "Chargé de recrutement",
+  "mobile": false,
+  "region": "Rabat-Salé-Kénitra",
+  "skills": [
+   {
+    "level": 4,
+    "name": "Recrutement"
+   },
+   {
+    "level": 2,
+    "name": "Excel"
+   },
+   {
+    "level": 5,
+    "name": "Travail en équipe"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 2.0,
+  "id": "S0031",
+  "metier": "Développeur web",
+  "mobile": true,
+  "region": "Casablanca-Settat",
+  "skills": [
+   {
+    "level": 4,
+    "name": "JavaScript"
+   },
+   {
+    "level": 1,
+    "name": "React"
+   },
+   {
+    "level": 5,
+    "name": "Node.js"
+   },
+   {
+    "level": 3,
+    "name": "gestion de versions"
+   },
+   {
+    "level": 5,
+    "name": "SQL"
+   },
+   {
+    "level": 3,
+    "name": "python3"
+   },
+   {
+    "level": 1,
+    "name": "Transformers"
+   }
+  ]
+ },
+ {
+  "education_level": 2,
+  "experience_years": 11.0,
+  "id": "S0032",
+  "metier": "Data scientist",
+  "mobile": false,
+  "region": "Fès-Meknès",
+  "skills": [
+   {
+    "level": 3,
+    "name": "python3"
+   },
+   {
+    "level": 4,
+    "name": "pandas"
+   },
+   {
+    "level": 5,
+    "name": "scikit-learn"
+   },
+   {
+    "level": 3,
+    "name": "Machine Learning"
+   },
+   {
+    "level": 1,
+    "name": "Git"
+   },
+   {
+    "level": 3,
+    "name": "spark"
+   },
+   {
+    "level": 1,
+    "name": "React Native"
+   }
+  ]
+ },
+ {
+  "education_level": 2,
+  "experience_years": 2.0,
+  "id": "S0033",
+  "metier": "Ingénieur DevOps",
+  "mobile": false,
+  "region": "Marrakech-Safi",
+  "skills": [
+   {
+    "level": 2,
+    "name": "CI/CD"
+   },
+   {
+    "level": 4,
+    "name": "ubuntu"
+   },
+   {
+    "level": 4,
+    "name": "Git"
+   },
+   {
+    "level": 2,
+    "name": "Terraform"
+   },
+   {
+    "level": 1,
+    "name": "Python"
+   },
+   {
+    "level": 3,
+    "name": "Nginx"
+   },
+   {
+    "level": 4,
+    "name": "merise"
+   },
+   {
+    "level": 1,
+    "name": "Django"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 2.5,
+  "id": "S0034",
+  "metier": "Chargé de marketing digital",
+  "mobile": true,
+  "region": "Fès-Meknès",
+  "skills": [
+   {
+    "level": 2,
+    "name": "Marketing digital"
+   },
+   {
+    "level": 4,
+    "name": "search engine optimization"
+   },
+   {
+    "level": 4,
+    "name": "Google Analytics"
+   },
+   {
+    "level": 3,
+    "name": "Communication"
+   },
+   {
+    "level": 3,
+    "name": "Power BI"
+   }
+  ]
+ },
+ {
+  "education_level": 5,
+  "experience_years": 11.0,
+  "id": "S0035",
+  "metier": "Comptable",
+  "mobile": false,
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "skills": [
+   {
+    "level": 4,
+    "name": "Comptabilité"
+   },
+   {
+    "level": 2,
+    "name": "SAP"
+   },
+   {
+    "level": 3,
+    "name": "paie"
+   },
+   {
+    "level": 2,
+    "name": "Communication"
+   },
+   {
+    "level": 3,
+    "name": "esprit d'équipe"
+   },
+   {
+    "level": 2,
+    "name": "C++"
+   }
+  ]
+ },
+ {
+  "education_level": 4,
+  "experience_years": 10.0,
+  "id": "S0036",
+  "metier": "Chargé de recrutement",
+  "mobile": true,
+  "region": "Marrakech-Safi",
+  "skills": [
+   {
+    "level": 4,
+    "name": "Gestion de la paie"
+   },
+   {
+    "level": 5,
+    "name": "Communication"
+   },
+   {
+    "level": 5,
+    "name": "Excel"
+   },
+   {
+    "level": 2,
+    "name": "Leadership"
+   },
+   {
+    "level": 1,
+    "name": "PyTorch"
+   },
+   {
+    "level": 2,
+    "name": "Comptabilité"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 2.5,
+  "id": "S0037",
+  "metier": "Développeur web",
+  "mobile": true,
+  "region": "Marrakech-Safi",
+  "skills": [
+   {
+    "level": 1,
+    "name": "JavaScript"
+   },
+   {
+    "level": 2,
+    "name": "React"
+   },
+   {
+    "level": 5,
+    "name": "Node.js"
+   },
+   {
+    "level": 3,
+    "name": "api restful"
+   },
+   {
+    "level": 3,
+    "name": "Git"
+   },
+   {
+    "level": 5,
+    "name": "SQL"
+   },
+   {
+    "level": 3,
+    "name": "HTML/CSS"
+   },
+   {
+    "level": 4,
+    "name": "python3"
+   },
+   {
+    "level": 3,
+    "name": "PostgreSQL"
+   }
+  ]
+ },
+ {
+  "education_level": 4,
+  "experience_years": 7.5,
+  "id": "S0038",
+  "metier": "Data scientist",
+  "mobile": true,
+  "region": "Fès-Meknès",
+  "skills": [
+   {
+    "level": 5,
+    "name": "t-sql"
+   },
+   {
+    "level": 5,
+    "name": "pandas"
+   },
+   {
+    "level": 3,
+    "name": "scikit learn"
+   },
+   {
+    "level": 4,
+    "name": "Machine Learning"
+   },
+   {
+    "level": 4,
+    "name": "Power BI"
+   },
+   {
+    "level": 3,
+    "name": "analyse statistique"
+   }
+  ]
+ },
+ {
+  "education_level": 5,
+  "experience_years": 11.0,
+  "id": "S0039",
+  "metier": "Ingénieur DevOps",
+  "mobile": false,
+  "region": "Fès-Meknès",
+  "skills": [
+   {
+    "level": 4,
+    "name": "Docker"
+   },
+   {
+    "level": 4,
+    "name": "Kubernetes"
+   },
+   {
+    "level": 5,
+    "name": "déploiement continu"
+   },
+   {
+    "level": 3,
+    "name": "Linux"
+   },
+   {
+    "level": 5,
+    "name": "Terraform"
+   },
+   {
+    "level": 3,
+    "name": "SIEM"
+   }
+  ]
+ },
+ {
+  "education_level": 1,
+  "experience_years": 9.0,
+  "id": "S0040",
+  "metier": "Chargé de marketing digital",
+  "mobile": true,
+  "region": "Casablanca-Settat",
+  "skills": [
+   {
+    "level": 2,
+    "name": "webmarketing"
+   },
+   {
+    "level": 3,
+    "name": "SEO"
+   },
+   {
+    "level": 5,
+    "name": "web analytics"
+   },
+   {
+    "level": 2,
+    "name": "Excel"
+   },
+   {
+    "level": 1,
+    "name": "pilotage de projet"
+   }
+  ]
+ },
+ {
+  "education_level": 4,
+  "experience_years": 11.0,
+  "id": "S0041",
+  "metier": "Comptable",
+  "mobile": false,
+  "region": "Souss-Massa",
+  "skills": [
+   {
+    "level": 4,
+    "name": "Excel"
+   },
+   {
+    "level": 5,
+    "name": "sap erp"
+   },
+   {
+    "level": 2,
+    "name": "Gestion de la paie"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 9.0,
+  "id": "S0042",
+  "metier": "Chargé de recrutement",
+  "mobile": false,
+  "region": "Marrakech-Safi",
+  "skills": [
+   {
+    "level": 5,
+    "name": "talent acquisition"
+   },
+   {
+    "level": 4,
+    "name": "Gestion de la paie"
+   },
+   {
+    "level": 3,
+    "name": "Communication"
+   },
+   {
+    "level": 4,
+    "name": "tableaux croisés dynamiques"
+   },
+   {
+    "level": 1,
+    "name": "Travail en équipe"
+   },
+   {
+    "level": 4,
+    "name": "project management"
+   },
+   {
+    "level": 1,
+    "name": "OCR"
+   },
+   {
+    "level": 2,
+    "name": "Docker"
+   }
+  ]
+ },
+ {
+  "education_level": 5,
+  "experience_years": 9.5,
+  "id": "S0043",
+  "metier": "Développeur web",
+  "mobile": false,
+  "region": "Marrakech-Safi",
+  "skills": [
+   {
+    "level": 5,
+    "name": "React"
+   },
+   {
+    "level": 2,
+    "name": "Node.js"
+   },
+   {
+    "level": 2,
+    "name": "REST API"
+   },
+   {
+    "level": 4,
+    "name": "Git"
+   },
+   {
+    "level": 5,
+    "name": "SQL"
+   },
+   {
+    "level": 2,
+    "name": "Python"
+   },
+   {
+    "level": 2,
+    "name": "Redis"
+   }
+  ]
+ },
+ {
+  "education_level": 4,
+  "experience_years": 7.5,
+  "id": "S0044",
+  "metier": "Data scientist",
+  "mobile": false,
+  "region": "Fès-Meknès",
+  "skills": [
+   {
+    "level": 3,
+    "name": "Python"
+   },
+   {
+    "level": 5,
+    "name": "SQL"
+   },
+   {
+    "level": 5,
+    "name": "pandas"
+   },
+   {
+    "level": 3,
+    "name": "scikit-learn"
+   },
+   {
+    "level": 2,
+    "name": "apprentissage statistique"
+   },
+   {
+    "level": 5,
+    "name": "NumPy"
+   },
+   {
+    "level": 1,
+    "name": "neural networks"
+   },
+   {
+    "level": 4,
+    "name": "Docker"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 9.0,
+  "id": "S0045",
+  "metier": "Ingénieur DevOps",
+  "mobile": false,
+  "region": "Fès-Meknès",
+  "skills": [
+   {
+    "level": 4,
+    "name": "conteneurs"
+   },
+   {
+    "level": 5,
+    "name": "Kubernetes"
+   },
+   {
+    "level": 5,
+    "name": "Linux"
+   },
+   {
+    "level": 1,
+    "name": "Ansible"
+   },
+   {
+    "level": 3,
+    "name": "AWS"
+   },
+   {
+    "level": 4,
+    "name": "Nginx"
+   },
+   {
+    "level": 2,
+    "name": "pandas"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 7.0,
+  "id": "S0046",
+  "metier": "Chargé de marketing digital",
+  "mobile": false,
+  "region": "Rabat-Salé-Kénitra",
+  "skills": [
+   {
+    "level": 4,
+    "name": "Google Analytics"
+   },
+   {
+    "level": 3,
+    "name": "Excel"
+   },
+   {
+    "level": 2,
+    "name": "Gestion de projet"
+   }
+  ]
+ },
+ {
+  "education_level": 2,
+  "experience_years": 4.5,
+  "id": "S0047",
+  "metier": "Comptable",
+  "mobile": false,
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "skills": [
+   {
+    "level": 3,
+    "name": "Excel"
+   },
+   {
+    "level": 3,
+    "name": "paie"
+   },
+   {
+    "level": 4,
+    "name": "communication écrite"
+   },
+   {
+    "level": 2,
+    "name": "Laravel"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 8.0,
+  "id": "S0048",
+  "metier": "Chargé de recrutement",
+  "mobile": false,
+  "region": "Fès-Meknès",
+  "skills": [
+   {
+    "level": 2,
+    "name": "Communication"
+   },
+   {
+    "level": 4,
+    "name": "microsoft excel"
+   },
+   {
+    "level": 2,
+    "name": "Leadership"
+   },
+   {
+    "level": 2,
+    "name": "Travail en équipe"
+   },
+   {
+    "level": 3,
+    "name": "TensorFlow"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 6.0,
+  "id": "S0049",
+  "metier": "Développeur web",
+  "mobile": false,
+  "region": "Rabat-Salé-Kénitra",
+  "skills": [
+   {
+    "level": 5,
+    "name": "JavaScript"
+   },
+   {
+    "level": 4,
+    "name": "Node.js"
+   },
+   {
+    "level": 5,
+    "name": "services rest"
+   },
+   {
+    "level": 4,
+    "name": "Git"
+   },
+   {
+    "level": 5,
+    "name": "requêtes sql"
+   },
+   {
+    "level": 5,
+    "name": "Docker"
+   },
+   {
+    "level": 1,
+    "name": "postgres"
+   },
+   {
+    "level": 3,
+    "name": "Gestion de la paie"
+   },
+   {
+    "level": 1,
+    "name": "Bash"
+   }
+  ]
+ },
+ {
+  "education_level": 5,
+  "experience_years": 8.5,
+  "id": "S0050",
+  "metier": "Data scientist",
+  "mobile": false,
+  "region": "Casablanca-Settat",
+  "skills": [
+   {
+    "level": 3,
+    "name": "Python"
+   },
+   {
+    "level": 5,
+    "name": "scikit-learn"
+   },
+   {
+    "level": 2,
+    "name": "Machine Learning"
+   },
+   {
+    "level": 2,
+    "name": "NumPy"
+   },
+   {
+    "level": 1,
+    "name": "Deep Learning"
+   },
+   {
+    "level": 1,
+    "name": "Statistiques"
+   },
+   {
+    "level": 2,
+    "name": "PostgreSQL"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 7.5,
+  "id": "S0051",
+  "metier": "Ingénieur DevOps",
+  "mobile": false,
+  "region": "Souss-Massa",
+  "skills": [
+   {
+    "level": 4,
+    "name": "helm"
+   },
+   {
+    "level": 5,
+    "name": "CI/CD"
+   },
+   {
+    "level": 5,
+    "name": "Linux"
+   },
+   {
+    "level": 4,
+    "name": "bitbucket"
+   },
+   {
+    "level": 3,
+    "name": "Terraform"
+   },
+   {
+    "level": 2,
+    "name": "Ansible"
+   },
+   {
+    "level": 2,
+    "name": "SAP"
+   },
+   {
+    "level": 2,
+    "name": "NLP"
+   }
+  ]
+ },
+ {
+  "education_level": 5,
+  "experience_years": 10.0,
+  "id": "S0052",
+  "metier": "Chargé de marketing digital",
+  "mobile": true,
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "skills": [
+   {
+    "level": 4,
+    "name": "Marketing digital"
+   },
+   {
+    "level": 5,
+    "name": "SEO"
+   },
+   {
+    "level": 4,
+    "name": "web analytics"
+   },
+   {
+    "level": 4,
+    "name": "Communication"
+   },
+   {
+    "level": 4,
+    "name": "Gestion de projet"
+   },
+   {
+    "level": 2,
+    "name": "Flutter"
+   }
+  ]
+ },
+ {
+  "education_level": 5,
+  "experience_years": 10.5,
+  "id": "S0053",
+  "metier": "Comptable",
+  "mobile": true,
+  "region": "Casablanca-Settat",
+  "skills": [
+   {
+    "level": 3,
+    "name": "comptabilité analytique"
+   },
+   {
+    "level": 5,
+    "name": "Excel"
+   },
+   {
+    "level": 1,
+    "name": "Gestion de la paie"
+   }
+  ]
+ },
+ {
+  "education_level": 2,
+  "experience_years": 0.0,
+  "id": "S0054",
+  "metier": "Chargé de recrutement",
+  "mobile": false,
+  "region": "Casablanca-Settat",
+  "skills": [
+   {
+    "level": 2,
+    "name": "sourcing"
+   },
+   {
+    "level": 4,
+    "name": "communication orale"
+   },
+   {
+    "level": 5,
+    "name": "microsoft excel"
+   },
+   {
+    "level": 1,
+    "name": "Django"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 7.5,
+  "id": "S0055",
+  "metier": "Développeur web",
+  "mobile": false,
+  "region": "Marrakech-Safi",
+  "skills": [
+   {
+    "level": 4,
+    "name": "JavaScript"
+   },
+   {
+    "level": 2,
+    "name": "React"
+   },
+   {
+    "level": 5,
+    "name": "Git"
+   },
+   {
+    "level": 1,
+    "name": "conteneurs"
+   },
+   {
+    "level": 3,
+    "name": "HTML/CSS"
+   },
+   {
+    "level": 2,
+    "name": "Python"
+   },
+   {
+    "level": 1,
+    "name": "Kotlin"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 4.5,
+  "id": "S0056",
+  "metier": "Data scientist",
+  "mobile": true,
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "skills": [
+   {
+    "level": 5,
+    "name": "SQL"
+   },
+   {
+    "level": 5,
+    "name": "pandas"
+   },
+   {
+    "level": 3,
+    "name": "Machine Learning"
+   },
+   {
+    "level": 2,
+    "name": "numpy"
+   },
+   {
+    "level": 2,
+    "name": "Git"
+   }
+  ]
+ },
+ {
+  "education_level": 2,
+  "experience_years": 11.0,
+  "id": "S0057",
+  "metier": "Ingénieur DevOps",
+  "mobile": false,
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "skills": [
+   {
+    "level": 4,
+    "name": "Docker"
+   },
+   {
+    "level": 5,
+    "name": "Kubernetes"
+   },
+   {
+    "level": 4,
+    "name": "jenkins"
+   },
+   {
+    "level": 3,
+    "name": "Linux"
+   },
+   {
+    "level": 5,
+    "name": "version control"
+   },
+   {
+    "level": 3,
+    "name": "Terraform"
+   },
+   {
+    "level": 2,
+    "name": "AWS"
+   },
+   {
+    "level": 4,
+    "name": "scripts shell"
+   },
+   {
+    "level": 3,
+    "name": "PostgreSQL"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 3.5,
+  "id": "S0058",
+  "metier": "Chargé de marketing digital",
+  "mobile": false,
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "skills": [
+   {
+    "level": 4,
+    "name": "Marketing digital"
+   },
+   {
+    "level": 4,
+    "name": "référencement"
+   },
+   {
+    "level": 5,
+    "name": "web analytics"
+   },
+   {
+    "level": 5,
+    "name": "Communication"
+   }
+  ]
+ },
+ {
+  "education_level": 1,
+  "experience_years": 6.0,
+  "id": "S0059",
+  "metier": "Comptable",
+  "mobile": false,
+  "region": "Souss-Massa",
+  "skills": [
+   {
+    "level": 3,
+    "name": "Comptabilité"
+   },
+   {
+    "level": 2,
+    "name": "Excel"
+   },
+   {
+    "level": 5,
+    "name": "SAP"
+   },
+   {
+    "level": 2,
+    "name": "payroll"
+   },
+   {
+    "level": 2,
+    "name": "Communication"
+   },
+   {
+    "level": 3,
+    "name": "Travail en équipe"
+   },
+   {
+    "level": 4,
+    "name": "Flutter"
+   }
+  ]
+ },
+ {
+  "education_level": 2,
+  "experience_years": 6.5,
+  "id": "S0060",
+  "metier": "Chargé de recrutement",
+  "mobile": false,
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "skills": [
+   {
+    "level": 5,
+    "name": "Recrutement"
+   },
+   {
+    "level": 3,
+    "name": "Gestion de la paie"
+   },
+   {
+    "level": 2,
+    "name": "Communication"
+   },
+   {
+    "level": 3,
+    "name": "Transformers"
+   },
+   {
+    "level": 2,
+    "name": "tableau desktop"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 11.5,
+  "id": "S0061",
+  "metier": "Développeur web",
+  "mobile": false,
+  "region": "Marrakech-Safi",
+  "skills": [
+   {
+    "level": 4,
+    "name": "ecmascript"
+   },
+   {
+    "level": 5,
+    "name": "React"
+   },
+   {
+    "level": 3,
+    "name": "Node.js"
+   },
+   {
+    "level": 5,
+    "name": "api rest"
+   },
+   {
+    "level": 4,
+    "name": "Git"
+   },
+   {
+    "level": 4,
+    "name": "Docker"
+   },
+   {
+    "level": 3,
+    "name": "scikit-learn"
+   }
+  ]
+ },
+ {
+  "education_level": 2,
+  "experience_years": 10.0,
+  "id": "S0062",
+  "metier": "Data scientist",
+  "mobile": false,
+  "region": "Souss-Massa",
+  "skills": [
+   {
+    "level": 4,
+    "name": "Python"
+   },
+   {
+    "level": 1,
+    "name": "requêtes sql"
+   },
+   {
+    "level": 1,
+    "name": "pandas"
+   },
+   {
+    "level": 4,
+    "name": "scikit-learn"
+   },
+   {
+    "level": 3,
+    "name": "Machine Learning"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 6.5,
+  "id": "S0063",
+  "metier": "Ingénieur DevOps",
+  "mobile": false,
+  "region": "Souss-Massa",
+  "skills": [
+   {
+    "level": 4,
+    "name": "docker compose"
+   },
+   {
+    "level": 5,
+    "name": "helm"
+   },
+   {
+    "level": 4,
+    "name": "CI/CD"
+   },
+   {
+    "level": 2,
+    "name": "Git"
+   },
+   {
+    "level": 5,
+    "name": "Terraform"
+   },
+   {
+    "level": 4,
+    "name": "C++"
+   },
+   {
+    "level": 4,
+    "name": "PyTorch"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 1.0,
+  "id": "S0064",
+  "metier": "Chargé de marketing digital",
+  "mobile": true,
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "skills": [
+   {
+    "level": 5,
+    "name": "Communication"
+   },
+   {
+    "level": 3,
+    "name": "pilotage de projet"
+   },
+   {
+    "level": 1,
+    "name": "pandas"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 3.5,
+  "id": "S0065",
+  "metier": "Comptable",
+  "mobile": true,
+  "region": "Souss-Massa",
+  "skills": [
+   {
+    "level": 2,
+    "name": "Comptabilité"
+   },
+   {
+    "level": 4,
+    "name": "Excel"
+   },
+   {
+    "level": 4,
+    "name": "sap erp"
+   },
+   {
+    "level": 3,
+    "name": "Gestion de la paie"
+   },
+   {
+    "level": 2,
+    "name": "communication orale"
+   }
+  ]
+ },
+ {
+  "education_level": 1,
+  "experience_years": 1.0,
+  "id": "S0066",
+  "metier": "Chargé de recrutement",
+  "mobile": true,
+  "region": "Marrakech-Safi",
+  "skills": [
+   {
+    "level": 3,
+    "name": "Recrutement"
+   },
+   {
+    "level": 4,
+    "name": "Gestion de la paie"
+   },
+   {
+    "level": 4,
+    "name": "Communication"
+   },
+   {
+    "level": 2,
+    "name": "Excel"
+   }
+  ]
+ },
+ {
+  "education_level": 4,
+  "experience_years": 0.0,
+  "id": "S0067",
+  "metier": "Développeur web",
+  "mobile": true,
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "skills": [
+   {
+    "level": 4,
+    "name": "nodejs"
+   },
+   {
+    "level": 5,
+    "name": "REST API"
+   },
+   {
+    "level": 3,
+    "name": "t-sql"
+   },
+   {
+    "level": 3,
+    "name": "TypeScript"
+   },
+   {
+    "level": 1,
+    "name": "Docker"
+   },
+   {
+    "level": 3,
+    "name": "python3"
+   },
+   {
+    "level": 1,
+    "name": "PostgreSQL"
+   }
+  ]
+ },
+ {
+  "education_level": 4,
+  "experience_years": 8.5,
+  "id": "S0068",
+  "metier": "Data scientist",
+  "mobile": false,
+  "region": "Souss-Massa",
+  "skills": [
+   {
+    "level": 1,
+    "name": "Python"
+   },
+   {
+    "level": 4,
+    "name": "requêtes sql"
+   },
+   {
+    "level": 4,
+    "name": "pandas"
+   },
+   {
+    "level": 3,
+    "name": "scikit learn"
+   },
+   {
+    "level": 2,
+    "name": "Machine Learning"
+   },
+   {
+    "level": 1,
+    "name": "neural networks"
+   },
+   {
+    "level": 5,
+    "name": "Git"
+   },
+   {
+    "level": 1,
+    "name": "Docker"
+   },
+   {
+    "level": 1,
+    "name": "Power BI"
+   },
+   {
+    "level": 1,
+    "name": "TypeScript"
+   }
+  ]
+ },
+ {
+  "education_level": 2,
+  "experience_years": 6.5,
+  "id": "S0069",
+  "metier": "Ingénieur DevOps",
+  "mobile": false,
+  "region": "Fès-Meknès",
+  "skills": [
+   {
+    "level": 4,
+    "name": "Git"
+   },
+   {
+    "level": 1,
+    "name": "infrastructure as code"
+   },
+   {
+    "level": 2,
+    "name": "AWS"
+   },
+   {
+    "level": 2,
+    "name": "Python"
+   },
+   {
+    "level": 1,
+    "name": "mongo"
+   },
+   {
+    "level": 4,
+    "name": "C#"
+   }
+  ]
+ },
+ {
+  "education_level": 5,
+  "experience_years": 6.0,
+  "id": "S0070",
+  "metier": "Chargé de marketing digital",
+  "mobile": false,
+  "region": "Fès-Meknès",
+  "skills": [
+   {
+    "level": 4,
+    "name": "SEO"
+   },
+   {
+    "level": 4,
+    "name": "Communication"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 3.5,
+  "id": "S0071",
+  "metier": "Comptable",
+  "mobile": false,
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "skills": [
+   {
+    "level": 5,
+    "name": "Comptabilité"
+   },
+   {
+    "level": 4,
+    "name": "Excel"
+   },
+   {
+    "level": 3,
+    "name": "SAP"
+   },
+   {
+    "level": 4,
+    "name": "Communication"
+   },
+   {
+    "level": 1,
+    "name": "Travail en équipe"
+   },
+   {
+    "level": 1,
+    "name": "forecasting"
+   },
+   {
+    "level": 2,
+    "name": "Bash"
+   }
+  ]
+ },
+ {
+  "education_level": 2,
+  "experience_years": 3.5,
+  "id": "S0072",
+  "metier": "Chargé de recrutement",
+  "mobile": true,
+  "region": "Casablanca-Settat",
+  "skills": [
+   {
+    "level": 2,
+    "name": "Recrutement"
+   },
+   {
+    "level": 5,
+    "name": "payroll"
+   },
+   {
+    "level": 4,
+    "name": "Communication"
+   },
+   {
+    "level": 4,
+    "name": "Excel"
+   },
+   {
+    "level": 2,
+    "name": "spaCy"
+   }
+  ]
+ },
+ {
+  "education_level": 2,
+  "experience_years": 9.0,
+  "id": "S0073",
+  "metier": "Développeur web",
+  "mobile": false,
+  "region": "Casablanca-Settat",
+  "skills": [
+   {
+    "level": 2,
+    "name": "JavaScript"
+   },
+   {
+    "level": 4,
+    "name": "reactjs"
+   },
+   {
+    "level": 5,
+    "name": "Node.js"
+   },
+   {
+    "level": 5,
+    "name": "gitlab"
+   },
+   {
+    "level": 4,
+    "name": "SQL"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 9.5,
+  "id": "S0074",
+  "metier": "Data scientist",
+  "mobile": false,
+  "region": "Souss-Massa",
+  "skills": [
+   {
+    "level": 5,
+    "name": "pandas"
+   },
+   {
+    "level": 4,
+    "name": "sklearn"
+   },
+   {
+    "level": 2,
+    "name": "Machine Learning"
+   },
+   {
+    "level": 2,
+    "name": "statistiques descriptives"
+   }
+  ]
+ },
+ {
+  "education_level": 1,
+  "experience_years": 11.0,
+  "id": "S0075",
+  "metier": "Ingénieur DevOps",
+  "mobile": false,
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "skills": [
+   {
+    "level": 2,
+    "name": "Kubernetes"
+   },
+   {
+    "level": 5,
+    "name": "CI/CD"
+   },
+   {
+    "level": 2,
+    "name": "Linux"
+   },
+   {
+    "level": 5,
+    "name": "Git"
+   },
+   {
+    "level": 4,
+    "name": "Terraform"
+   },
+   {
+    "level": 1,
+    "name": "AWS"
+   },
+   {
+    "level": 3,
+    "name": "scripts shell"
+   }
+  ]
+ },
+ {
+  "education_level": 2,
+  "experience_years": 7.5,
+  "id": "S0076",
+  "metier": "Chargé de marketing digital",
+  "mobile": false,
+  "region": "Marrakech-Safi",
+  "skills": [
+   {
+    "level": 4,
+    "name": "Communication"
+   },
+   {
+    "level": 4,
+    "name": "Gestion de projet"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 7.5,
+  "id": "S0077",
+  "metier": "Comptable",
+  "mobile": true,
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "skills": [
+   {
+    "level": 4,
+    "name": "comptabilité analytique"
+   },
+   {
+    "level": 5,
+    "name": "Excel"
+   },
+   {
+    "level": 4,
+    "name": "SAP"
+   },
+   {
+    "level": 5,
+    "name": "Gestion de la paie"
+   },
+   {
+    "level": 4,
+    "name": "Communication"
+   }
+  ]
+ },
+ {
+  "education_level": 4,
+  "experience_years": 1.5,
+  "id": "S0078",
+  "metier": "Chargé de recrutement",
+  "mobile": true,
+  "region": "Rabat-Salé-Kénitra",
+  "skills": [
+   {
+    "level": 2,
+    "name": "Recrutement"
+   },
+   {
+    "level": 3,
+    "name": "payroll"
+   },
+   {
+    "level": 3,
+    "name": "Excel"
+   },
+   {
+    "level": 3,
+    "name": "pilotage de projet"
+   }
+  ]
+ },
+ {
+  "education_level": 4,
+  "experience_years": 11.0,
+  "id": "S0079",
+  "metier": "Développeur web",
+  "mobile": false,
+  "region": "Rabat-Salé-Kénitra",
+  "skills": [
+   {
+    "level": 3,
+    "name": "JavaScript"
+   },
+   {
+    "level": 2,
+    "name": "Node.js"
+   },
+   {
+    "level": 5,
+    "name": "REST API"
+   },
+   {
+    "level": 4,
+    "name": "HTML/CSS"
+   },
+   {
+    "level": 4,
+    "name": "Python"
+   },
+   {
+    "level": 4,
+    "name": "PostgreSQL"
+   },
+   {
+    "level": 1,
+    "name": "Go"
+   },
+   {
+    "level": 2,
+    "name": "r language"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 9.5,
+  "id": "S0080",
+  "metier": "Data scientist",
+  "mobile": false,
+  "region": "Souss-Massa",
+  "skills": [
+   {
+    "level": 2,
+    "name": "Python"
+   },
+   {
+    "level": 3,
+    "name": "t-sql"
+   },
+   {
+    "level": 4,
+    "name": "pandas"
+   },
+   {
+    "level": 1,
+    "name": "scikit-learn"
+   },
+   {
+    "level": 4,
+    "name": "Deep Learning"
+   },
+   {
+    "level": 4,
+    "name": "analyse statistique"
+   },
+   {
+    "level": 3,
+    "name": "r language"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 0.5,
+  "id": "S0081",
+  "metier": "Ingénieur DevOps",
+  "mobile": false,
+  "region": "Marrakech-Safi",
+  "skills": [
+   {
+    "level": 5,
+    "name": "Docker"
+   },
+   {
+    "level": 3,
+    "name": "Linux"
+   },
+   {
+    "level": 5,
+    "name": "Git"
+   },
+   {
+    "level": 2,
+    "name": "Terraform"
+   },
+   {
+    "level": 3,
+    "name": "Bash"
+   },
+   {
+    "level": 1,
+    "name": "Nginx"
+   },
+   {
+    "level": 2,
+    "name": "Azure"
+   }
+  ]
+ },
+ {
+  "education_level": 2,
+  "experience_years": 2.0,
+  "id": "S0082",
+  "metier": "Chargé de marketing digital",
+  "mobile": false,
+  "region": "Rabat-Salé-Kénitra",
+  "skills": [
+   {
+    "level": 4,
+    "name": "Google Analytics"
+   },
+   {
+    "level": 3,
+    "name": "communication écrite"
+   },
+   {
+    "level": 5,
+    "name": "microsoft excel"
+   },
+   {
+    "level": 4,
+    "name": "power bi desktop"
+   },
+   {
+    "level": 3,
+    "name": "Leadership"
+   }
+  ]
+ },
+ {
+  "education_level": 4,
+  "experience_years": 10.0,
+  "id": "S0083",
+  "metier": "Comptable",
+  "mobile": false,
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "skills": [
+   {
+    "level": 2,
+    "name": "elastic search"
+   },
+   {
+    "level": 1,
+    "name": "modèles transformers"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 2.0,
+  "id": "S0084",
+  "metier": "Chargé de recrutement",
+  "mobile": true,
+  "region": "Souss-Massa",
+  "skills": [
+   {
+    "level": 3,
+    "name": "Recrutement"
+   },
+   {
+    "level": 4,
+    "name": "paie"
+   },
+   {
+    "level": 2,
+    "name": "Communication"
+   },
+   {
+    "level": 1,
+    "name": "pilotage de projet"
+   },
+   {
+    "level": 2,
+    "name": "Google Analytics"
+   },
+   {
+    "level": 2,
+    "name": "zapier"
+   }
+  ]
+ },
+ {
+  "education_level": 2,
+  "experience_years": 2.0,
+  "id": "S0085",
+  "metier": "Développeur web",
+  "mobile": true,
+  "region": "Fès-Meknès",
+  "skills": [
+   {
+    "level": 2,
+    "name": "React"
+   },
+   {
+    "level": 3,
+    "name": "Node.js"
+   },
+   {
+    "level": 2,
+    "name": "REST API"
+   },
+   {
+    "level": 2,
+    "name": "Git"
+   },
+   {
+    "level": 1,
+    "name": "SQL"
+   },
+   {
+    "level": 2,
+    "name": "TypeScript"
+   },
+   {
+    "level": 2,
+    "name": "HTML/CSS"
+   },
+   {
+    "level": 2,
+    "name": "postgres"
+   },
+   {
+    "level": 3,
+    "name": "OCR"
+   }
+  ]
+ },
+ {
+  "education_level": 2,
+  "experience_years": 0.0,
+  "id": "S0086",
+  "metier": "Data scientist",
+  "mobile": false,
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "skills": [
+   {
+    "level": 3,
+    "name": "python3"
+   },
+   {
+    "level": 5,
+    "name": "pl/sql"
+   },
+   {
+    "level": 5,
+    "name": "scikit-learn"
+   },
+   {
+    "level": 3,
+    "name": "Machine Learning"
+   },
+   {
+    "level": 4,
+    "name": "Git"
+   },
+   {
+    "level": 3,
+    "name": "Statistiques"
+   },
+   {
+    "level": 1,
+    "name": "Travail en équipe"
+   },
+   {
+    "level": 2,
+    "name": "Leadership"
+   }
+  ]
+ },
+ {
+  "education_level": 5,
+  "experience_years": 1.0,
+  "id": "S0087",
+  "metier": "Ingénieur DevOps",
+  "mobile": false,
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "skills": [
+   {
+    "level": 5,
+    "name": "Docker"
+   },
+   {
+    "level": 1,
+    "name": "helm"
+   },
+   {
+    "level": 4,
+    "name": "CI/CD"
+   },
+   {
+    "level": 3,
+    "name": "Linux"
+   },
+   {
+    "level": 4,
+    "name": "Terraform"
+   },
+   {
+    "level": 3,
+    "name": "MLOps"
+   }
+  ]
+ },
+ {
+  "education_level": 4,
+  "experience_years": 4.5,
+  "id": "S0088",
+  "metier": "Chargé de marketing digital",
+  "mobile": true,
+  "region": "Souss-Massa",
+  "skills": [
+   {
+    "level": 5,
+    "name": "Marketing digital"
+   },
+   {
+    "level": 2,
+    "name": "SEO"
+   },
+   {
+    "level": 2,
+    "name": "Communication"
+   },
+   {
+    "level": 4,
+    "name": "Excel"
+   },
+   {
+    "level": 2,
+    "name": "Power BI"
+   },
+   {
+    "level": 3,
+    "name": "Kotlin"
+   }
+  ]
+ },
+ {
+  "education_level": 4,
+  "experience_years": 8.5,
+  "id": "S0089",
+  "metier": "Comptable",
+  "mobile": false,
+  "region": "Fès-Meknès",
+  "skills": [
+   {
+    "level": 5,
+    "name": "Excel"
+   },
+   {
+    "level": 4,
+    "name": "SAP"
+   },
+   {
+    "level": 5,
+    "name": "Gestion de la paie"
+   },
+   {
+    "level": 3,
+    "name": "Communication"
+   }
+  ]
+ },
+ {
+  "education_level": 2,
+  "experience_years": 5.0,
+  "id": "S0090",
+  "metier": "Chargé de recrutement",
+  "mobile": false,
+  "region": "Marrakech-Safi",
+  "skills": [
+   {
+    "level": 2,
+    "name": "Gestion de la paie"
+   },
+   {
+    "level": 3,
+    "name": "Communication"
+   },
+   {
+    "level": 4,
+    "name": "microsoft excel"
+   },
+   {
+    "level": 2,
+    "name": "Travail en équipe"
+   },
+   {
+    "level": 2,
+    "name": "Gestion de projet"
+   },
+   {
+    "level": 1,
+    "name": "Power BI"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 7.0,
+  "id": "S0091",
+  "metier": "Développeur web",
+  "mobile": false,
+  "region": "Souss-Massa",
+  "skills": [
+   {
+    "level": 5,
+    "name": "JavaScript"
+   },
+   {
+    "level": 4,
+    "name": "react js"
+   },
+   {
+    "level": 3,
+    "name": "REST API"
+   },
+   {
+    "level": 2,
+    "name": "Git"
+   },
+   {
+    "level": 2,
+    "name": "SQL"
+   },
+   {
+    "level": 2,
+    "name": "Docker"
+   },
+   {
+    "level": 1,
+    "name": "SIEM"
+   }
+  ]
+ },
+ {
+  "education_level": 1,
+  "experience_years": 10.0,
+  "id": "S0092",
+  "metier": "Data scientist",
+  "mobile": false,
+  "region": "Casablanca-Settat",
+  "skills": [
+   {
+    "level": 3,
+    "name": "Python"
+   },
+   {
+    "level": 3,
+    "name": "SQL"
+   },
+   {
+    "level": 4,
+    "name": "pandas"
+   },
+   {
+    "level": 2,
+    "name": "Machine Learning"
+   },
+   {
+    "level": 2,
+    "name": "Deep Learning"
+   },
+   {
+    "level": 3,
+    "name": "Power BI"
+   },
+   {
+    "level": 4,
+    "name": "statistique inférentielle"
+   },
+   {
+    "level": 1,
+    "name": "Django"
+   }
+  ]
+ },
+ {
+  "education_level": 1,
+  "experience_years": 2.0,
+  "id": "S0093",
+  "metier": "Ingénieur DevOps",
+  "mobile": false,
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "skills": [
+   {
+    "level": 2,
+    "name": "Docker"
+   },
+   {
+    "level": 4,
+    "name": "Git"
+   },
+   {
+    "level": 5,
+    "name": "Terraform"
+   },
+   {
+    "level": 1,
+    "name": "Bash"
+   },
+   {
+    "level": 1,
+    "name": "Nginx"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 10.5,
+  "id": "S0094",
+  "metier": "Chargé de marketing digital",
+  "mobile": true,
+  "region": "Fès-Meknès",
+  "skills": [
+   {
+    "level": 2,
+    "name": "Marketing digital"
+   },
+   {
+    "level": 4,
+    "name": "SEO"
+   },
+   {
+    "level": 4,
+    "name": "Google Analytics"
+   }
+  ]
+ },
+ {
+  "education_level": 4,
+  "experience_years": 11.5,
+  "id": "S0095",
+  "metier": "Comptable",
+  "mobile": false,
+  "region": "Rabat-Salé-Kénitra",
+  "skills": [
+   {
+    "level": 4,
+    "name": "Comptabilité"
+   },
+   {
+    "level": 2,
+    "name": "Excel"
+   },
+   {
+    "level": 5,
+    "name": "paie"
+   },
+   {
+    "level": 1,
+    "name": "Transformers"
+   }
+  ]
+ },
+ {
+  "education_level": 4,
+  "experience_years": 9.0,
+  "id": "S0096",
+  "metier": "Chargé de recrutement",
+  "mobile": false,
+  "region": "Marrakech-Safi",
+  "skills": [
+   {
+    "level": 4,
+    "name": "Communication"
+   },
+   {
+    "level": 5,
+    "name": "Gestion de projet"
+   },
+   {
+    "level": 1,
+    "name": "SQL"
+   },
+   {
+    "level": 3,
+    "name": "JavaScript"
+   }
+  ]
+ },
+ {
+  "education_level": 2,
+  "experience_years": 4.5,
+  "id": "S0097",
+  "metier": "Développeur web",
+  "mobile": false,
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "skills": [
+   {
+    "level": 5,
+    "name": "JavaScript"
+   },
+   {
+    "level": 3,
+    "name": "React"
+   },
+   {
+    "level": 5,
+    "name": "Node.js"
+   },
+   {
+    "level": 4,
+    "name": "api rest"
+   },
+   {
+    "level": 4,
+    "name": "Git"
+   },
+   {
+    "level": 3,
+    "name": "Docker"
+   },
+   {
+    "level": 1,
+    "name": "Python"
+   }
+  ]
+ },
+ {
+  "education_level": 4,
+  "experience_years": 6.0,
+  "id": "S0098",
+  "metier": "Data scientist",
+  "mobile": false,
+  "region": "Fès-Meknès",
+  "skills": [
+   {
+    "level": 4,
+    "name": "pl/sql"
+   },
+   {
+    "level": 2,
+    "name": "pandas"
+   },
+   {
+    "level": 4,
+    "name": "Machine Learning"
+   },
+   {
+    "level": 4,
+    "name": "Docker"
+   },
+   {
+    "level": 4,
+    "name": "Statistiques"
+   }
+  ]
+ },
+ {
+  "education_level": 2,
+  "experience_years": 9.5,
+  "id": "S0099",
+  "metier": "Ingénieur DevOps",
+  "mobile": false,
+  "region": "Fès-Meknès",
+  "skills": [
+   {
+    "level": 3,
+    "name": "Kubernetes"
+   },
+   {
+    "level": 4,
+    "name": "déploiement continu"
+   },
+   {
+    "level": 5,
+    "name": "Linux"
+   },
+   {
+    "level": 3,
+    "name": "Ansible"
+   },
+   {
+    "level": 4,
+    "name": "Python"
+   },
+   {
+    "level": 2,
+    "name": "scripts shell"
+   },
+   {
+    "level": 2,
+    "name": "Nginx"
+   },
+   {
+    "level": 3,
+    "name": "encadrement d'équipe"
+   }
+  ]
+ },
+ {
+  "education_level": 4,
+  "experience_years": 6.0,
+  "id": "S0100",
+  "metier": "Chargé de marketing digital",
+  "mobile": false,
+  "region": "Fès-Meknès",
+  "skills": [
+   {
+    "level": 5,
+    "name": "Marketing digital"
+   },
+   {
+    "level": 3,
+    "name": "SEO"
+   },
+   {
+    "level": 3,
+    "name": "Communication"
+   },
+   {
+    "level": 4,
+    "name": "tableaux croisés dynamiques"
+   },
+   {
+    "level": 1,
+    "name": "power bi desktop"
+   },
+   {
+    "level": 4,
+    "name": "Gestion de projet"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 4.0,
+  "id": "S0101",
+  "metier": "Comptable",
+  "mobile": false,
+  "region": "Fès-Meknès",
+  "skills": [
+   {
+    "level": 2,
+    "name": "Excel"
+   },
+   {
+    "level": 4,
+    "name": "Travail en équipe"
+   },
+   {
+    "level": 2,
+    "name": "FastAPI"
+   }
+  ]
+ },
+ {
+  "education_level": 4,
+  "experience_years": 3.5,
+  "id": "S0102",
+  "metier": "Chargé de recrutement",
+  "mobile": false,
+  "region": "Casablanca-Settat",
+  "skills": [
+   {
+    "level": 3,
+    "name": "Communication"
+   },
+   {
+    "level": 4,
+    "name": "Leadership"
+   },
+   {
+    "level": 3,
+    "name": "esprit d'équipe"
+   },
+   {
+    "level": 4,
+    "name": "reverse proxy"
+   },
+   {
+    "level": 3,
+    "name": "datawarehouse"
+   }
+  ]
+ },
+ {
+  "education_level": 2,
+  "experience_years": 6.5,
+  "id": "S0103",
+  "metier": "Développeur web",
+  "mobile": true,
+  "region": "Fès-Meknès",
+  "skills": [
+   {
+    "level": 3,
+    "name": "React"
+   },
+   {
+    "level": 2,
+    "name": "Node.js"
+   },
+   {
+    "level": 5,
+    "name": "github"
+   },
+   {
+    "level": 3,
+    "name": "SQL"
+   },
+   {
+    "level": 2,
+    "name": "Python"
+   },
+   {
+    "level": 1,
+    "name": "Ansible"
+   },
+   {
+    "level": 3,
+    "name": "golang"
+   }
+  ]
+ },
+ {
+  "education_level": 4,
+  "experience_years": 7.5,
+  "id": "S0104",
+  "metier": "Data scientist",
+  "mobile": true,
+  "region": "Marrakech-Safi",
+  "skills": [
+   {
+    "level": 3,
+    "name": "SQL"
+   },
+   {
+    "level": 4,
+    "name": "scikit-learn"
+   },
+   {
+    "level": 5,
+    "name": "Machine Learning"
+   },
+   {
+    "level": 3,
+    "name": "Angular"
+   },
+   {
+    "level": 3,
+    "name": "Comptabilité"
+   }
+  ]
+ },
+ {
+  "education_level": 1,
+  "experience_years": 5.0,
+  "id": "S0105",
+  "metier": "Ingénieur DevOps",
+  "mobile": false,
+  "region": "Casablanca-Settat",
+  "skills": [
+   {
+    "level": 3,
+    "name": "docker compose"
+   },
+   {
+    "level": 3,
+    "name": "CI/CD"
+   },
+   {
+    "level": 3,
+    "name": "debian"
+   },
+   {
+    "level": 2,
+    "name": "gitlab"
+   },
+   {
+    "level": 3,
+    "name": "Ansible"
+   },
+   {
+    "level": 1,
+    "name": "Bash"
+   },
+   {
+    "level": 1,
+    "name": "UML"
+   },
+   {
+    "level": 2,
+    "name": "Terraform"
+   }
+  ]
+ },
+ {
+  "education_level": 2,
+  "experience_years": 11.5,
+  "id": "S0106",
+  "metier": "Chargé de marketing digital",
+  "mobile": false,
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "skills": [
+   {
+    "level": 2,
+    "name": "Marketing digital"
+   },
+   {
+    "level": 4,
+    "name": "SEO"
+   },
+   {
+    "level": 4,
+    "name": "Google Analytics"
+   },
+   {
+    "level": 5,
+    "name": "Communication"
+   },
+   {
+    "level": 3,
+    "name": "Power BI"
+   }
+  ]
+ },
+ {
+  "education_level": 4,
+  "experience_years": 2.5,
+  "id": "S0107",
+  "metier": "Comptable",
+  "mobile": false,
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "skills": [
+   {
+    "level": 5,
+    "name": "Comptabilité"
+   },
+   {
+    "level": 3,
+    "name": "microsoft excel"
+   },
+   {
+    "level": 4,
+    "name": "SAP"
+   },
+   {
+    "level": 2,
+    "name": "Gestion de la paie"
+   },
+   {
+    "level": 1,
+    "name": "communication écrite"
+   },
+   {
+    "level": 3,
+    "name": "Travail en équipe"
+   },
+   {
+    "level": 1,
+    "name": "pytest"
+   }
+  ]
+ },
+ {
+  "education_level": 2,
+  "experience_years": 8.0,
+  "id": "S0108",
+  "metier": "Chargé de recrutement",
+  "mobile": true,
+  "region": "Casablanca-Settat",
+  "skills": [
+   {
+    "level": 2,
+    "name": "talent acquisition"
+   },
+   {
+    "level": 4,
+    "name": "Communication"
+   },
+   {
+    "level": 5,
+    "name": "Excel"
+   },
+   {
+    "level": 3,
+    "name": "forecasting"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 4.5,
+  "id": "S0109",
+  "metier": "Développeur web",
+  "mobile": false,
+  "region": "Casablanca-Settat",
+  "skills": [
+   {
+    "level": 5,
+    "name": "JavaScript"
+   },
+   {
+    "level": 3,
+    "name": "React"
+   },
+   {
+    "level": 5,
+    "name": "Node.js"
+   },
+   {
+    "level": 3,
+    "name": "REST API"
+   },
+   {
+    "level": 3,
+    "name": "Git"
+   },
+   {
+    "level": 4,
+    "name": "Docker"
+   },
+   {
+    "level": 2,
+    "name": "PostgreSQL"
+   },
+   {
+    "level": 3,
+    "name": "dataframes"
+   }
+  ]
+ },
+ {
+  "education_level": 4,
+  "experience_years": 0.5,
+  "id": "S0110",
+  "metier": "Data scientist",
+  "mobile": false,
+  "region": "Casablanca-Settat",
+  "skills": [
+   {
+    "level": 5,
+    "name": "Python"
+   },
+   {
+    "level": 3,
+    "name": "SQL"
+   },
+   {
+    "level": 5,
+    "name": "dataframes"
+   },
+   {
+    "level": 4,
+    "name": "scikit learn"
+   },
+   {
+    "level": 5,
+    "name": "apprentissage statistique"
+   },
+   {
+    "level": 3,
+    "name": "Statistiques"
+   },
+   {
+    "level": 1,
+    "name": "FastAPI"
+   }
+  ]
+ },
+ {
+  "education_level": 1,
+  "experience_years": 5.0,
+  "id": "S0111",
+  "metier": "Ingénieur DevOps",
+  "mobile": false,
+  "region": "Casablanca-Settat",
+  "skills": [
+   {
+    "level": 4,
+    "name": "helm"
+   },
+   {
+    "level": 5,
+    "name": "jenkins"
+   },
+   {
+    "level": 5,
+    "name": "Linux"
+   },
+   {
+    "level": 3,
+    "name": "version control"
+   },
+   {
+    "level": 4,
+    "name": "infrastructure as code"
+   },
+   {
+    "level": 5,
+    "name": "Ansible"
+   },
+   {
+    "level": 1,
+    "name": "AWS"
+   },
+   {
+    "level": 2,
+    "name": "Python"
+   },
+   {
+    "level": 3,
+    "name": "NLP"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 5.5,
+  "id": "S0112",
+  "metier": "Chargé de marketing digital",
+  "mobile": false,
+  "region": "Marrakech-Safi",
+  "skills": [
+   {
+    "level": 2,
+    "name": "Marketing digital"
+   },
+   {
+    "level": 3,
+    "name": "SEO"
+   },
+   {
+    "level": 4,
+    "name": "Google Analytics"
+   },
+   {
+    "level": 4,
+    "name": "communication orale"
+   },
+   {
+    "level": 4,
+    "name": "Power BI"
+   },
+   {
+    "level": 2,
+    "name": "Gestion de projet"
+   },
+   {
+    "level": 1,
+    "name": "Apache Airflow"
+   }
+  ]
+ },
+ {
+  "education_level": 4,
+  "experience_years": 11.5,
+  "id": "S0113",
+  "metier": "Comptable",
+  "mobile": false,
+  "region": "Marrakech-Safi",
+  "skills": [
+   {
+    "level": 5,
+    "name": "accounting"
+   },
+   {
+    "level": 3,
+    "name": "SAP"
+   },
+   {
+    "level": 4,
+    "name": "paie"
+   },
+   {
+    "level": 1,
+    "name": "teamwork"
+   },
+   {
+    "level": 1,
+    "name": "UML"
+   },
+   {
+    "level": 1,
+    "name": "Apache Airflow"
+   }
+  ]
+ },
+ {
+  "education_level": 2,
+  "experience_years": 1.5,
+  "id": "S0114",
+  "metier": "Chargé de recrutement",
+  "mobile": false,
+  "region": "Rabat-Salé-Kénitra",
+  "skills": [
+   {
+    "level": 4,
+    "name": "Recrutement"
+   },
+   {
+    "level": 2,
+    "name": "Gestion de la paie"
+   },
+   {
+    "level": 2,
+    "name": "Communication"
+   },
+   {
+    "level": 2,
+    "name": "Travail en équipe"
+   }
+  ]
+ },
+ {
+  "education_level": 1,
+  "experience_years": 4.5,
+  "id": "S0115",
+  "metier": "Développeur web",
+  "mobile": true,
+  "region": "Fès-Meknès",
+  "skills": [
+   {
+    "level": 3,
+    "name": "JavaScript"
+   },
+   {
+    "level": 5,
+    "name": "React"
+   }
+  ]
+ },
+ {
+  "education_level": 4,
+  "experience_years": 5.5,
+  "id": "S0116",
+  "metier": "Data scientist",
+  "mobile": false,
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "skills": [
+   {
+    "level": 3,
+    "name": "SQL"
+   },
+   {
+    "level": 5,
+    "name": "dataframes"
+   },
+   {
+    "level": 5,
+    "name": "scikit-learn"
+   },
+   {
+    "level": 4,
+    "name": "Docker"
+   },
+   {
+    "level": 2,
+    "name": "Power BI"
+   },
+   {
+    "level": 3,
+    "name": "statistiques descriptives"
+   }
+  ]
+ },
+ {
+  "education_level": 4,
+  "experience_years": 12.0,
+  "id": "S0117",
+  "metier": "Ingénieur DevOps",
+  "mobile": false,
+  "region": "Marrakech-Safi",
+  "skills": [
+   {
+    "level": 5,
+    "name": "CI/CD"
+   },
+   {
+    "level": 3,
+    "name": "gitlab"
+   },
+   {
+    "level": 4,
+    "name": "Terraform"
+   },
+   {
+    "level": 4,
+    "name": "Ansible"
+   },
+   {
+    "level": 4,
+    "name": "reverse proxy"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 1.5,
+  "id": "S0118",
+  "metier": "Chargé de marketing digital",
+  "mobile": false,
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "skills": [
+   {
+    "level": 1,
+    "name": "webmarketing"
+   },
+   {
+    "level": 5,
+    "name": "SEO"
+   },
+   {
+    "level": 2,
+    "name": "Power BI"
+   },
+   {
+    "level": 2,
+    "name": "Tests d'intrusion"
+   }
+  ]
+ },
+ {
+  "education_level": 2,
+  "experience_years": 8.5,
+  "id": "S0119",
+  "metier": "Comptable",
+  "mobile": true,
+  "region": "Rabat-Salé-Kénitra",
+  "skills": [
+   {
+    "level": 4,
+    "name": "Comptabilité"
+   },
+   {
+    "level": 3,
+    "name": "SAP"
+   },
+   {
+    "level": 1,
+    "name": "paie"
+   },
+   {
+    "level": 1,
+    "name": "Communication"
+   },
+   {
+    "level": 2,
+    "name": "Flask"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 10.5,
+  "id": "S0120",
+  "metier": "Chargé de recrutement",
+  "mobile": true,
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "skills": [
+   {
+    "level": 1,
+    "name": "payroll"
+   },
+   {
+    "level": 3,
+    "name": "Communication"
+   },
+   {
+    "level": 5,
+    "name": "Excel"
+   },
+   {
+    "level": 4,
+    "name": "Travail en équipe"
+   },
+   {
+    "level": 4,
+    "name": "Gestion de projet"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 4.0,
+  "id": "S0121",
+  "metier": "Développeur web",
+  "mobile": true,
+  "region": "Fès-Meknès",
+  "skills": [
+   {
+    "level": 4,
+    "name": "ecmascript"
+   },
+   {
+    "level": 3,
+    "name": "Node.js"
+   },
+   {
+    "level": 3,
+    "name": "REST API"
+   },
+   {
+    "level": 2,
+    "name": "Git"
+   },
+   {
+    "level": 2,
+    "name": "TypeScript"
+   },
+   {
+    "level": 3,
+    "name": "Azure"
+   }
+  ]
+ },
+ {
+  "education_level": 5,
+  "experience_years": 7.0,
+  "id": "S0122",
+  "metier": "Data scientist",
+  "mobile": false,
+  "region": "Casablanca-Settat",
+  "skills": [
+   {
+    "level": 3,
+    "name": "Python"
+   },
+   {
+    "level": 4,
+    "name": "pandas"
+   },
+   {
+    "level": 4,
+    "name": "scikit-learn"
+   },
+   {
+    "level": 5,
+    "name": "modèles prédictifs"
+   },
+   {
+    "level": 2,
+    "name": "Deep Learning"
+   },
+   {
+    "level": 4,
+    "name": "Git"
+   },
+   {
+    "level": 3,
+    "name": "powerbi"
+   }
+  ]
+ },
+ {
+  "education_level": 4,
+  "experience_years": 10.0,
+  "id": "S0123",
+  "metier": "Ingénieur DevOps",
+  "mobile": false,
+  "region": "Casablanca-Settat",
+  "skills": [
+   {
+    "level": 5,
+    "name": "CI/CD"
+   },
+   {
+    "level": 2,
+    "name": "Linux"
+   },
+   {
+    "level": 5,
+    "name": "Git"
+   },
+   {
+    "level": 3,
+    "name": "Terraform"
+   },
+   {
+    "level": 2,
+    "name": "Nginx"
+   },
+   {
+    "level": 2,
+    "name": "esprit d'équipe"
+   }
+  ]
+ },
+ {
+  "education_level": 1,
+  "experience_years": 3.0,
+  "id": "S0124",
+  "metier": "Chargé de marketing digital",
+  "mobile": false,
+  "region": "Fès-Meknès",
+  "skills": [
+   {
+    "level": 4,
+    "name": "Marketing digital"
+   },
+   {
+    "level": 4,
+    "name": "référencement naturel"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 10.5,
+  "id": "S0125",
+  "metier": "Comptable",
+  "mobile": false,
+  "region": "Marrakech-Safi",
+  "skills": [
+   {
+    "level": 5,
+    "name": "Comptabilité"
+   },
+   {
+    "level": 2,
+    "name": "SAP"
+   },
+   {
+    "level": 4,
+    "name": "C#"
+   }
+  ]
+ },
+ {
+  "education_level": 4,
+  "experience_years": 5.0,
+  "id": "S0126",
+  "metier": "Chargé de recrutement",
+  "mobile": true,
+  "region": "Fès-Meknès",
+  "skills": [
+   {
+    "level": 5,
+    "name": "Recrutement"
+   },
+   {
+    "level": 4,
+    "name": "Communication"
+   },
+   {
+    "level": 2,
+    "name": "Gestion de projet"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 0.0,
+  "id": "S0127",
+  "metier": "Développeur web",
+  "mobile": true,
+  "region": "Souss-Massa",
+  "skills": [
+   {
+    "level": 5,
+    "name": "Node.js"
+   },
+   {
+    "level": 3,
+    "name": "REST API"
+   },
+   {
+    "level": 4,
+    "name": "Git"
+   }
+  ]
+ },
+ {
+  "education_level": 4,
+  "experience_years": 0.0,
+  "id": "S0128",
+  "metier": "Data scientist",
+  "mobile": false,
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "skills": [
+   {
+    "level": 3,
+    "name": "Python"
+   },
+   {
+    "level": 4,
+    "name": "SQL"
+   },
+   {
+    "level": 4,
+    "name": "scikit-learn"
+   },
+   {
+    "level": 3,
+    "name": "Machine Learning"
+   },
+   {
+    "level": 2,
+    "name": "Deep Learning"
+   }
+  ]
+ },
+ {
+  "education_level": 4,
+  "experience_years": 1.0,
+  "id": "S0129",
+  "metier": "Ingénieur DevOps",
+  "mobile": false,
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "skills": [
+   {
+    "level": 5,
+    "name": "docker compose"
+   },
+   {
+    "level": 3,
+    "name": "Kubernetes"
+   },
+   {
+    "level": 3,
+    "name": "Linux"
+   },
+   {
+    "level": 4,
+    "name": "bitbucket"
+   },
+   {
+    "level": 5,
+    "name": "Terraform"
+   },
+   {
+    "level": 3,
+    "name": "AWS"
+   },
+   {
+    "level": 3,
+    "name": "Bash"
+   }
+  ]
+ },
+ {
+  "education_level": 2,
+  "experience_years": 0.5,
+  "id": "S0130",
+  "metier": "Chargé de marketing digital",
+  "mobile": false,
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "skills": [
+   {
+    "level": 5,
+    "name": "Marketing digital"
+   },
+   {
+    "level": 5,
+    "name": "SEO"
+   },
+   {
+    "level": 4,
+    "name": "Google Analytics"
+   },
+   {
+    "level": 4,
+    "name": "communication écrite"
+   },
+   {
+    "level": 4,
+    "name": "microsoft excel"
+   }
+  ]
+ },
+ {
+  "education_level": 4,
+  "experience_years": 11.0,
+  "id": "S0131",
+  "metier": "Comptable",
+  "mobile": false,
+  "region": "Marrakech-Safi",
+  "skills": [
+   {
+    "level": 4,
+    "name": "tableaux croisés dynamiques"
+   },
+   {
+    "level": 3,
+    "name": "SAP"
+   },
+   {
+    "level": 3,
+    "name": "Gestion de la paie"
+   },
+   {
+    "level": 1,
+    "name": "Selenium"
+   }
+  ]
+ },
+ {
+  "education_level": 2,
+  "experience_years": 3.5,
+  "id": "S0132",
+  "metier": "Chargé de recrutement",
+  "mobile": false,
+  "region": "Souss-Massa",
+  "skills": [
+   {
+    "level": 5,
+    "name": "Gestion de la paie"
+   },
+   {
+    "level": 4,
+    "name": "communication écrite"
+   },
+   {
+    "level": 4,
+    "name": "Excel"
+   },
+   {
+    "level": 1,
+    "name": "Travail en équipe"
+   },
+   {
+    "level": 3,
+    "name": "Scala"
+   }
+  ]
+ },
+ {
+  "education_level": 4,
+  "experience_years": 6.0,
+  "id": "S0133",
+  "metier": "Développeur web",
+  "mobile": false,
+  "region": "Souss-Massa",
+  "skills": [
+   {
+    "level": 5,
+    "name": "React"
+   },
+   {
+    "level": 2,
+    "name": "Node.js"
+   },
+   {
+    "level": 2,
+    "name": "REST API"
+   },
+   {
+    "level": 5,
+    "name": "Git"
+   },
+   {
+    "level": 3,
+    "name": "requêtes sql"
+   },
+   {
+    "level": 2,
+    "name": "python3"
+   },
+   {
+    "level": 1,
+    "name": "psql"
+   },
+   {
+    "level": 1,
+    "name": "Transformers"
+   },
+   {
+    "level": 4,
+    "name": "Deep Learning"
+   }
+  ]
+ },
+ {
+  "education_level": 1,
+  "experience_years": 0.5,
+  "id": "S0134",
+  "metier": "Data scientist",
+  "mobile": false,
+  "region": "Fès-Meknès",
+  "skills": [
+   {
+    "level": 5,
+    "name": "SQL"
+   },
+   {
+    "level": 5,
+    "name": "pandas"
+   },
+   {
+    "level": 4,
+    "name": "scikit-learn"
+   },
+   {
+    "level": 3,
+    "name": "modèles prédictifs"
+   },
+   {
+    "level": 1,
+    "name": "Deep Learning"
+   },
+   {
+    "level": 3,
+    "name": "Docker"
+   }
+  ]
+ },
+ {
+  "education_level": 2,
+  "experience_years": 2.0,
+  "id": "S0135",
+  "metier": "Ingénieur DevOps",
+  "mobile": true,
+  "region": "Marrakech-Safi",
+  "skills": [
+   {
+    "level": 5,
+    "name": "Docker"
+   },
+   {
+    "level": 3,
+    "name": "déploiement continu"
+   },
+   {
+    "level": 2,
+    "name": "Git"
+   },
+   {
+    "level": 3,
+    "name": "Terraform"
+   },
+   {
+    "level": 3,
+    "name": "Agile"
+   },
+   {
+    "level": 3,
+    "name": "torch"
+   }
+  ]
+ },
+ {
+  "education_level": 5,
+  "experience_years": 6.0,
+  "id": "S0136",
+  "metier": "Chargé de marketing digital",
+  "mobile": false,
+  "region": "Marrakech-Safi",
+  "skills": [
+   {
+    "level": 4,
+    "name": "digital marketing"
+   },
+   {
+    "level": 2,
+    "name": "Google Analytics"
+   },
+   {
+    "level": 3,
+    "name": "Communication"
+   },
+   {
+    "level": 2,
+    "name": "power bi desktop"
+   },
+   {
+    "level": 3,
+    "name": "tableaux croisés dynamiques"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 6.5,
+  "id": "S0137",
+  "metier": "Comptable",
+  "mobile": true,
+  "region": "Marrakech-Safi",
+  "skills": [
+   {
+    "level": 4,
+    "name": "SAP"
+   },
+   {
+    "level": 2,
+    "name": "Power BI"
+   }
+  ]
+ },
+ {
+  "education_level": 2,
+  "experience_years": 10.0,
+  "id": "S0138",
+  "metier": "Chargé de recrutement",
+  "mobile": false,
+  "region": "Souss-Massa",
+  "skills": [
+   {
+    "level": 4,
+    "name": "talent acquisition"
+   },
+   {
+    "level": 5,
+    "name": "Gestion de la paie"
+   },
+   {
+    "level": 3,
+    "name": "communication orale"
+   },
+   {
+    "level": 1,
+    "name": "requêtes sql"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 9.0,
+  "id": "S0139",
+  "metier": "Développeur web",
+  "mobile": true,
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "skills": [
+   {
+    "level": 2,
+    "name": "ecmascript"
+   },
+   {
+    "level": 4,
+    "name": "React"
+   },
+   {
+    "level": 4,
+    "name": "REST API"
+   },
+   {
+    "level": 4,
+    "name": "SQL"
+   },
+   {
+    "level": 2,
+    "name": "spark"
+   }
+  ]
+ },
+ {
+  "education_level": 1,
+  "experience_years": 6.0,
+  "id": "S0140",
+  "metier": "Data scientist",
+  "mobile": false,
+  "region": "Souss-Massa",
+  "skills": [
+   {
+    "level": 3,
+    "name": "Python"
+   },
+   {
+    "level": 4,
+    "name": "pandas"
+   },
+   {
+    "level": 4,
+    "name": "scikit-learn"
+   }
+  ]
+ },
+ {
+  "education_level": 2,
+  "experience_years": 0.5,
+  "id": "S0141",
+  "metier": "Ingénieur DevOps",
+  "mobile": false,
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "skills": [
+   {
+    "level": 5,
+    "name": "CI/CD"
+   },
+   {
+    "level": 4,
+    "name": "Linux"
+   },
+   {
+    "level": 3,
+    "name": "Git"
+   },
+   {
+    "level": 4,
+    "name": "AWS"
+   },
+   {
+    "level": 2,
+    "name": "Nginx"
+   },
+   {
+    "level": 2,
+    "name": "PostgreSQL"
+   },
+   {
+    "level": 1,
+    "name": "fast api"
+   }
+  ]
+ },
+ {
+  "education_level": 2,
+  "experience_years": 9.0,
+  "id": "S0142",
+  "metier": "Chargé de marketing digital",
+  "mobile": false,
+  "region": "Marrakech-Safi",
+  "skills": [
+   {
+    "level": 3,
+    "name": "Marketing digital"
+   },
+   {
+    "level": 4,
+    "name": "SEO"
+   },
+   {
+    "level": 2,
+    "name": "Google Analytics"
+   },
+   {
+    "level": 2,
+    "name": "Power BI"
+   }
+  ]
+ },
+ {
+  "education_level": 2,
+  "experience_years": 11.0,
+  "id": "S0143",
+  "metier": "Comptable",
+  "mobile": true,
+  "region": "Rabat-Salé-Kénitra",
+  "skills": [
+   {
+    "level": 4,
+    "name": "SAP"
+   },
+   {
+    "level": 4,
+    "name": "communication orale"
+   },
+   {
+    "level": 3,
+    "name": "web analytics"
+   }
+  ]
+ },
+ {
+  "education_level": 2,
+  "experience_years": 0.5,
+  "id": "S0144",
+  "metier": "Chargé de recrutement",
+  "mobile": true,
+  "region": "Souss-Massa",
+  "skills": [
+   {
+    "level": 5,
+    "name": "Recrutement"
+   },
+   {
+    "level": 3,
+    "name": "Gestion de la paie"
+   },
+   {
+    "level": 3,
+    "name": "communication orale"
+   },
+   {
+    "level": 5,
+    "name": "Excel"
+   },
+   {
+    "level": 4,
+    "name": "Travail en équipe"
+   },
+   {
+    "level": 1,
+    "name": "Go"
+   },
+   {
+    "level": 3,
+    "name": "Computer Vision"
+   }
+  ]
+ },
+ {
+  "education_level": 2,
+  "experience_years": 10.0,
+  "id": "S0145",
+  "metier": "Développeur web",
+  "mobile": false,
+  "region": "Fès-Meknès",
+  "skills": [
+   {
+    "level": 3,
+    "name": "JavaScript"
+   },
+   {
+    "level": 2,
+    "name": "Node.js"
+   },
+   {
+    "level": 4,
+    "name": "SQL"
+   },
+   {
+    "level": 2,
+    "name": "TypeScript"
+   },
+   {
+    "level": 2,
+    "name": "docker compose"
+   },
+   {
+    "level": 5,
+    "name": "HTML/CSS"
+   },
+   {
+    "level": 2,
+    "name": "PostgreSQL"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 4.5,
+  "id": "S0146",
+  "metier": "Data scientist",
+  "mobile": false,
+  "region": "Souss-Massa",
+  "skills": [
+   {
+    "level": 5,
+    "name": "SQL"
+   },
+   {
+    "level": 5,
+    "name": "scikit-learn"
+   },
+   {
+    "level": 4,
+    "name": "Machine Learning"
+   },
+   {
+    "level": 4,
+    "name": "Git"
+   },
+   {
+    "level": 2,
+    "name": "power bi desktop"
+   }
+  ]
+ },
+ {
+  "education_level": 4,
+  "experience_years": 10.5,
+  "id": "S0147",
+  "metier": "Ingénieur DevOps",
+  "mobile": true,
+  "region": "Casablanca-Settat",
+  "skills": [
+   {
+    "level": 5,
+    "name": "Docker"
+   },
+   {
+    "level": 5,
+    "name": "Kubernetes"
+   },
+   {
+    "level": 1,
+    "name": "Linux"
+   },
+   {
+    "level": 3,
+    "name": "infrastructure as code"
+   },
+   {
+    "level": 5,
+    "name": "Bash"
+   }
+  ]
+ },
+ {
+  "education_level": 2,
+  "experience_years": 7.0,
+  "id": "S0148",
+  "metier": "Chargé de marketing digital",
+  "mobile": false,
+  "region": "Casablanca-Settat",
+  "skills": [
+   {
+    "level": 2,
+    "name": "Marketing digital"
+   },
+   {
+    "level": 3,
+    "name": "search engine optimization"
+   },
+   {
+    "level": 2,
+    "name": "Google Analytics"
+   },
+   {
+    "level": 3,
+    "name": "Excel"
+   },
+   {
+    "level": 1,
+    "name": "Power BI"
+   },
+   {
+    "level": 3,
+    "name": "Statistiques"
+   }
+  ]
+ },
+ {
+  "education_level": 5,
+  "experience_years": 5.0,
+  "id": "S0149",
+  "metier": "Comptable",
+  "mobile": false,
+  "region": "Fès-Meknès",
+  "skills": [
+   {
+    "level": 3,
+    "name": "Comptabilité"
+   },
+   {
+    "level": 4,
+    "name": "microsoft excel"
+   },
+   {
+    "level": 3,
+    "name": "Gestion de la paie"
+   },
+   {
+    "level": 3,
+    "name": "OCR"
+   }
+  ]
+ },
+ {
+  "education_level": 2,
+  "experience_years": 2.0,
+  "id": "S0150",
+  "metier": "Chargé de recrutement",
+  "mobile": true,
+  "region": "Rabat-Salé-Kénitra",
+  "skills": [
+   {
+    "level": 2,
+    "name": "Gestion de la paie"
+   },
+   {
+    "level": 4,
+    "name": "microsoft excel"
+   },
+   {
+    "level": 3,
+    "name": "Leadership"
+   }
+  ]
+ },
+ {
+  "education_level": 2,
+  "experience_years": 10.5,
+  "id": "S0151",
+  "metier": "Développeur web",
+  "mobile": true,
+  "region": "Marrakech-Safi",
+  "skills": [
+   {
+    "level": 4,
+    "name": "react js"
+   },
+   {
+    "level": 3,
+    "name": "Node.js"
+   },
+   {
+    "level": 1,
+    "name": "REST API"
+   },
+   {
+    "level": 3,
+    "name": "Git"
+   },
+   {
+    "level": 5,
+    "name": "SQL"
+   },
+   {
+    "level": 4,
+    "name": "Docker"
+   }
+  ]
+ },
+ {
+  "education_level": 4,
+  "experience_years": 0.0,
+  "id": "S0152",
+  "metier": "Data scientist",
+  "mobile": false,
+  "region": "Souss-Massa",
+  "skills": [
+   {
+    "level": 4,
+    "name": "Python"
+   },
+   {
+    "level": 2,
+    "name": "pl/sql"
+   },
+   {
+    "level": 3,
+    "name": "pandas"
+   },
+   {
+    "level": 2,
+    "name": "scikit-learn"
+   },
+   {
+    "level": 4,
+    "name": "modèles prédictifs"
+   },
+   {
+    "level": 1,
+    "name": "NumPy"
+   },
+   {
+    "level": 4,
+    "name": "statistique inférentielle"
+   },
+   {
+    "level": 3,
+    "name": "TensorFlow"
+   },
+   {
+    "level": 3,
+    "name": "Apache Spark"
+   }
+  ]
+ },
+ {
+  "education_level": 1,
+  "experience_years": 5.5,
+  "id": "S0153",
+  "metier": "Ingénieur DevOps",
+  "mobile": true,
+  "region": "Marrakech-Safi",
+  "skills": [
+   {
+    "level": 5,
+    "name": "Docker"
+   },
+   {
+    "level": 4,
+    "name": "helm"
+   },
+   {
+    "level": 4,
+    "name": "CI/CD"
+   },
+   {
+    "level": 5,
+    "name": "Linux"
+   },
+   {
+    "level": 4,
+    "name": "Git"
+   },
+   {
+    "level": 4,
+    "name": "Terraform"
+   },
+   {
+    "level": 3,
+    "name": "scripts shell"
+   },
+   {
+    "level": 2,
+    "name": "r language"
+   },
+   {
+    "level": 3,
+    "name": "TypeScript"
+   }
+  ]
+ },
+ {
+  "education_level": 2,
+  "experience_years": 8.5,
+  "id": "S0154",
+  "metier": "Chargé de marketing digital",
+  "mobile": false,
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "skills": [
+   {
+    "level": 2,
+    "name": "digital marketing"
+   },
+   {
+    "level": 3,
+    "name": "SEO"
+   },
+   {
+    "level": 2,
+    "name": "web analytics"
+   },
+   {
+    "level": 4,
+    "name": "Communication"
+   },
+   {
+    "level": 3,
+    "name": "Gestion de projet"
+   }
+  ]
+ },
+ {
+  "education_level": 4,
+  "experience_years": 7.5,
+  "id": "S0155",
+  "metier": "Comptable",
+  "mobile": true,
+  "region": "Casablanca-Settat",
+  "skills": [
+   {
+    "level": 3,
+    "name": "accounting"
+   },
+   {
+    "level": 5,
+    "name": "sap erp"
+   },
+   {
+    "level": 2,
+    "name": "Gestion de la paie"
+   },
+   {
+    "level": 3,
+    "name": "Redis"
+   }
+  ]
+ },
+ {
+  "education_level": 2,
+  "experience_years": 0.0,
+  "id": "S0156",
+  "metier": "Chargé de recrutement",
+  "mobile": false,
+  "region": "Rabat-Salé-Kénitra",
+  "skills": [
+   {
+    "level": 3,
+    "name": "sourcing"
+   },
+   {
+    "level": 4,
+    "name": "payroll"
+   },
+   {
+    "level": 5,
+    "name": "Communication"
+   },
+   {
+    "level": 2,
+    "name": "Excel"
+   },
+   {
+    "level": 3,
+    "name": "Gestion de projet"
+   }
+  ]
+ },
+ {
+  "education_level": 2,
+  "experience_years": 10.5,
+  "id": "S0157",
+  "metier": "Développeur web",
+  "mobile": false,
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "skills": [
+   {
+    "level": 4,
+    "name": "React"
+   },
+   {
+    "level": 4,
+    "name": "REST API"
+   },
+   {
+    "level": 3,
+    "name": "SQL"
+   },
+   {
+    "level": 3,
+    "name": "html"
+   },
+   {
+    "level": 2,
+    "name": "Python"
+   },
+   {
+    "level": 3,
+    "name": "scikit-learn"
+   }
+  ]
+ },
+ {
+  "education_level": 2,
+  "experience_years": 4.5,
+  "id": "S0158",
+  "metier": "Data scientist",
+  "mobile": false,
+  "region": "Casablanca-Settat",
+  "skills": [
+   {
+    "level": 1,
+    "name": "Python"
+   },
+   {
+    "level": 5,
+    "name": "SQL"
+   },
+   {
+    "level": 4,
+    "name": "scikit-learn"
+   },
+   {
+    "level": 4,
+    "name": "NumPy"
+   },
+   {
+    "level": 3,
+    "name": "Docker"
+   }
+  ]
+ },
+ {
+  "education_level": 4,
+  "experience_years": 4.5,
+  "id": "S0159",
+  "metier": "Ingénieur DevOps",
+  "mobile": true,
+  "region": "Casablanca-Settat",
+  "skills": [
+   {
+    "level": 2,
+    "name": "Kubernetes"
+   },
+   {
+    "level": 5,
+    "name": "jenkins"
+   },
+   {
+    "level": 5,
+    "name": "Linux"
+   },
+   {
+    "level": 2,
+    "name": "Git"
+   },
+   {
+    "level": 3,
+    "name": "Ansible"
+   },
+   {
+    "level": 4,
+    "name": "Python"
+   },
+   {
+    "level": 4,
+    "name": "Bash"
+   }
+  ]
+ },
+ {
+  "education_level": 4,
+  "experience_years": 0.0,
+  "id": "S0160",
+  "metier": "Chargé de marketing digital",
+  "mobile": false,
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "skills": [
+   {
+    "level": 4,
+    "name": "webmarketing"
+   },
+   {
+    "level": 4,
+    "name": "web analytics"
+   },
+   {
+    "level": 3,
+    "name": "Excel"
+   },
+   {
+    "level": 3,
+    "name": "Gestion de projet"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 8.0,
+  "id": "S0161",
+  "metier": "Comptable",
+  "mobile": false,
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "skills": [
+   {
+    "level": 2,
+    "name": "Comptabilité"
+   },
+   {
+    "level": 2,
+    "name": "microsoft excel"
+   },
+   {
+    "level": 3,
+    "name": "SAP"
+   },
+   {
+    "level": 3,
+    "name": "Gestion de la paie"
+   },
+   {
+    "level": 3,
+    "name": "communication écrite"
+   },
+   {
+    "level": 4,
+    "name": "esprit d'équipe"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 2.0,
+  "id": "S0162",
+  "metier": "Chargé de recrutement",
+  "mobile": false,
+  "region": "Rabat-Salé-Kénitra",
+  "skills": [
+   {
+    "level": 5,
+    "name": "Recrutement"
+   },
+   {
+    "level": 5,
+    "name": "Gestion de la paie"
+   },
+   {
+    "level": 2,
+    "name": "Communication"
+   },
+   {
+    "level": 5,
+    "name": "pilotage de projet"
+   }
+  ]
+ },
+ {
+  "education_level": 2,
+  "experience_years": 9.0,
+  "id": "S0163",
+  "metier": "Développeur web",
+  "mobile": false,
+  "region": "Fès-Meknès",
+  "skills": [
+   {
+    "level": 5,
+    "name": "ecmascript"
+   },
+   {
+    "level": 2,
+    "name": "React"
+   },
+   {
+    "level": 4,
+    "name": "Node.js"
+   },
+   {
+    "level": 5,
+    "name": "REST API"
+   },
+   {
+    "level": 2,
+    "name": "SQL"
+   },
+   {
+    "level": 2,
+    "name": "Docker"
+   },
+   {
+    "level": 3,
+    "name": "owasp top 10"
+   }
+  ]
+ },
+ {
+  "education_level": 4,
+  "experience_years": 4.5,
+  "id": "S0164",
+  "metier": "Data scientist",
+  "mobile": true,
+  "region": "Souss-Massa",
+  "skills": [
+   {
+    "level": 4,
+    "name": "Python"
+   },
+   {
+    "level": 2,
+    "name": "SQL"
+   },
+   {
+    "level": 1,
+    "name": "pandas"
+   },
+   {
+    "level": 4,
+    "name": "scikit-learn"
+   },
+   {
+    "level": 1,
+    "name": "Docker"
+   },
+   {
+    "level": 2,
+    "name": "Power BI"
+   },
+   {
+    "level": 2,
+    "name": "Séries temporelles"
+   }
+  ]
+ },
+ {
+  "education_level": 2,
+  "experience_years": 1.5,
+  "id": "S0165",
+  "metier": "Ingénieur DevOps",
+  "mobile": true,
+  "region": "Souss-Massa",
+  "skills": [
+   {
+    "level": 5,
+    "name": "CI/CD"
+   },
+   {
+    "level": 3,
+    "name": "Terraform"
+   },
+   {
+    "level": 1,
+    "name": "Ansible"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 4.5,
+  "id": "S0166",
+  "metier": "Chargé de marketing digital",
+  "mobile": false,
+  "region": "Casablanca-Settat",
+  "skills": [
+   {
+    "level": 5,
+    "name": "digital marketing"
+   },
+   {
+    "level": 4,
+    "name": "SEO"
+   },
+   {
+    "level": 3,
+    "name": "Google Analytics"
+   },
+   {
+    "level": 2,
+    "name": "Communication"
+   },
+   {
+    "level": 5,
+    "name": "pilotage de projet"
+   }
+  ]
+ },
+ {
+  "education_level": 5,
+  "experience_years": 10.5,
+  "id": "S0167",
+  "metier": "Comptable",
+  "mobile": true,
+  "region": "Casablanca-Settat",
+  "skills": [
+   {
+    "level": 4,
+    "name": "comptabilité analytique"
+   },
+   {
+    "level": 2,
+    "name": "paie"
+   },
+   {
+    "level": 1,
+    "name": "bitbucket"
+   },
+   {
+    "level": 1,
+    "name": "Python"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 6.5,
+  "id": "S0168",
+  "metier": "Chargé de recrutement",
+  "mobile": true,
+  "region": "Casablanca-Settat",
+  "skills": [
+   {
+    "level": 5,
+    "name": "Recrutement"
+   },
+   {
+    "level": 5,
+    "name": "paie"
+   },
+   {
+    "level": 1,
+    "name": "Gestion de projet"
+   },
+   {
+    "level": 3,
+    "name": "Excel"
+   }
+  ]
+ },
+ {
+  "education_level": 4,
+  "experience_years": 11.5,
+  "id": "S0169",
+  "metier": "Développeur web",
+  "mobile": true,
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "skills": [
+   {
+    "level": 4,
+    "name": "JavaScript"
+   },
+   {
+    "level": 3,
+    "name": "node js"
+   },
+   {
+    "level": 3,
+    "name": "html5"
+   },
+   {
+    "level": 1,
+    "name": "Scala"
+   }
+  ]
+ },
+ {
+  "education_level": 5,
+  "experience_years": 12.0,
+  "id": "S0170",
+  "metier": "Data scientist",
+  "mobile": true,
+  "region": "Souss-Massa",
+  "skills": [
+   {
+    "level": 5,
+    "name": "pandas"
+   },
+   {
+    "level": 5,
+    "name": "Machine Learning"
+   },
+   {
+    "level": 3,
+    "name": "containers"
+   },
+   {
+    "level": 3,
+    "name": "powerbi"
+   },
+   {
+    "level": 4,
+    "name": "Statistiques"
+   }
+  ]
+ },
+ {
+  "education_level": 2,
+  "experience_years": 12.0,
+  "id": "S0171",
+  "metier": "Ingénieur DevOps",
+  "mobile": true,
+  "region": "Casablanca-Settat",
+  "skills": [
+   {
+    "level": 3,
+    "name": "Docker"
+   },
+   {
+    "level": 2,
+    "name": "intégration continue"
+   },
+   {
+    "level": 3,
+    "name": "Linux"
+   },
+   {
+    "level": 5,
+    "name": "Terraform"
+   },
+   {
+    "level": 2,
+    "name": "scripts shell"
+   },
+   {
+    "level": 3,
+    "name": "Laravel"
+   }
+  ]
+ },
+ {
+  "education_level": 2,
+  "experience_years": 10.0,
+  "id": "S0172",
+  "metier": "Chargé de marketing digital",
+  "mobile": false,
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "skills": [
+   {
+    "level": 5,
+    "name": "Marketing digital"
+   },
+   {
+    "level": 5,
+    "name": "Google Analytics"
+   },
+   {
+    "level": 2,
+    "name": "HTML/CSS"
+   }
+  ]
+ },
+ {
+  "education_level": 5,
+  "experience_years": 7.0,
+  "id": "S0173",
+  "metier": "Comptable",
+  "mobile": false,
+  "region": "Fès-Meknès",
+  "skills": [
+   {
+    "level": 1,
+    "name": "Comptabilité"
+   },
+   {
+    "level": 5,
+    "name": "Excel"
+   },
+   {
+    "level": 5,
+    "name": "SAP"
+   },
+   {
+    "level": 3,
+    "name": "paie"
+   },
+   {
+    "level": 3,
+    "name": "Travail en équipe"
+   },
+   {
+    "level": 1,
+    "name": "Selenium"
+   }
+  ]
+ },
+ {
+  "education_level": 4,
+  "experience_years": 3.5,
+  "id": "S0174",
+  "metier": "Chargé de recrutement",
+  "mobile": false,
+  "region": "Souss-Massa",
+  "skills": [
+   {
+    "level": 2,
+    "name": "Recrutement"
+   },
+   {
+    "level": 2,
+    "name": "Gestion de la paie"
+   },
+   {
+    "level": 4,
+    "name": "Communication"
+   },
+   {
+    "level": 1,
+    "name": "management d'équipe"
+   },
+   {
+    "level": 1,
+    "name": "Travail en équipe"
+   },
+   {
+    "level": 5,
+    "name": "Gestion de projet"
+   }
+  ]
+ },
+ {
+  "education_level": 1,
+  "experience_years": 3.5,
+  "id": "S0175",
+  "metier": "Développeur web",
+  "mobile": true,
+  "region": "Fès-Meknès",
+  "skills": [
+   {
+    "level": 3,
+    "name": "JavaScript"
+   },
+   {
+    "level": 5,
+    "name": "React"
+   },
+   {
+    "level": 5,
+    "name": "Node.js"
+   },
+   {
+    "level": 5,
+    "name": "SQL"
+   },
+   {
+    "level": 3,
+    "name": "PostgreSQL"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 3.5,
+  "id": "S0176",
+  "metier": "Data scientist",
+  "mobile": true,
+  "region": "Fès-Meknès",
+  "skills": [
+   {
+    "level": 1,
+    "name": "Python"
+   },
+   {
+    "level": 5,
+    "name": "SQL"
+   },
+   {
+    "level": 4,
+    "name": "scikit-learn"
+   },
+   {
+    "level": 5,
+    "name": "modèles prédictifs"
+   },
+   {
+    "level": 3,
+    "name": "numpy"
+   },
+   {
+    "level": 3,
+    "name": "Linux"
+   },
+   {
+    "level": 3,
+    "name": "spaCy"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 1.5,
+  "id": "S0177",
+  "metier": "Ingénieur DevOps",
+  "mobile": false,
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "skills": [
+   {
+    "level": 5,
+    "name": "docker compose"
+   },
+   {
+    "level": 2,
+    "name": "Kubernetes"
+   },
+   {
+    "level": 2,
+    "name": "CI/CD"
+   },
+   {
+    "level": 5,
+    "name": "Linux"
+   },
+   {
+    "level": 4,
+    "name": "gitlab"
+   },
+   {
+    "level": 4,
+    "name": "infrastructure as code"
+   },
+   {
+    "level": 1,
+    "name": "HTML/CSS"
+   },
+   {
+    "level": 3,
+    "name": "n8n"
+   }
+  ]
+ },
+ {
+  "education_level": 1,
+  "experience_years": 12.0,
+  "id": "S0178",
+  "metier": "Chargé de marketing digital",
+  "mobile": false,
+  "region": "Souss-Massa",
+  "skills": [
+   {
+    "level": 2,
+    "name": "Marketing digital"
+   },
+   {
+    "level": 5,
+    "name": "SEO"
+   },
+   {
+    "level": 3,
+    "name": "Google Analytics"
+   },
+   {
+    "level": 4,
+    "name": "communication orale"
+   }
+  ]
+ },
+ {
+  "education_level": 4,
+  "experience_years": 2.0,
+  "id": "S0179",
+  "metier": "Comptable",
+  "mobile": false,
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "skills": [
+   {
+    "level": 4,
+    "name": "Excel"
+   },
+   {
+    "level": 3,
+    "name": "SAP"
+   },
+   {
+    "level": 4,
+    "name": "Gestion de la paie"
+   },
+   {
+    "level": 3,
+    "name": "Django"
+   },
+   {
+    "level": 2,
+    "name": "Apache Spark"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 7.0,
+  "id": "S0180",
+  "metier": "Chargé de recrutement",
+  "mobile": false,
+  "region": "Fès-Meknès",
+  "skills": [
+   {
+    "level": 5,
+    "name": "Gestion de la paie"
+   },
+   {
+    "level": 5,
+    "name": "Communication"
+   },
+   {
+    "level": 5,
+    "name": "Excel"
+   },
+   {
+    "level": 2,
+    "name": "management d'équipe"
+   },
+   {
+    "level": 2,
+    "name": "Travail en équipe"
+   },
+   {
+    "level": 2,
+    "name": "C++"
+   }
+  ]
+ },
+ {
+  "education_level": 4,
+  "experience_years": 1.5,
+  "id": "S0181",
+  "metier": "Développeur web",
+  "mobile": true,
+  "region": "Casablanca-Settat",
+  "skills": [
+   {
+    "level": 4,
+    "name": "JavaScript"
+   },
+   {
+    "level": 3,
+    "name": "React"
+   },
+   {
+    "level": 4,
+    "name": "Node.js"
+   },
+   {
+    "level": 3,
+    "name": "REST API"
+   },
+   {
+    "level": 3,
+    "name": "bitbucket"
+   },
+   {
+    "level": 2,
+    "name": "Docker"
+   },
+   {
+    "level": 5,
+    "name": "html5"
+   },
+   {
+    "level": 2,
+    "name": "Cybersécurité"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 11.0,
+  "id": "S0182",
+  "metier": "Data scientist",
+  "mobile": false,
+  "region": "Fès-Meknès",
+  "skills": [
+   {
+    "level": 2,
+    "name": "Python"
+   },
+   {
+    "level": 2,
+    "name": "SQL"
+   },
+   {
+    "level": 3,
+    "name": "Machine Learning"
+   },
+   {
+    "level": 4,
+    "name": "Deep Learning"
+   },
+   {
+    "level": 4,
+    "name": "Docker"
+   },
+   {
+    "level": 4,
+    "name": "Power BI"
+   },
+   {
+    "level": 1,
+    "name": "analyse statistique"
+   },
+   {
+    "level": 3,
+    "name": "RAG"
+   }
+  ]
+ },
+ {
+  "education_level": 4,
+  "experience_years": 4.0,
+  "id": "S0183",
+  "metier": "Ingénieur DevOps",
+  "mobile": true,
+  "region": "Casablanca-Settat",
+  "skills": [
+   {
+    "level": 1,
+    "name": "Docker"
+   },
+   {
+    "level": 3,
+    "name": "Kubernetes"
+   },
+   {
+    "level": 5,
+    "name": "Linux"
+   },
+   {
+    "level": 2,
+    "name": "github"
+   },
+   {
+    "level": 2,
+    "name": "Terraform"
+   },
+   {
+    "level": 5,
+    "name": "Python"
+   },
+   {
+    "level": 4,
+    "name": "scripts shell"
+   }
+  ]
+ },
+ {
+  "education_level": 4,
+  "experience_years": 2.0,
+  "id": "S0184",
+  "metier": "Chargé de marketing digital",
+  "mobile": false,
+  "region": "Fès-Meknès",
+  "skills": [
+   {
+    "level": 4,
+    "name": "Marketing digital"
+   },
+   {
+    "level": 5,
+    "name": "SEO"
+   },
+   {
+    "level": 5,
+    "name": "Communication"
+   },
+   {
+    "level": 1,
+    "name": "Transformers"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 6.5,
+  "id": "S0185",
+  "metier": "Comptable",
+  "mobile": false,
+  "region": "Fès-Meknès",
+  "skills": [
+   {
+    "level": 5,
+    "name": "Comptabilité"
+   },
+   {
+    "level": 2,
+    "name": "sap erp"
+   },
+   {
+    "level": 1,
+    "name": "ETL"
+   },
+   {
+    "level": 3,
+    "name": "pyspark"
+   }
+  ]
+ },
+ {
+  "education_level": 4,
+  "experience_years": 9.5,
+  "id": "S0186",
+  "metier": "Chargé de recrutement",
+  "mobile": true,
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "skills": [
+   {
+    "level": 5,
+    "name": "talent acquisition"
+   },
+   {
+    "level": 4,
+    "name": "Gestion de la paie"
+   },
+   {
+    "level": 4,
+    "name": "Communication"
+   },
+   {
+    "level": 5,
+    "name": "tableaux croisés dynamiques"
+   },
+   {
+    "level": 2,
+    "name": "Travail en équipe"
+   }
+  ]
+ },
+ {
+  "education_level": 1,
+  "experience_years": 10.0,
+  "id": "S0187",
+  "metier": "Développeur web",
+  "mobile": false,
+  "region": "Marrakech-Safi",
+  "skills": [
+   {
+    "level": 2,
+    "name": "JavaScript"
+   },
+   {
+    "level": 4,
+    "name": "React"
+   },
+   {
+    "level": 3,
+    "name": "REST API"
+   },
+   {
+    "level": 4,
+    "name": "gitlab"
+   },
+   {
+    "level": 5,
+    "name": "SQL"
+   },
+   {
+    "level": 2,
+    "name": "TypeScript"
+   },
+   {
+    "level": 4,
+    "name": "HTML/CSS"
+   },
+   {
+    "level": 3,
+    "name": "scikit-learn"
+   },
+   {
+    "level": 1,
+    "name": "dart"
+   }
+  ]
+ },
+ {
+  "education_level": 2,
+  "experience_years": 3.5,
+  "id": "S0188",
+  "metier": "Data scientist",
+  "mobile": false,
+  "region": "Fès-Meknès",
+  "skills": [
+   {
+    "level": 5,
+    "name": "SQL"
+   },
+   {
+    "level": 5,
+    "name": "Machine Learning"
+   },
+   {
+    "level": 1,
+    "name": "Docker"
+   },
+   {
+    "level": 3,
+    "name": "Gestion de projet"
+   },
+   {
+    "level": 1,
+    "name": "OWASP"
+   }
+  ]
+ },
+ {
+  "education_level": 2,
+  "experience_years": 11.0,
+  "id": "S0189",
+  "metier": "Ingénieur DevOps",
+  "mobile": false,
+  "region": "Fès-Meknès",
+  "skills": [
+   {
+    "level": 3,
+    "name": "Kubernetes"
+   },
+   {
+    "level": 3,
+    "name": "Git"
+   },
+   {
+    "level": 1,
+    "name": "Terraform"
+   },
+   {
+    "level": 3,
+    "name": "Python"
+   },
+   {
+    "level": 1,
+    "name": "shell scripting"
+   }
+  ]
+ },
+ {
+  "education_level": 4,
+  "experience_years": 9.5,
+  "id": "S0190",
+  "metier": "Chargé de marketing digital",
+  "mobile": false,
+  "region": "Fès-Meknès",
+  "skills": [
+   {
+    "level": 2,
+    "name": "Marketing digital"
+   },
+   {
+    "level": 5,
+    "name": "Google Analytics"
+   },
+   {
+    "level": 2,
+    "name": "microsoft excel"
+   },
+   {
+    "level": 4,
+    "name": "project management"
+   },
+   {
+    "level": 3,
+    "name": "PHP"
+   },
+   {
+    "level": 1,
+    "name": "TypeScript"
+   }
+  ]
+ },
+ {
+  "education_level": 5,
+  "experience_years": 4.5,
+  "id": "S0191",
+  "metier": "Comptable",
+  "mobile": false,
+  "region": "Rabat-Salé-Kénitra",
+  "skills": [
+   {
+    "level": 4,
+    "name": "Comptabilité"
+   },
+   {
+    "level": 3,
+    "name": "microsoft excel"
+   },
+   {
+    "level": 3,
+    "name": "sap erp"
+   }
+  ]
+ },
+ {
+  "education_level": 2,
+  "experience_years": 1.0,
+  "id": "S0192",
+  "metier": "Chargé de recrutement",
+  "mobile": false,
+  "region": "Rabat-Salé-Kénitra",
+  "skills": [
+   {
+    "level": 1,
+    "name": "payroll"
+   },
+   {
+    "level": 4,
+    "name": "communication orale"
+   },
+   {
+    "level": 5,
+    "name": "Excel"
+   },
+   {
+    "level": 1,
+    "name": "Travail en équipe"
+   },
+   {
+    "level": 1,
+    "name": "Gestion de projet"
+   }
+  ]
+ },
+ {
+  "education_level": 5,
+  "experience_years": 4.5,
+  "id": "S0193",
+  "metier": "Développeur web",
+  "mobile": false,
+  "region": "Fès-Meknès",
+  "skills": [
+   {
+    "level": 5,
+    "name": "react js"
+   },
+   {
+    "level": 3,
+    "name": "Node.js"
+   },
+   {
+    "level": 3,
+    "name": "api restful"
+   },
+   {
+    "level": 3,
+    "name": "SQL"
+   },
+   {
+    "level": 2,
+    "name": "Docker"
+   },
+   {
+    "level": 1,
+    "name": "html"
+   },
+   {
+    "level": 3,
+    "name": "postgresql"
+   },
+   {
+    "level": 2,
+    "name": "Statistiques"
+   },
+   {
+    "level": 3,
+    "name": "dart"
+   }
+  ]
+ },
+ {
+  "education_level": 2,
+  "experience_years": 8.0,
+  "id": "S0194",
+  "metier": "Data scientist",
+  "mobile": true,
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "skills": [
+   {
+    "level": 5,
+    "name": "scikit-learn"
+   },
+   {
+    "level": 4,
+    "name": "Machine Learning"
+   },
+   {
+    "level": 1,
+    "name": "NumPy"
+   },
+   {
+    "level": 2,
+    "name": "Deep Learning"
+   },
+   {
+    "level": 2,
+    "name": "gestion de versions"
+   },
+   {
+    "level": 1,
+    "name": "Docker"
+   },
+   {
+    "level": 1,
+    "name": "Power BI"
+   }
+  ]
+ },
+ {
+  "education_level": 5,
+  "experience_years": 11.0,
+  "id": "S0195",
+  "metier": "Ingénieur DevOps",
+  "mobile": true,
+  "region": "Casablanca-Settat",
+  "skills": [
+   {
+    "level": 3,
+    "name": "Docker"
+   },
+   {
+    "level": 5,
+    "name": "Kubernetes"
+   },
+   {
+    "level": 5,
+    "name": "CI/CD"
+   },
+   {
+    "level": 3,
+    "name": "Linux"
+   },
+   {
+    "level": 3,
+    "name": "Git"
+   },
+   {
+    "level": 4,
+    "name": "Terraform"
+   },
+   {
+    "level": 4,
+    "name": "Ansible"
+   },
+   {
+    "level": 3,
+    "name": "python3"
+   },
+   {
+    "level": 1,
+    "name": "reverse proxy"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 6.0,
+  "id": "S0196",
+  "metier": "Chargé de marketing digital",
+  "mobile": false,
+  "region": "Fès-Meknès",
+  "skills": [
+   {
+    "level": 5,
+    "name": "digital marketing"
+   },
+   {
+    "level": 2,
+    "name": "Google Analytics"
+   },
+   {
+    "level": 4,
+    "name": "Communication"
+   },
+   {
+    "level": 4,
+    "name": "Power BI"
+   },
+   {
+    "level": 2,
+    "name": "project management"
+   }
+  ]
+ },
+ {
+  "education_level": 4,
+  "experience_years": 1.5,
+  "id": "S0197",
+  "metier": "Comptable",
+  "mobile": false,
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "skills": [
+   {
+    "level": 5,
+    "name": "Comptabilité"
+   },
+   {
+    "level": 3,
+    "name": "Excel"
+   },
+   {
+    "level": 3,
+    "name": "sap erp"
+   },
+   {
+    "level": 5,
+    "name": "payroll"
+   },
+   {
+    "level": 3,
+    "name": "communication écrite"
+   },
+   {
+    "level": 2,
+    "name": "esprit d'équipe"
+   }
+  ]
+ },
+ {
+  "education_level": 2,
+  "experience_years": 0.5,
+  "id": "S0198",
+  "metier": "Chargé de recrutement",
+  "mobile": false,
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "skills": [
+   {
+    "level": 2,
+    "name": "talent acquisition"
+   },
+   {
+    "level": 2,
+    "name": "Gestion de la paie"
+   },
+   {
+    "level": 5,
+    "name": "Communication"
+   },
+   {
+    "level": 5,
+    "name": "tableaux croisés dynamiques"
+   },
+   {
+    "level": 1,
+    "name": "esprit d'équipe"
+   },
+   {
+    "level": 2,
+    "name": "project management"
+   },
+   {
+    "level": 3,
+    "name": "Vue.js"
+   }
+  ]
+ },
+ {
+  "education_level": 4,
+  "experience_years": 3.0,
+  "id": "S0199",
+  "metier": "Développeur web",
+  "mobile": false,
+  "region": "Marrakech-Safi",
+  "skills": [
+   {
+    "level": 3,
+    "name": "JavaScript"
+   },
+   {
+    "level": 5,
+    "name": "React"
+   },
+   {
+    "level": 2,
+    "name": "Node.js"
+   },
+   {
+    "level": 4,
+    "name": "api restful"
+   },
+   {
+    "level": 2,
+    "name": "Git"
+   },
+   {
+    "level": 2,
+    "name": "pl/sql"
+   },
+   {
+    "level": 2,
+    "name": "TypeScript"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 2.0,
+  "id": "S0200",
+  "metier": "Data scientist",
+  "mobile": false,
+  "region": "Marrakech-Safi",
+  "skills": [
+   {
+    "level": 2,
+    "name": "Python"
+   },
+   {
+    "level": 5,
+    "name": "scikit learn"
+   },
+   {
+    "level": 3,
+    "name": "apprentissage statistique"
+   },
+   {
+    "level": 4,
+    "name": "NumPy"
+   },
+   {
+    "level": 2,
+    "name": "Docker"
+   },
+   {
+    "level": 3,
+    "name": "Recrutement"
+   }
+  ]
+ },
+ {
+  "education_level": 4,
+  "experience_years": 9.5,
+  "id": "S0201",
+  "metier": "Ingénieur DevOps",
+  "mobile": false,
+  "region": "Rabat-Salé-Kénitra",
+  "skills": [
+   {
+    "level": 5,
+    "name": "conteneurs"
+   },
+   {
+    "level": 5,
+    "name": "helm"
+   },
+   {
+    "level": 4,
+    "name": "CI/CD"
+   },
+   {
+    "level": 4,
+    "name": "debian"
+   },
+   {
+    "level": 3,
+    "name": "Git"
+   },
+   {
+    "level": 4,
+    "name": "Terraform"
+   },
+   {
+    "level": 3,
+    "name": "Python"
+   },
+   {
+    "level": 1,
+    "name": "Nginx"
+   }
+  ]
+ },
+ {
+  "education_level": 2,
+  "experience_years": 9.0,
+  "id": "S0202",
+  "metier": "Chargé de marketing digital",
+  "mobile": false,
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "skills": [
+   {
+    "level": 2,
+    "name": "digital marketing"
+   },
+   {
+    "level": 5,
+    "name": "SEO"
+   },
+   {
+    "level": 2,
+    "name": "Power BI"
+   },
+   {
+    "level": 4,
+    "name": "Gestion de projet"
+   },
+   {
+    "level": 2,
+    "name": "PyTorch"
+   }
+  ]
+ },
+ {
+  "education_level": 1,
+  "experience_years": 10.0,
+  "id": "S0203",
+  "metier": "Comptable",
+  "mobile": false,
+  "region": "Souss-Massa",
+  "skills": [
+   {
+    "level": 3,
+    "name": "Excel"
+   },
+   {
+    "level": 4,
+    "name": "SAP"
+   },
+   {
+    "level": 4,
+    "name": "Recrutement"
+   }
+  ]
+ },
+ {
+  "education_level": 4,
+  "experience_years": 1.5,
+  "id": "S0204",
+  "metier": "Chargé de recrutement",
+  "mobile": true,
+  "region": "Rabat-Salé-Kénitra",
+  "skills": [
+   {
+    "level": 5,
+    "name": "Recrutement"
+   },
+   {
+    "level": 4,
+    "name": "Communication"
+   },
+   {
+    "level": 3,
+    "name": "Excel"
+   },
+   {
+    "level": 1,
+    "name": "Leadership"
+   },
+   {
+    "level": 2,
+    "name": "scikit-learn"
+   }
+  ]
+ },
+ {
+  "education_level": 5,
+  "experience_years": 3.5,
+  "id": "S0205",
+  "metier": "Développeur web",
+  "mobile": false,
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "skills": [
+   {
+    "level": 5,
+    "name": "ecmascript"
+   },
+   {
+    "level": 2,
+    "name": "react.js"
+   },
+   {
+    "level": 1,
+    "name": "restful"
+   }
+  ]
+ },
+ {
+  "education_level": 1,
+  "experience_years": 5.0,
+  "id": "S0206",
+  "metier": "Data scientist",
+  "mobile": false,
+  "region": "Souss-Massa",
+  "skills": [
+   {
+    "level": 3,
+    "name": "Python"
+   },
+   {
+    "level": 3,
+    "name": "SQL"
+   },
+   {
+    "level": 2,
+    "name": "pandas"
+   },
+   {
+    "level": 3,
+    "name": "modèles prédictifs"
+   },
+   {
+    "level": 5,
+    "name": "Git"
+   },
+   {
+    "level": 2,
+    "name": "Docker"
+   },
+   {
+    "level": 3,
+    "name": "Vue.js"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 6.0,
+  "id": "S0207",
+  "metier": "Ingénieur DevOps",
+  "mobile": false,
+  "region": "Rabat-Salé-Kénitra",
+  "skills": [
+   {
+    "level": 3,
+    "name": "Kubernetes"
+   },
+   {
+    "level": 4,
+    "name": "jenkins"
+   },
+   {
+    "level": 2,
+    "name": "Linux"
+   },
+   {
+    "level": 5,
+    "name": "Git"
+   },
+   {
+    "level": 3,
+    "name": "Bash"
+   },
+   {
+    "level": 1,
+    "name": "React Native"
+   }
+  ]
+ },
+ {
+  "education_level": 4,
+  "experience_years": 5.0,
+  "id": "S0208",
+  "metier": "Chargé de marketing digital",
+  "mobile": false,
+  "region": "Fès-Meknès",
+  "skills": [
+   {
+    "level": 2,
+    "name": "Marketing digital"
+   },
+   {
+    "level": 4,
+    "name": "SEO"
+   },
+   {
+    "level": 5,
+    "name": "web analytics"
+   },
+   {
+    "level": 2,
+    "name": "ubuntu"
+   },
+   {
+    "level": 4,
+    "name": "spaCy"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 2.0,
+  "id": "S0209",
+  "metier": "Comptable",
+  "mobile": false,
+  "region": "Rabat-Salé-Kénitra",
+  "skills": [
+   {
+    "level": 4,
+    "name": "SAP"
+   },
+   {
+    "level": 4,
+    "name": "Gestion de la paie"
+   }
+  ]
+ },
+ {
+  "education_level": 4,
+  "experience_years": 12.0,
+  "id": "S0210",
+  "metier": "Chargé de recrutement",
+  "mobile": true,
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "skills": [
+   {
+    "level": 2,
+    "name": "Recrutement"
+   },
+   {
+    "level": 5,
+    "name": "Gestion de la paie"
+   },
+   {
+    "level": 2,
+    "name": "Communication"
+   },
+   {
+    "level": 5,
+    "name": "Excel"
+   },
+   {
+    "level": 4,
+    "name": "esprit d'équipe"
+   },
+   {
+    "level": 2,
+    "name": "Apache Spark"
+   }
+  ]
+ },
+ {
+  "education_level": 4,
+  "experience_years": 9.0,
+  "id": "S0211",
+  "metier": "Développeur web",
+  "mobile": false,
+  "region": "Rabat-Salé-Kénitra",
+  "skills": [
+   {
+    "level": 4,
+    "name": "JavaScript"
+   },
+   {
+    "level": 5,
+    "name": "Node.js"
+   },
+   {
+    "level": 5,
+    "name": "REST API"
+   },
+   {
+    "level": 2,
+    "name": "Git"
+   },
+   {
+    "level": 3,
+    "name": "containers"
+   }
+  ]
+ },
+ {
+  "education_level": 2,
+  "experience_years": 8.5,
+  "id": "S0212",
+  "metier": "Data scientist",
+  "mobile": false,
+  "region": "Rabat-Salé-Kénitra",
+  "skills": [
+   {
+    "level": 3,
+    "name": "Python"
+   },
+   {
+    "level": 5,
+    "name": "SQL"
+   },
+   {
+    "level": 5,
+    "name": "scikit-learn"
+   },
+   {
+    "level": 2,
+    "name": "apprentissage statistique"
+   },
+   {
+    "level": 1,
+    "name": "powerbi"
+   },
+   {
+    "level": 1,
+    "name": "Statistiques"
+   },
+   {
+    "level": 4,
+    "name": "Travail en équipe"
+   }
+  ]
+ },
+ {
+  "education_level": 2,
+  "experience_years": 4.0,
+  "id": "S0213",
+  "metier": "Ingénieur DevOps",
+  "mobile": false,
+  "region": "Souss-Massa",
+  "skills": [
+   {
+    "level": 4,
+    "name": "Kubernetes"
+   },
+   {
+    "level": 5,
+    "name": "CI/CD"
+   },
+   {
+    "level": 3,
+    "name": "Git"
+   },
+   {
+    "level": 2,
+    "name": "Terraform"
+   },
+   {
+    "level": 1,
+    "name": "python3"
+   },
+   {
+    "level": 2,
+    "name": "Nginx"
+   },
+   {
+    "level": 1,
+    "name": "merise"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 9.5,
+  "id": "S0214",
+  "metier": "Chargé de marketing digital",
+  "mobile": true,
+  "region": "Casablanca-Settat",
+  "skills": [
+   {
+    "level": 4,
+    "name": "Marketing digital"
+   },
+   {
+    "level": 3,
+    "name": "SEO"
+   },
+   {
+    "level": 2,
+    "name": "web analytics"
+   },
+   {
+    "level": 2,
+    "name": "Gestion de projet"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 8.5,
+  "id": "S0215",
+  "metier": "Comptable",
+  "mobile": true,
+  "region": "Fès-Meknès",
+  "skills": [
+   {
+    "level": 4,
+    "name": "Comptabilité"
+   },
+   {
+    "level": 5,
+    "name": "SAP"
+   },
+   {
+    "level": 3,
+    "name": "Gestion de la paie"
+   },
+   {
+    "level": 1,
+    "name": "Travail en équipe"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 1.0,
+  "id": "S0216",
+  "metier": "Chargé de recrutement",
+  "mobile": false,
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "skills": [
+   {
+    "level": 4,
+    "name": "sourcing"
+   },
+   {
+    "level": 5,
+    "name": "Communication"
+   },
+   {
+    "level": 5,
+    "name": "Excel"
+   },
+   {
+    "level": 1,
+    "name": "esprit d'équipe"
+   },
+   {
+    "level": 3,
+    "name": "Django"
+   },
+   {
+    "level": 2,
+    "name": "Cybersécurité"
+   }
+  ]
+ },
+ {
+  "education_level": 4,
+  "experience_years": 2.5,
+  "id": "S0217",
+  "metier": "Développeur web",
+  "mobile": false,
+  "region": "Casablanca-Settat",
+  "skills": [
+   {
+    "level": 2,
+    "name": "services rest"
+   },
+   {
+    "level": 4,
+    "name": "bitbucket"
+   },
+   {
+    "level": 5,
+    "name": "SQL"
+   },
+   {
+    "level": 3,
+    "name": "Docker"
+   },
+   {
+    "level": 5,
+    "name": "PostgreSQL"
+   },
+   {
+    "level": 4,
+    "name": "SEO"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 2.0,
+  "id": "S0218",
+  "metier": "Data scientist",
+  "mobile": false,
+  "region": "Rabat-Salé-Kénitra",
+  "skills": [
+   {
+    "level": 5,
+    "name": "pl/sql"
+   },
+   {
+    "level": 4,
+    "name": "pandas"
+   },
+   {
+    "level": 5,
+    "name": "Machine Learning"
+   },
+   {
+    "level": 3,
+    "name": "Apache Spark"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 7.5,
+  "id": "S0219",
+  "metier": "Ingénieur DevOps",
+  "mobile": false,
+  "region": "Marrakech-Safi",
+  "skills": [
+   {
+    "level": 3,
+    "name": "Docker"
+   },
+   {
+    "level": 4,
+    "name": "Kubernetes"
+   },
+   {
+    "level": 4,
+    "name": "jenkins"
+   },
+   {
+    "level": 4,
+    "name": "Linux"
+   },
+   {
+    "level": 5,
+    "name": "github"
+   },
+   {
+    "level": 3,
+    "name": "AWS"
+   },
+   {
+    "level": 4,
+    "name": "Bash"
+   }
+  ]
+ },
+ {
+  "education_level": 1,
+  "experience_years": 7.5,
+  "id": "S0220",
+  "metier": "Chargé de marketing digital",
+  "mobile": false,
+  "region": "Fès-Meknès",
+  "skills": [
+   {
+    "level": 3,
+    "name": "Marketing digital"
+   },
+   {
+    "level": 4,
+    "name": "référencement naturel"
+   },
+   {
+    "level": 2,
+    "name": "Google Analytics"
+   },
+   {
+    "level": 3,
+    "name": "React Native"
+   },
+   {
+    "level": 2,
+    "name": "Excel"
+   }
+  ]
+ },
+ {
+  "education_level": 4,
+  "experience_years": 8.0,
+  "id": "S0221",
+  "metier": "Comptable",
+  "mobile": false,
+  "region": "Rabat-Salé-Kénitra",
+  "skills": [
+   {
+    "level": 2,
+    "name": "comptabilité générale"
+   },
+   {
+    "level": 5,
+    "name": "tableaux croisés dynamiques"
+   },
+   {
+    "level": 3,
+    "name": "payroll"
+   },
+   {
+    "level": 1,
+    "name": "communication écrite"
+   },
+   {
+    "level": 1,
+    "name": "Travail en équipe"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 0.5,
+  "id": "S0222",
+  "metier": "Chargé de recrutement",
+  "mobile": false,
+  "region": "Souss-Massa",
+  "skills": [
+   {
+    "level": 5,
+    "name": "sourcing"
+   },
+   {
+    "level": 2,
+    "name": "Gestion de la paie"
+   },
+   {
+    "level": 1,
+    "name": "Communication"
+   },
+   {
+    "level": 3,
+    "name": "Excel"
+   },
+   {
+    "level": 5,
+    "name": "Leadership"
+   },
+   {
+    "level": 3,
+    "name": "pilotage de projet"
+   },
+   {
+    "level": 2,
+    "name": "r programming"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 6.5,
+  "id": "S0223",
+  "metier": "Développeur web",
+  "mobile": false,
+  "region": "Marrakech-Safi",
+  "skills": [
+   {
+    "level": 3,
+    "name": "ecmascript"
+   },
+   {
+    "level": 5,
+    "name": "React"
+   },
+   {
+    "level": 5,
+    "name": "Node.js"
+   },
+   {
+    "level": 1,
+    "name": "github"
+   },
+   {
+    "level": 4,
+    "name": "Docker"
+   },
+   {
+    "level": 2,
+    "name": "scikit-learn"
+   }
+  ]
+ },
+ {
+  "education_level": 4,
+  "experience_years": 7.0,
+  "id": "S0224",
+  "metier": "Data scientist",
+  "mobile": false,
+  "region": "Casablanca-Settat",
+  "skills": [
+   {
+    "level": 2,
+    "name": "Python"
+   },
+   {
+    "level": 4,
+    "name": "SQL"
+   },
+   {
+    "level": 3,
+    "name": "dataframes"
+   },
+   {
+    "level": 2,
+    "name": "scikit learn"
+   },
+   {
+    "level": 3,
+    "name": "apprentissage statistique"
+   },
+   {
+    "level": 3,
+    "name": "Docker"
+   },
+   {
+    "level": 4,
+    "name": "analyse statistique"
+   }
+  ]
+ },
+ {
+  "education_level": 1,
+  "experience_years": 3.5,
+  "id": "S0225",
+  "metier": "Ingénieur DevOps",
+  "mobile": false,
+  "region": "Rabat-Salé-Kénitra",
+  "skills": [
+   {
+    "level": 2,
+    "name": "Docker"
+   },
+   {
+    "level": 5,
+    "name": "Kubernetes"
+   },
+   {
+    "level": 3,
+    "name": "CI/CD"
+   },
+   {
+    "level": 3,
+    "name": "Linux"
+   },
+   {
+    "level": 2,
+    "name": "Terraform"
+   }
+  ]
+ },
+ {
+  "education_level": 5,
+  "experience_years": 11.5,
+  "id": "S0226",
+  "metier": "Chargé de marketing digital",
+  "mobile": true,
+  "region": "Casablanca-Settat",
+  "skills": [
+   {
+    "level": 5,
+    "name": "Marketing digital"
+   },
+   {
+    "level": 5,
+    "name": "référencement"
+   },
+   {
+    "level": 2,
+    "name": "web analytics"
+   },
+   {
+    "level": 2,
+    "name": "Communication"
+   },
+   {
+    "level": 2,
+    "name": "Excel"
+   },
+   {
+    "level": 2,
+    "name": "Power BI"
+   },
+   {
+    "level": 2,
+    "name": "pilotage de projet"
+   }
+  ]
+ },
+ {
+  "education_level": 1,
+  "experience_years": 3.0,
+  "id": "S0227",
+  "metier": "Comptable",
+  "mobile": false,
+  "region": "Marrakech-Safi",
+  "skills": [
+   {
+    "level": 3,
+    "name": "Excel"
+   },
+   {
+    "level": 5,
+    "name": "Gestion de la paie"
+   },
+   {
+    "level": 5,
+    "name": "communication écrite"
+   },
+   {
+    "level": 3,
+    "name": "NumPy"
+   },
+   {
+    "level": 3,
+    "name": "Transformers"
+   }
+  ]
+ },
+ {
+  "education_level": 2,
+  "experience_years": 9.5,
+  "id": "S0228",
+  "metier": "Chargé de recrutement",
+  "mobile": true,
+  "region": "Casablanca-Settat",
+  "skills": [
+   {
+    "level": 5,
+    "name": "communication orale"
+   },
+   {
+    "level": 4,
+    "name": "Excel"
+   },
+   {
+    "level": 2,
+    "name": "Leadership"
+   }
+  ]
+ },
+ {
+  "education_level": 5,
+  "experience_years": 11.0,
+  "id": "S0229",
+  "metier": "Développeur web",
+  "mobile": false,
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "skills": [
+   {
+    "level": 4,
+    "name": "JavaScript"
+   },
+   {
+    "level": 4,
+    "name": "React"
+   },
+   {
+    "level": 2,
+    "name": "Node.js"
+   },
+   {
+    "level": 3,
+    "name": "api rest"
+   },
+   {
+    "level": 3,
+    "name": "gitlab"
+   },
+   {
+    "level": 5,
+    "name": "SQL"
+   },
+   {
+    "level": 1,
+    "name": "HTML/CSS"
+   }
+  ]
+ },
+ {
+  "education_level": 5,
+  "experience_years": 6.0,
+  "id": "S0230",
+  "metier": "Data scientist",
+  "mobile": false,
+  "region": "Fès-Meknès",
+  "skills": [
+   {
+    "level": 5,
+    "name": "Python"
+   },
+   {
+    "level": 3,
+    "name": "dataframes"
+   },
+   {
+    "level": 3,
+    "name": "scikit-learn"
+   },
+   {
+    "level": 4,
+    "name": "apprentissage statistique"
+   },
+   {
+    "level": 2,
+    "name": "NumPy"
+   },
+   {
+    "level": 1,
+    "name": "gitlab"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 7.0,
+  "id": "S0231",
+  "metier": "Ingénieur DevOps",
+  "mobile": false,
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "skills": [
+   {
+    "level": 3,
+    "name": "Docker"
+   },
+   {
+    "level": 5,
+    "name": "helm"
+   },
+   {
+    "level": 1,
+    "name": "intégration continue"
+   },
+   {
+    "level": 3,
+    "name": "Terraform"
+   },
+   {
+    "level": 4,
+    "name": "amazon web services"
+   },
+   {
+    "level": 3,
+    "name": "scripts shell"
+   },
+   {
+    "level": 5,
+    "name": "Nginx"
+   }
+  ]
+ },
+ {
+  "education_level": 1,
+  "experience_years": 3.5,
+  "id": "S0232",
+  "metier": "Chargé de marketing digital",
+  "mobile": false,
+  "region": "Rabat-Salé-Kénitra",
+  "skills": [
+   {
+    "level": 5,
+    "name": "Marketing digital"
+   },
+   {
+    "level": 3,
+    "name": "Power BI"
+   },
+   {
+    "level": 2,
+    "name": "iOS"
+   }
+  ]
+ },
+ {
+  "education_level": 1,
+  "experience_years": 7.0,
+  "id": "S0233",
+  "metier": "Comptable",
+  "mobile": true,
+  "region": "Fès-Meknès",
+  "skills": [
+   {
+    "level": 4,
+    "name": "Comptabilité"
+   },
+   {
+    "level": 2,
+    "name": "Excel"
+   },
+   {
+    "level": 4,
+    "name": "paie"
+   }
+  ]
+ },
+ {
+  "education_level": 4,
+  "experience_years": 7.0,
+  "id": "S0234",
+  "metier": "Chargé de recrutement",
+  "mobile": true,
+  "region": "Fès-Meknès",
+  "skills": [
+   {
+    "level": 1,
+    "name": "Gestion de la paie"
+   },
+   {
+    "level": 2,
+    "name": "microsoft excel"
+   },
+   {
+    "level": 5,
+    "name": "Travail en équipe"
+   }
+  ]
+ },
+ {
+  "education_level": 5,
+  "experience_years": 0.0,
+  "id": "S0235",
+  "metier": "Développeur web",
+  "mobile": false,
+  "region": "Rabat-Salé-Kénitra",
+  "skills": [
+   {
+    "level": 2,
+    "name": "react js"
+   },
+   {
+    "level": 5,
+    "name": "Node.js"
+   },
+   {
+    "level": 4,
+    "name": "REST API"
+   },
+   {
+    "level": 5,
+    "name": "Git"
+   },
+   {
+    "level": 2,
+    "name": "Spring Boot"
+   },
+   {
+    "level": 3,
+    "name": "méthodes agiles"
+   }
+  ]
+ },
+ {
+  "education_level": 2,
+  "experience_years": 9.5,
+  "id": "S0236",
+  "metier": "Data scientist",
+  "mobile": false,
+  "region": "Souss-Massa",
+  "skills": [
+   {
+    "level": 2,
+    "name": "Python"
+   },
+   {
+    "level": 3,
+    "name": "t-sql"
+   },
+   {
+    "level": 3,
+    "name": "pandas"
+   },
+   {
+    "level": 3,
+    "name": "scikit learn"
+   },
+   {
+    "level": 3,
+    "name": "Machine Learning"
+   },
+   {
+    "level": 4,
+    "name": "github"
+   },
+   {
+    "level": 3,
+    "name": "PyTorch"
+   }
+  ]
+ },
+ {
+  "education_level": 4,
+  "experience_years": 11.5,
+  "id": "S0237",
+  "metier": "Ingénieur DevOps",
+  "mobile": true,
+  "region": "Marrakech-Safi",
+  "skills": [
+   {
+    "level": 2,
+    "name": "Docker"
+   },
+   {
+    "level": 5,
+    "name": "Kubernetes"
+   },
+   {
+    "level": 4,
+    "name": "CI/CD"
+   },
+   {
+    "level": 5,
+    "name": "gestion de versions"
+   },
+   {
+    "level": 4,
+    "name": "Ansible"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 8.5,
+  "id": "S0238",
+  "metier": "Chargé de marketing digital",
+  "mobile": false,
+  "region": "Souss-Massa",
+  "skills": [
+   {
+    "level": 5,
+    "name": "webmarketing"
+   },
+   {
+    "level": 5,
+    "name": "SEO"
+   },
+   {
+    "level": 5,
+    "name": "Google Analytics"
+   },
+   {
+    "level": 5,
+    "name": "Communication"
+   },
+   {
+    "level": 4,
+    "name": "microsoft excel"
+   },
+   {
+    "level": 4,
+    "name": "Gestion de projet"
+   },
+   {
+    "level": 2,
+    "name": "Docker"
+   },
+   {
+    "level": 1,
+    "name": "gitlab"
+   }
+  ]
+ },
+ {
+  "education_level": 1,
+  "experience_years": 2.5,
+  "id": "S0239",
+  "metier": "Comptable",
+  "mobile": false,
+  "region": "Casablanca-Settat",
+  "skills": [
+   {
+    "level": 3,
+    "name": "microsoft excel"
+   },
+   {
+    "level": 4,
+    "name": "sap erp"
+   },
+   {
+    "level": 2,
+    "name": "Gestion de la paie"
+   },
+   {
+    "level": 1,
+    "name": "communication écrite"
+   }
+  ]
+ },
+ {
+  "education_level": 2,
+  "experience_years": 1.0,
+  "id": "S0240",
+  "metier": "Chargé de recrutement",
+  "mobile": true,
+  "region": "Marrakech-Safi",
+  "skills": [
+   {
+    "level": 2,
+    "name": "Gestion de la paie"
+   }
+  ]
+ },
+ {
+  "education_level": 4,
+  "experience_years": 10.5,
+  "id": "S0241",
+  "metier": "Développeur web",
+  "mobile": true,
+  "region": "Marrakech-Safi",
+  "skills": [
+   {
+    "level": 2,
+    "name": "JavaScript"
+   },
+   {
+    "level": 5,
+    "name": "Node.js"
+   },
+   {
+    "level": 5,
+    "name": "REST API"
+   },
+   {
+    "level": 2,
+    "name": "pl/sql"
+   },
+   {
+    "level": 4,
+    "name": "HTML/CSS"
+   },
+   {
+    "level": 3,
+    "name": "python3"
+   },
+   {
+    "level": 2,
+    "name": "postgres"
+   }
+  ]
+ },
+ {
+  "education_level": 1,
+  "experience_years": 8.5,
+  "id": "S0242",
+  "metier": "Data scientist",
+  "mobile": false,
+  "region": "Marrakech-Safi",
+  "skills": [
+   {
+    "level": 2,
+    "name": "Python"
+   },
+   {
+    "level": 3,
+    "name": "SQL"
+   },
+   {
+    "level": 5,
+    "name": "scikit-learn"
+   },
+   {
+    "level": 2,
+    "name": "apprentissage profond"
+   },
+   {
+    "level": 3,
+    "name": "Docker"
+   },
+   {
+    "level": 2,
+    "name": "scripts shell"
+   }
+  ]
+ },
+ {
+  "education_level": 2,
+  "experience_years": 1.5,
+  "id": "S0243",
+  "metier": "Ingénieur DevOps",
+  "mobile": false,
+  "region": "Marrakech-Safi",
+  "skills": [
+   {
+    "level": 3,
+    "name": "Docker"
+   },
+   {
+    "level": 5,
+    "name": "helm"
+   },
+   {
+    "level": 3,
+    "name": "CI/CD"
+   },
+   {
+    "level": 3,
+    "name": "Linux"
+   },
+   {
+    "level": 4,
+    "name": "Git"
+   },
+   {
+    "level": 5,
+    "name": "Ansible"
+   },
+   {
+    "level": 1,
+    "name": "Communication"
+   },
+   {
+    "level": 2,
+    "name": "pilotage de projet"
+   }
+  ]
+ },
+ {
+  "education_level": 5,
+  "experience_years": 4.5,
+  "id": "S0244",
+  "metier": "Chargé de marketing digital",
+  "mobile": true,
+  "region": "Souss-Massa",
+  "skills": [
+   {
+    "level": 5,
+    "name": "webmarketing"
+   },
+   {
+    "level": 3,
+    "name": "search engine optimization"
+   },
+   {
+    "level": 4,
+    "name": "powerbi"
+   },
+   {
+    "level": 3,
+    "name": "Gestion de projet"
+   },
+   {
+    "level": 1,
+    "name": "spaCy"
+   }
+  ]
+ },
+ {
+  "education_level": 2,
+  "experience_years": 1.5,
+  "id": "S0245",
+  "metier": "Comptable",
+  "mobile": true,
+  "region": "Rabat-Salé-Kénitra",
+  "skills": [
+   {
+    "level": 4,
+    "name": "Excel"
+   },
+   {
+    "level": 5,
+    "name": "SAP"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 4.0,
+  "id": "S0246",
+  "metier": "Chargé de recrutement",
+  "mobile": false,
+  "region": "Fès-Meknès",
+  "skills": [
+   {
+    "level": 5,
+    "name": "Recrutement"
+   },
+   {
+    "level": 5,
+    "name": "payroll"
+   },
+   {
+    "level": 2,
+    "name": "Communication"
+   },
+   {
+    "level": 4,
+    "name": "Leadership"
+   },
+   {
+    "level": 5,
+    "name": "teamwork"
+   },
+   {
+    "level": 3,
+    "name": "PostgreSQL"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 1.5,
+  "id": "S0247",
+  "metier": "Développeur web",
+  "mobile": false,
+  "region": "Souss-Massa",
+  "skills": [
+   {
+    "level": 4,
+    "name": "ecmascript"
+   },
+   {
+    "level": 4,
+    "name": "react.js"
+   },
+   {
+    "level": 4,
+    "name": "Node.js"
+   },
+   {
+    "level": 4,
+    "name": "gitlab"
+   },
+   {
+    "level": 3,
+    "name": "requêtes sql"
+   },
+   {
+    "level": 4,
+    "name": "TypeScript"
+   },
+   {
+    "level": 2,
+    "name": "postgres"
+   }
+  ]
+ },
+ {
+  "education_level": 4,
+  "experience_years": 3.0,
+  "id": "S0248",
+  "metier": "Data scientist",
+  "mobile": true,
+  "region": "Souss-Massa",
+  "skills": [
+   {
+    "level": 4,
+    "name": "Python"
+   },
+   {
+    "level": 5,
+    "name": "scikit-learn"
+   },
+   {
+    "level": 5,
+    "name": "Machine Learning"
+   },
+   {
+    "level": 3,
+    "name": "numpy"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 5.5,
+  "id": "S0249",
+  "metier": "Ingénieur DevOps",
+  "mobile": false,
+  "region": "Fès-Meknès",
+  "skills": [
+   {
+    "level": 5,
+    "name": "Docker"
+   },
+   {
+    "level": 3,
+    "name": "Linux"
+   },
+   {
+    "level": 5,
+    "name": "infrastructure as code"
+   },
+   {
+    "level": 4,
+    "name": "reverse proxy"
+   },
+   {
+    "level": 1,
+    "name": "accounting"
+   }
+  ]
+ },
+ {
+  "education_level": 2,
+  "experience_years": 9.0,
+  "id": "S0250",
+  "metier": "Chargé de marketing digital",
+  "mobile": false,
+  "region": "Souss-Massa",
+  "skills": [
+   {
+    "level": 3,
+    "name": "Marketing digital"
+   },
+   {
+    "level": 1,
+    "name": "Excel"
+   },
+   {
+    "level": 1,
+    "name": "Power BI"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 9.5,
+  "id": "S0251",
+  "metier": "Comptable",
+  "mobile": false,
+  "region": "Rabat-Salé-Kénitra",
+  "skills": [
+   {
+    "level": 4,
+    "name": "Excel"
+   },
+   {
+    "level": 4,
+    "name": "SAP"
+   },
+   {
+    "level": 5,
+    "name": "payroll"
+   },
+   {
+    "level": 4,
+    "name": "Travail en équipe"
+   }
+  ]
+ },
+ {
+  "education_level": 1,
+  "experience_years": 11.5,
+  "id": "S0252",
+  "metier": "Chargé de recrutement",
+  "mobile": false,
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "skills": [
+   {
+    "level": 4,
+    "name": "Recrutement"
+   },
+   {
+    "level": 5,
+    "name": "Gestion de la paie"
+   },
+   {
+    "level": 2,
+    "name": "Communication"
+   },
+   {
+    "level": 5,
+    "name": "Excel"
+   },
+   {
+    "level": 1,
+    "name": "tableau desktop"
+   }
+  ]
+ },
+ {
+  "education_level": 2,
+  "experience_years": 6.5,
+  "id": "S0253",
+  "metier": "Développeur web",
+  "mobile": true,
+  "region": "Casablanca-Settat",
+  "skills": [
+   {
+    "level": 5,
+    "name": "Git"
+   },
+   {
+    "level": 3,
+    "name": "SQL"
+   },
+   {
+    "level": 5,
+    "name": "TypeScript"
+   },
+   {
+    "level": 2,
+    "name": "swiftui"
+   },
+   {
+    "level": 4,
+    "name": "UML"
+   }
+  ]
+ },
+ {
+  "education_level": 4,
+  "experience_years": 9.0,
+  "id": "S0254",
+  "metier": "Data scientist",
+  "mobile": false,
+  "region": "Fès-Meknès",
+  "skills": [
+   {
+    "level": 5,
+    "name": "Python"
+   },
+   {
+    "level": 4,
+    "name": "SQL"
+   },
+   {
+    "level": 5,
+    "name": "pandas"
+   },
+   {
+    "level": 3,
+    "name": "scikit-learn"
+   },
+   {
+    "level": 2,
+    "name": "Git"
+   },
+   {
+    "level": 1,
+    "name": "Docker"
+   },
+   {
+    "level": 5,
+    "name": "Power BI"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 7.0,
+  "id": "S0255",
+  "metier": "Ingénieur DevOps",
+  "mobile": true,
+  "region": "Rabat-Salé-Kénitra",
+  "skills": [
+   {
+    "level": 4,
+    "name": "Kubernetes"
+   },
+   {
+    "level": 2,
+    "name": "CI/CD"
+   },
+   {
+    "level": 4,
+    "name": "Git"
+   },
+   {
+    "level": 4,
+    "name": "reverse proxy"
+   }
+  ]
+ },
+ {
+  "education_level": 2,
+  "experience_years": 9.0,
+  "id": "S0256",
+  "metier": "Chargé de marketing digital",
+  "mobile": false,
+  "region": "Rabat-Salé-Kénitra",
+  "skills": [
+   {
+    "level": 3,
+    "name": "Marketing digital"
+   },
+   {
+    "level": 2,
+    "name": "référencement naturel"
+   },
+   {
+    "level": 2,
+    "name": "Google Analytics"
+   },
+   {
+    "level": 3,
+    "name": "communication orale"
+   },
+   {
+    "level": 4,
+    "name": "Power BI"
+   }
+  ]
+ },
+ {
+  "education_level": 4,
+  "experience_years": 3.0,
+  "id": "S0257",
+  "metier": "Comptable",
+  "mobile": true,
+  "region": "Casablanca-Settat",
+  "skills": [
+   {
+    "level": 3,
+    "name": "comptabilité analytique"
+   },
+   {
+    "level": 1,
+    "name": "Excel"
+   },
+   {
+    "level": 4,
+    "name": "sap erp"
+   },
+   {
+    "level": 3,
+    "name": "Gestion de la paie"
+   },
+   {
+    "level": 4,
+    "name": "Travail en équipe"
+   }
+  ]
+ },
+ {
+  "education_level": 1,
+  "experience_years": 1.5,
+  "id": "S0258",
+  "metier": "Chargé de recrutement",
+  "mobile": false,
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "skills": [
+   {
+    "level": 5,
+    "name": "Recrutement"
+   },
+   {
+    "level": 1,
+    "name": "Communication"
+   },
+   {
+    "level": 3,
+    "name": "Excel"
+   }
+  ]
+ },
+ {
+  "education_level": 2,
+  "experience_years": 0.5,
+  "id": "S0259",
+  "metier": "Développeur web",
+  "mobile": true,
+  "region": "Casablanca-Settat",
+  "skills": [
+   {
+    "level": 1,
+    "name": "Node.js"
+   },
+   {
+    "level": 2,
+    "name": "api rest"
+   },
+   {
+    "level": 5,
+    "name": "Git"
+   },
+   {
+    "level": 2,
+    "name": "SQL"
+   },
+   {
+    "level": 5,
+    "name": "Docker"
+   }
+  ]
+ },
+ {
+  "education_level": 5,
+  "experience_years": 3.5,
+  "id": "S0260",
+  "metier": "Data scientist",
+  "mobile": false,
+  "region": "Souss-Massa",
+  "skills": [
+   {
+    "level": 2,
+    "name": "Python"
+   },
+   {
+    "level": 3,
+    "name": "SQL"
+   },
+   {
+    "level": 2,
+    "name": "Machine Learning"
+   },
+   {
+    "level": 3,
+    "name": "réseaux de neurones"
+   },
+   {
+    "level": 2,
+    "name": "powerbi"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 12.0,
+  "id": "S0261",
+  "metier": "Ingénieur DevOps",
+  "mobile": false,
+  "region": "Rabat-Salé-Kénitra",
+  "skills": [
+   {
+    "level": 2,
+    "name": "helm"
+   },
+   {
+    "level": 4,
+    "name": "CI/CD"
+   },
+   {
+    "level": 2,
+    "name": "Linux"
+   },
+   {
+    "level": 5,
+    "name": "Git"
+   },
+   {
+    "level": 5,
+    "name": "infrastructure as code"
+   },
+   {
+    "level": 1,
+    "name": "Ansible"
+   },
+   {
+    "level": 4,
+    "name": "AWS"
+   },
+   {
+    "level": 4,
+    "name": "Python"
+   }
+  ]
+ },
+ {
+  "education_level": 5,
+  "experience_years": 1.0,
+  "id": "S0262",
+  "metier": "Chargé de marketing digital",
+  "mobile": true,
+  "region": "Rabat-Salé-Kénitra",
+  "skills": [
+   {
+    "level": 3,
+    "name": "Marketing digital"
+   },
+   {
+    "level": 4,
+    "name": "Google Analytics"
+   },
+   {
+    "level": 3,
+    "name": "communication orale"
+   },
+   {
+    "level": 3,
+    "name": "Power BI"
+   },
+   {
+    "level": 4,
+    "name": "project management"
+   },
+   {
+    "level": 3,
+    "name": "HTML/CSS"
+   }
+  ]
+ },
+ {
+  "education_level": 4,
+  "experience_years": 9.5,
+  "id": "S0263",
+  "metier": "Comptable",
+  "mobile": false,
+  "region": "Marrakech-Safi",
+  "skills": [
+   {
+    "level": 3,
+    "name": "Comptabilité"
+   },
+   {
+    "level": 4,
+    "name": "SAP"
+   },
+   {
+    "level": 2,
+    "name": "payroll"
+   },
+   {
+    "level": 2,
+    "name": "Communication"
+   },
+   {
+    "level": 5,
+    "name": "Travail en équipe"
+   },
+   {
+    "level": 1,
+    "name": "LLM"
+   },
+   {
+    "level": 2,
+    "name": "pl/sql"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 1.0,
+  "id": "S0264",
+  "metier": "Chargé de recrutement",
+  "mobile": false,
+  "region": "Fès-Meknès",
+  "skills": [
+   {
+    "level": 4,
+    "name": "Gestion de la paie"
+   },
+   {
+    "level": 4,
+    "name": "Communication"
+   },
+   {
+    "level": 2,
+    "name": "Gestion de projet"
+   }
+  ]
+ },
+ {
+  "education_level": 5,
+  "experience_years": 12.0,
+  "id": "S0265",
+  "metier": "Développeur web",
+  "mobile": true,
+  "region": "Souss-Massa",
+  "skills": [
+   {
+    "level": 3,
+    "name": "React"
+   },
+   {
+    "level": 3,
+    "name": "Node.js"
+   },
+   {
+    "level": 5,
+    "name": "REST API"
+   },
+   {
+    "level": 4,
+    "name": "Git"
+   },
+   {
+    "level": 4,
+    "name": "SQL"
+   },
+   {
+    "level": 3,
+    "name": "docker compose"
+   },
+   {
+    "level": 2,
+    "name": "HTML/CSS"
+   },
+   {
+    "level": 2,
+    "name": "PostgreSQL"
+   },
+   {
+    "level": 3,
+    "name": "numpy"
+   }
+  ]
+ },
+ {
+  "education_level": 4,
+  "experience_years": 8.0,
+  "id": "S0266",
+  "metier": "Data scientist",
+  "mobile": false,
+  "region": "Marrakech-Safi",
+  "skills": [
+   {
+    "level": 2,
+    "name": "SQL"
+   },
+   {
+    "level": 2,
+    "name": "pandas"
+   },
+   {
+    "level": 5,
+    "name": "scikit-learn"
+   },
+   {
+    "level": 4,
+    "name": "numpy"
+   },
+   {
+    "level": 3,
+    "name": "Git"
+   },
+   {
+    "level": 3,
+    "name": "Docker"
+   },
+   {
+    "level": 1,
+    "name": "airflow"
+   },
+   {
+    "level": 3,
+    "name": "Machine Learning"
+   }
+  ]
+ },
+ {
+  "education_level": 2,
+  "experience_years": 4.0,
+  "id": "S0267",
+  "metier": "Ingénieur DevOps",
+  "mobile": false,
+  "region": "Marrakech-Safi",
+  "skills": [
+   {
+    "level": 3,
+    "name": "conteneurs"
+   },
+   {
+    "level": 3,
+    "name": "gitlab ci"
+   },
+   {
+    "level": 3,
+    "name": "Linux"
+   },
+   {
+    "level": 5,
+    "name": "Git"
+   },
+   {
+    "level": 2,
+    "name": "Ansible"
+   },
+   {
+    "level": 4,
+    "name": "AWS"
+   },
+   {
+    "level": 2,
+    "name": "python3"
+   },
+   {
+    "level": 3,
+    "name": "shell scripting"
+   }
+  ]
+ },
+ {
+  "education_level": 2,
+  "experience_years": 11.0,
+  "id": "S0268",
+  "metier": "Chargé de marketing digital",
+  "mobile": false,
+  "region": "Casablanca-Settat",
+  "skills": [
+   {
+    "level": 2,
+    "name": "webmarketing"
+   },
+   {
+    "level": 5,
+    "name": "SEO"
+   },
+   {
+    "level": 5,
+    "name": "web analytics"
+   },
+   {
+    "level": 2,
+    "name": "Communication"
+   },
+   {
+    "level": 2,
+    "name": "Power BI"
+   },
+   {
+    "level": 1,
+    "name": "Redis"
+   },
+   {
+    "level": 4,
+    "name": "fast api"
+   }
+  ]
+ },
+ {
+  "education_level": 2,
+  "experience_years": 11.0,
+  "id": "S0269",
+  "metier": "Comptable",
+  "mobile": false,
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "skills": [
+   {
+    "level": 5,
+    "name": "Comptabilité"
+   },
+   {
+    "level": 3,
+    "name": "tableaux croisés dynamiques"
+   },
+   {
+    "level": 5,
+    "name": "sap erp"
+   },
+   {
+    "level": 2,
+    "name": "vue js"
+   }
+  ]
+ },
+ {
+  "education_level": 4,
+  "experience_years": 12.0,
+  "id": "S0270",
+  "metier": "Chargé de recrutement",
+  "mobile": false,
+  "region": "Marrakech-Safi",
+  "skills": [
+   {
+    "level": 4,
+    "name": "Gestion de la paie"
+   },
+   {
+    "level": 4,
+    "name": "communication écrite"
+   },
+   {
+    "level": 5,
+    "name": "microsoft excel"
+   },
+   {
+    "level": 4,
+    "name": "Leadership"
+   },
+   {
+    "level": 4,
+    "name": "Travail en équipe"
+   },
+   {
+    "level": 3,
+    "name": "OWASP"
+   }
+  ]
+ },
+ {
+  "education_level": 4,
+  "experience_years": 9.0,
+  "id": "S0271",
+  "metier": "Développeur web",
+  "mobile": false,
+  "region": "Rabat-Salé-Kénitra",
+  "skills": [
+   {
+    "level": 5,
+    "name": "React"
+   },
+   {
+    "level": 4,
+    "name": "Node.js"
+   },
+   {
+    "level": 5,
+    "name": "REST API"
+   },
+   {
+    "level": 2,
+    "name": "SQL"
+   },
+   {
+    "level": 1,
+    "name": "Python"
+   },
+   {
+    "level": 3,
+    "name": "Communication"
+   }
+  ]
+ },
+ {
+  "education_level": 5,
+  "experience_years": 6.0,
+  "id": "S0272",
+  "metier": "Data scientist",
+  "mobile": false,
+  "region": "Fès-Meknès",
+  "skills": [
+   {
+    "level": 2,
+    "name": "pandas"
+   },
+   {
+    "level": 5,
+    "name": "sklearn"
+   },
+   {
+    "level": 5,
+    "name": "Machine Learning"
+   },
+   {
+    "level": 4,
+    "name": "Git"
+   },
+   {
+    "level": 3,
+    "name": "conteneurs"
+   },
+   {
+    "level": 2,
+    "name": "SEO"
+   }
+  ]
+ },
+ {
+  "education_level": 4,
+  "experience_years": 2.0,
+  "id": "S0273",
+  "metier": "Ingénieur DevOps",
+  "mobile": true,
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "skills": [
+   {
+    "level": 3,
+    "name": "Docker"
+   },
+   {
+    "level": 4,
+    "name": "Kubernetes"
+   },
+   {
+    "level": 3,
+    "name": "Ansible"
+   },
+   {
+    "level": 1,
+    "name": "reverse proxy"
+   },
+   {
+    "level": 3,
+    "name": "Python"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 11.0,
+  "id": "S0274",
+  "metier": "Chargé de marketing digital",
+  "mobile": false,
+  "region": "Rabat-Salé-Kénitra",
+  "skills": [
+   {
+    "level": 4,
+    "name": "Marketing digital"
+   },
+   {
+    "level": 4,
+    "name": "SEO"
+   },
+   {
+    "level": 3,
+    "name": "communication écrite"
+   },
+   {
+    "level": 2,
+    "name": "Excel"
+   }
+  ]
+ },
+ {
+  "education_level": 5,
+  "experience_years": 10.5,
+  "id": "S0275",
+  "metier": "Comptable",
+  "mobile": true,
+  "region": "Rabat-Salé-Kénitra",
+  "skills": [
+   {
+    "level": 4,
+    "name": "Comptabilité"
+   },
+   {
+    "level": 5,
+    "name": "Excel"
+   },
+   {
+    "level": 3,
+    "name": "sap erp"
+   },
+   {
+    "level": 3,
+    "name": "paie"
+   },
+   {
+    "level": 1,
+    "name": "Communication"
+   },
+   {
+    "level": 2,
+    "name": "Java"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 7.5,
+  "id": "S0276",
+  "metier": "Chargé de recrutement",
+  "mobile": true,
+  "region": "Souss-Massa",
+  "skills": [
+   {
+    "level": 4,
+    "name": "Recrutement"
+   },
+   {
+    "level": 3,
+    "name": "Gestion de la paie"
+   },
+   {
+    "level": 5,
+    "name": "Communication"
+   },
+   {
+    "level": 1,
+    "name": "Leadership"
+   },
+   {
+    "level": 4,
+    "name": "Travail en équipe"
+   },
+   {
+    "level": 2,
+    "name": "Laravel"
+   }
+  ]
+ },
+ {
+  "education_level": 5,
+  "experience_years": 10.0,
+  "id": "S0277",
+  "metier": "Développeur web",
+  "mobile": true,
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "skills": [
+   {
+    "level": 3,
+    "name": "react.js"
+   },
+   {
+    "level": 3,
+    "name": "Node.js"
+   },
+   {
+    "level": 5,
+    "name": "gestion de versions"
+   },
+   {
+    "level": 3,
+    "name": "SQL"
+   },
+   {
+    "level": 3,
+    "name": "python3"
+   },
+   {
+    "level": 1,
+    "name": "PostgreSQL"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 0.0,
+  "id": "S0278",
+  "metier": "Data scientist",
+  "mobile": false,
+  "region": "Marrakech-Safi",
+  "skills": [
+   {
+    "level": 3,
+    "name": "Python"
+   },
+   {
+    "level": 2,
+    "name": "SQL"
+   },
+   {
+    "level": 3,
+    "name": "pandas"
+   },
+   {
+    "level": 2,
+    "name": "scikit-learn"
+   },
+   {
+    "level": 4,
+    "name": "numpy"
+   },
+   {
+    "level": 5,
+    "name": "Git"
+   },
+   {
+    "level": 2,
+    "name": "Power BI"
+   },
+   {
+    "level": 3,
+    "name": "FastAPI"
+   }
+  ]
+ },
+ {
+  "education_level": 5,
+  "experience_years": 5.5,
+  "id": "S0279",
+  "metier": "Ingénieur DevOps",
+  "mobile": false,
+  "region": "Souss-Massa",
+  "skills": [
+   {
+    "level": 5,
+    "name": "Docker"
+   },
+   {
+    "level": 2,
+    "name": "Kubernetes"
+   },
+   {
+    "level": 5,
+    "name": "github actions"
+   },
+   {
+    "level": 3,
+    "name": "gitlab"
+   },
+   {
+    "level": 2,
+    "name": "Terraform"
+   },
+   {
+    "level": 3,
+    "name": "Python"
+   }
+  ]
+ },
+ {
+  "education_level": 1,
+  "experience_years": 2.5,
+  "id": "S0280",
+  "metier": "Chargé de marketing digital",
+  "mobile": false,
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "skills": [
+   {
+    "level": 5,
+    "name": "Marketing digital"
+   },
+   {
+    "level": 3,
+    "name": "SEO"
+   },
+   {
+    "level": 3,
+    "name": "Communication"
+   },
+   {
+    "level": 1,
+    "name": "power bi desktop"
+   },
+   {
+    "level": 4,
+    "name": "pilotage de projet"
+   },
+   {
+    "level": 1,
+    "name": "Ansible"
+   }
+  ]
+ },
+ {
+  "education_level": 2,
+  "experience_years": 8.0,
+  "id": "S0281",
+  "metier": "Comptable",
+  "mobile": false,
+  "region": "Marrakech-Safi",
+  "skills": [
+   {
+    "level": 4,
+    "name": "Comptabilité"
+   },
+   {
+    "level": 5,
+    "name": "Excel"
+   },
+   {
+    "level": 3,
+    "name": "SAP"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 6.0,
+  "id": "S0282",
+  "metier": "Chargé de recrutement",
+  "mobile": false,
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "skills": [
+   {
+    "level": 4,
+    "name": "communication orale"
+   },
+   {
+    "level": 5,
+    "name": "microsoft excel"
+   },
+   {
+    "level": 1,
+    "name": "esprit d'équipe"
+   },
+   {
+    "level": 3,
+    "name": "PyTorch"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 0.5,
+  "id": "S0283",
+  "metier": "Développeur web",
+  "mobile": true,
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "skills": [
+   {
+    "level": 4,
+    "name": "ecmascript"
+   },
+   {
+    "level": 2,
+    "name": "React"
+   },
+   {
+    "level": 3,
+    "name": "Node.js"
+   },
+   {
+    "level": 5,
+    "name": "Git"
+   },
+   {
+    "level": 1,
+    "name": "Python"
+   },
+   {
+    "level": 1,
+    "name": "PostgreSQL"
+   }
+  ]
+ },
+ {
+  "education_level": 4,
+  "experience_years": 5.5,
+  "id": "S0284",
+  "metier": "Data scientist",
+  "mobile": false,
+  "region": "Casablanca-Settat",
+  "skills": [
+   {
+    "level": 2,
+    "name": "Python"
+   },
+   {
+    "level": 2,
+    "name": "SQL"
+   },
+   {
+    "level": 2,
+    "name": "pandas"
+   },
+   {
+    "level": 5,
+    "name": "scikit-learn"
+   },
+   {
+    "level": 3,
+    "name": "Machine Learning"
+   },
+   {
+    "level": 2,
+    "name": "numpy"
+   },
+   {
+    "level": 4,
+    "name": "version control"
+   },
+   {
+    "level": 5,
+    "name": "Docker"
+   },
+   {
+    "level": 4,
+    "name": "Statistiques"
+   },
+   {
+    "level": 2,
+    "name": "bert"
+   }
+  ]
+ },
+ {
+  "education_level": 2,
+  "experience_years": 4.0,
+  "id": "S0285",
+  "metier": "Ingénieur DevOps",
+  "mobile": false,
+  "region": "Marrakech-Safi",
+  "skills": [
+   {
+    "level": 2,
+    "name": "Docker"
+   },
+   {
+    "level": 5,
+    "name": "CI/CD"
+   },
+   {
+    "level": 2,
+    "name": "Linux"
+   },
+   {
+    "level": 3,
+    "name": "Git"
+   },
+   {
+    "level": 5,
+    "name": "Terraform"
+   },
+   {
+    "level": 4,
+    "name": "AWS"
+   },
+   {
+    "level": 4,
+    "name": "Bash"
+   },
+   {
+    "level": 3,
+    "name": "reverse proxy"
+   },
+   {
+    "level": 1,
+    "name": "Ansible"
+   }
+  ]
+ },
+ {
+  "education_level": 5,
+  "experience_years": 1.0,
+  "id": "S0286",
+  "metier": "Chargé de marketing digital",
+  "mobile": false,
+  "region": "Fès-Meknès",
+  "skills": [
+   {
+    "level": 5,
+    "name": "webmarketing"
+   },
+   {
+    "level": 4,
+    "name": "Google Analytics"
+   },
+   {
+    "level": 3,
+    "name": "Communication"
+   },
+   {
+    "level": 3,
+    "name": "tableaux croisés dynamiques"
+   },
+   {
+    "level": 4,
+    "name": "pilotage de projet"
+   },
+   {
+    "level": 2,
+    "name": "Transformers"
+   },
+   {
+    "level": 2,
+    "name": "CI/CD"
+   }
+  ]
+ },
+ {
+  "education_level": 4,
+  "experience_years": 8.5,
+  "id": "S0287",
+  "metier": "Comptable",
+  "mobile": false,
+  "region": "Marrakech-Safi",
+  "skills": [
+   {
+    "level": 4,
+    "name": "comptabilité analytique"
+   },
+   {
+    "level": 5,
+    "name": "sap erp"
+   },
+   {
+    "level": 4,
+    "name": "payroll"
+   },
+   {
+    "level": 1,
+    "name": "Android"
+   }
+  ]
+ },
+ {
+  "education_level": 4,
+  "experience_years": 11.5,
+  "id": "S0288",
+  "metier": "Chargé de recrutement",
+  "mobile": false,
+  "region": "Casablanca-Settat",
+  "skills": [
+   {
+    "level": 5,
+    "name": "Recrutement"
+   },
+   {
+    "level": 4,
+    "name": "Gestion de la paie"
+   },
+   {
+    "level": 5,
+    "name": "Excel"
+   },
+   {
+    "level": 5,
+    "name": "team lead"
+   },
+   {
+    "level": 1,
+    "name": "Docker"
+   }
+  ]
+ },
+ {
+  "education_level": 4,
+  "experience_years": 0.5,
+  "id": "S0289",
+  "metier": "Développeur web",
+  "mobile": false,
+  "region": "Fès-Meknès",
+  "skills": [
+   {
+    "level": 5,
+    "name": "JavaScript"
+   },
+   {
+    "level": 4,
+    "name": "React"
+   },
+   {
+    "level": 4,
+    "name": "Node.js"
+   },
+   {
+    "level": 4,
+    "name": "SQL"
+   },
+   {
+    "level": 4,
+    "name": "Docker"
+   }
+  ]
+ },
+ {
+  "education_level": 5,
+  "experience_years": 11.0,
+  "id": "S0290",
+  "metier": "Data scientist",
+  "mobile": false,
+  "region": "Rabat-Salé-Kénitra",
+  "skills": [
+   {
+    "level": 5,
+    "name": "pl/sql"
+   },
+   {
+    "level": 2,
+    "name": "Machine Learning"
+   },
+   {
+    "level": 4,
+    "name": "Git"
+   },
+   {
+    "level": 3,
+    "name": "sourcing"
+   },
+   {
+    "level": 3,
+    "name": "TypeScript"
+   }
+  ]
+ },
+ {
+  "education_level": 4,
+  "experience_years": 1.0,
+  "id": "S0291",
+  "metier": "Ingénieur DevOps",
+  "mobile": false,
+  "region": "Rabat-Salé-Kénitra",
+  "skills": [
+   {
+    "level": 5,
+    "name": "Kubernetes"
+   },
+   {
+    "level": 3,
+    "name": "Linux"
+   },
+   {
+    "level": 4,
+    "name": "Git"
+   },
+   {
+    "level": 4,
+    "name": "Terraform"
+   },
+   {
+    "level": 2,
+    "name": "python3"
+   },
+   {
+    "level": 4,
+    "name": "Nginx"
+   },
+   {
+    "level": 1,
+    "name": "JavaScript"
+   },
+   {
+    "level": 1,
+    "name": "n8n"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 4.0,
+  "id": "S0292",
+  "metier": "Chargé de marketing digital",
+  "mobile": false,
+  "region": "Casablanca-Settat",
+  "skills": [
+   {
+    "level": 4,
+    "name": "marketing en ligne"
+   },
+   {
+    "level": 2,
+    "name": "SEO"
+   },
+   {
+    "level": 4,
+    "name": "web analytics"
+   },
+   {
+    "level": 2,
+    "name": "communication orale"
+   },
+   {
+    "level": 3,
+    "name": "version control"
+   },
+   {
+    "level": 1,
+    "name": "Flask"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 9.5,
+  "id": "S0293",
+  "metier": "Comptable",
+  "mobile": false,
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "skills": [
+   {
+    "level": 3,
+    "name": "accounting"
+   },
+   {
+    "level": 3,
+    "name": "payroll"
+   },
+   {
+    "level": 3,
+    "name": "communication écrite"
+   },
+   {
+    "level": 3,
+    "name": "Apache Kafka"
+   },
+   {
+    "level": 1,
+    "name": "modèles transformers"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 1.5,
+  "id": "S0294",
+  "metier": "Chargé de recrutement",
+  "mobile": true,
+  "region": "Fès-Meknès",
+  "skills": [
+   {
+    "level": 5,
+    "name": "Recrutement"
+   },
+   {
+    "level": 5,
+    "name": "Gestion de la paie"
+   },
+   {
+    "level": 3,
+    "name": "Communication"
+   },
+   {
+    "level": 5,
+    "name": "tableaux croisés dynamiques"
+   },
+   {
+    "level": 2,
+    "name": "Travail en équipe"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 7.0,
+  "id": "S0295",
+  "metier": "Développeur web",
+  "mobile": true,
+  "region": "Casablanca-Settat",
+  "skills": [
+   {
+    "level": 4,
+    "name": "JavaScript"
+   },
+   {
+    "level": 5,
+    "name": "React"
+   },
+   {
+    "level": 3,
+    "name": "Node.js"
+   },
+   {
+    "level": 3,
+    "name": "REST API"
+   },
+   {
+    "level": 5,
+    "name": "Git"
+   },
+   {
+    "level": 5,
+    "name": "pl/sql"
+   },
+   {
+    "level": 2,
+    "name": "PostgreSQL"
+   },
+   {
+    "level": 3,
+    "name": "Leadership"
+   }
+  ]
+ },
+ {
+  "education_level": 3,
+  "experience_years": 11.5,
+  "id": "S0296",
+  "metier": "Data scientist",
+  "mobile": false,
+  "region": "Rabat-Salé-Kénitra",
+  "skills": [
+   {
+    "level": 5,
+    "name": "Python"
+   },
+   {
+    "level": 2,
+    "name": "pandas"
+   },
+   {
+    "level": 5,
+    "name": "scikit-learn"
+   },
+   {
+    "level": 5,
+    "name": "Machine Learning"
+   },
+   {
+    "level": 4,
+    "name": "NumPy"
+   },
+   {
+    "level": 2,
+    "name": "Deep Learning"
+   },
+   {
+    "level": 3,
+    "name": "Docker"
+   },
+   {
+    "level": 4,
+    "name": "Statistiques"
+   }
+  ]
+ },
+ {
+  "education_level": 4,
+  "experience_years": 9.0,
+  "id": "S0297",
+  "metier": "Ingénieur DevOps",
+  "mobile": false,
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "skills": [
+   {
+    "level": 4,
+    "name": "conteneurisation"
+   },
+   {
+    "level": 3,
+    "name": "Kubernetes"
+   },
+   {
+    "level": 2,
+    "name": "CI/CD"
+   },
+   {
+    "level": 5,
+    "name": "Git"
+   },
+   {
+    "level": 2,
+    "name": "Terraform"
+   },
+   {
+    "level": 4,
+    "name": "Python"
+   },
+   {
+    "level": 2,
+    "name": "référencement"
+   }
+  ]
+ },
+ {
+  "education_level": 4,
+  "experience_years": 3.0,
+  "id": "S0298",
+  "metier": "Chargé de marketing digital",
+  "mobile": true,
+  "region": "Casablanca-Settat",
+  "skills": [
+   {
+    "level": 5,
+    "name": "Marketing digital"
+   },
+   {
+    "level": 3,
+    "name": "Google Analytics"
+   },
+   {
+    "level": 5,
+    "name": "communication écrite"
+   },
+   {
+    "level": 3,
+    "name": "Excel"
+   },
+   {
+    "level": 2,
+    "name": "Power BI"
+   },
+   {
+    "level": 2,
+    "name": "Gestion de projet"
+   },
+   {
+    "level": 3,
+    "name": "XGBoost"
+   },
+   {
+    "level": 2,
+    "name": "SEO"
+   }
+  ]
+ },
+ {
+  "education_level": 4,
+  "experience_years": 6.5,
+  "id": "S0299",
+  "metier": "Comptable",
+  "mobile": false,
+  "region": "Casablanca-Settat",
+  "skills": [
+   {
+    "level": 5,
+    "name": "microsoft excel"
+   },
+   {
+    "level": 5,
+    "name": "Gestion de la paie"
+   },
+   {
+    "level": 5,
+    "name": "Travail en équipe"
+   },
+   {
+    "level": 1,
+    "name": "vision par ordinateur"
+   },
+   {
+    "level": 4,
+    "name": "Elasticsearch"
+   }
+  ]
+ },
+ {
+  "education_level": 2,
+  "experience_years": 2.0,
+  "id": "S0300",
+  "metier": "Chargé de recrutement",
+  "mobile": false,
+  "region": "Souss-Massa",
+  "skills": [
+   {
+    "level": 5,
+    "name": "Gestion de la paie"
+   },
+   {
+    "level": 4,
+    "name": "microsoft excel"
+   }
+  ]
+ }
+]

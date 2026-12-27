@@ -1,0 +1,12 @@
+{
+ "label": "2w-stress-100u",
+ "users": 100,
+ "duration_s": 25.3,
+ "requests": 8219,
+ "throughput_rps": 325.1,
+ "avg_ms": 143.7,
+ "p50_ms": 129.8,
+ "p95_ms": 336.7,
+ "p99_ms": 430.3,
+ "error_rate_pct": 0.0
+}

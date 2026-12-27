@@ -1,0 +1,47 @@
+# docker compose up --build                      -> API (:8000)
+# docker compose --profile mlops up -d           -> + MLflow (:5000)
+# docker compose --profile quality up -d         -> + SonarQube (:9000)
+# docker compose --profile loadtest run --rm jmeter -> test de charge JMeter
+services:
+  api:
+    build: .
+    env_file: .env
+    ports: ["8000:8000"]
+    volumes: ["api-data:/data"]
+    restart: unless-stopped
+
+  mlflow:
+    profiles: [mlops]
+    image: ghcr.io/mlflow/mlflow:v3.18.1
+    command: >
+      mlflow server --host 0.0.0.0 --port 5000
+      --backend-store-uri sqlite:////mlflow/mlflow.db
+      --default-artifact-root /mlflow/artifacts
+    ports: ["5000:5000"]
+    volumes: ["mlflow-data:/mlflow"]
+
+  sonarqube:
+    profiles: [quality]
+    image: sonarqube:community
+    ports: ["9000:9000"]
+    volumes:
+      - sonar-data:/opt/sonarqube/data
+      - sonar-extensions:/opt/sonarqube/extensions
+    # Sous Linux : sysctl -w vm.max_map_count=262144
+
+  jmeter:
+    profiles: [loadtest]
+    image: justb4/jmeter:5.5
+    depends_on: [api]
+    working_dir: /tests
+    volumes: ["./loadtest:/tests"]
+    command: >
+      -n -t /tests/charge.jmx -Jhost=api -Jport=8000 -Jusers=50 -Jduration=120
+      -Japikey=${JMETER_API_KEY:-CHANGE_ME_READER}
+      -l /tests/results/charge.jtl -e -o /tests/report
+
+volumes:
+  api-data:
+  mlflow-data:
+  sonar-data:
+  sonar-extensions:

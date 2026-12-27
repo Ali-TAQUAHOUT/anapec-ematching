@@ -1,0 +1,7 @@
+apiVersion: 1
+providers:
+  - name: ematching
+    type: file
+    allowUiUpdates: true
+    options:
+      path: /var/lib/grafana-dashboards

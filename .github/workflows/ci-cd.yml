@@ -1,0 +1,232 @@
+name: ANAPEC e-matching CI-CD
+
+# Pipeline du TP intégrateur :
+#   quality + tests -> sonarqube -> training -> performance -> deploy (+ smoke tests)
+# Un échec à n'importe quelle étape empêche le déploiement.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ematching-production
+  cancel-in-progress: false
+
+env:
+  PYTHON_VERSION: "3.11"
+  MLFLOW_DISABLE_AGENT_HINT: "1"
+  # Seuils de validation du modèle (à modifier pour l'expérimentation 5 du TP)
+  MIN_NDCG: "0.65"
+  MIN_F1: "0.70"
+  # Seuils de performance (expérimentation 6 du TP)
+  MAX_ERROR_RATE: "0.01"
+  MAX_P95_MS: "500"
+
+jobs:
+  # ======================================
+  # JOB 1 : QUALITÉ DU CODE
+  # ======================================
+  quality:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+      - name: Install tools
+        run: pip install ruff black
+      - name: Ruff
+        run: ruff check .
+      - name: Black
+        run: black --check .
+
+  # ======================================
+  # JOB 2 : TESTS UNITAIRES
+  # ======================================
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+          cache: pip
+          cache-dependency-path: pyproject.toml
+      - name: Install dependencies
+        run: pip install -r requirements-dev.txt
+      - name: Pytest (échoue sous 85 % de couverture)
+        run: python -m pytest --junitxml=pytest-report.xml
+      - name: Save test reports
+        if: always()
+        uses: actions/upload-artifact@v6
+        with:
+          name: test-reports
+          path: |
+            coverage.xml
+            pytest-report.xml
+
+  # ======================================
+  # JOB 3 : SONARQUBE (Quality Gate)
+  # ======================================
+  sonarqube:
+    needs: [quality, tests]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+      - uses: actions/download-artifact@v7
+        with:
+          name: test-reports
+      # sonar.qualitygate.wait=true : ce job échoue si le Quality Gate échoue
+      - name: SonarQube Scan
+        uses: SonarSource/sonarqube-scan-action@v7
+        env:
+          SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
+          SONAR_HOST_URL: ${{ secrets.SONAR_HOST_URL }}
+
+  # ======================================
+  # JOB 4 : ENTRAÎNEMENT ET VALIDATION
+  # ======================================
+  training:
+    needs: sonarqube
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+          cache: pip
+          cache-dependency-path: pyproject.toml
+      - name: Install dependencies
+        run: pip install -r requirements-dev.txt
+      - name: Train and validate model
+        run: |
+          python scripts/track_experiments.py --register --must-beat-baseline \
+            --min-ndcg "$MIN_NDCG" --min-f1 "$MIN_F1"
+      - name: Save trained model
+        uses: actions/upload-artifact@v6
+        with:
+          name: trained-model
+          path: models/
+      - name: Save MLflow reports
+        if: always()
+        uses: actions/upload-artifact@v6
+        with:
+          name: mlflow-reports
+          path: |
+            mlflow.db
+            mlruns/
+            mlartifacts/
+
+  # ======================================
+  # JOB 5 : TESTS DE PERFORMANCE
+  # ======================================
+  performance:
+    needs: training
+    runs-on: ubuntu-latest
+    env:
+      JMETER_VERSION: "5.6.3"
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+      # Le modèle testé est celui du job training, pas celui du dépôt
+      - name: Download trained model
+        uses: actions/download-artifact@v7
+        with:
+          name: trained-model
+          path: models
+      # Même contenu et mêmes dépendances que sur Azure
+      - name: Prepare application package
+        run: bash scripts/build_release.sh release
+      - name: Install production dependencies
+        run: pip install -r release/requirements.txt
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: "17"
+      - name: Install JMeter
+        run: |
+          curl -fsSL --retry 3 -o jmeter.tgz \
+            "https://archive.apache.org/dist/jmeter/binaries/apache-jmeter-${JMETER_VERSION}.tgz"
+          tar -xzf jmeter.tgz
+      - name: Start FastAPI (package de production)
+        working-directory: release
+        env:
+          EMATCHING_ENV: prod
+          EMATCHING_API_KEYS: "ci-reader:reader"
+          EMATCHING_DB: /tmp/ematching.db
+          EMATCHING_WEIGHTS_FILE: models/scoring_weights.json
+          EMATCHING_REFERENCE_SCORES: models/reference_scores.json
+          EMATCHING_SEED_DIR: data/dataset
+        run: |
+          nohup python -m uvicorn --factory ematching.api:app_factory --app-dir src \
+            --host 127.0.0.1 --port 8000 > ../api.log 2>&1 &
+          for _ in $(seq 1 30); do
+            if curl -fsS http://127.0.0.1:8000/health; then exit 0; fi
+            sleep 1
+          done
+          cat ../api.log
+          exit 1
+      - name: Execute JMeter
+        run: |
+          "apache-jmeter-${JMETER_VERSION}/bin/jmeter" -n \
+            -t performance/test.jmx -Japikey=ci-reader \
+            -l results.jtl -e -o jmeter-report
+      - name: Validate performance
+        run: |
+          python performance/check_results.py results.jtl \
+            --max-error-rate "$MAX_ERROR_RATE" --max-p95 "$MAX_P95_MS"
+      - name: Save performance reports
+        if: always()
+        uses: actions/upload-artifact@v6
+        with:
+          name: performance-reports
+          path: |
+            results.jtl
+            jmeter-report/
+            api.log
+      - name: Save application package
+        uses: actions/upload-artifact@v6
+        with:
+          name: application
+          path: release/
+
+  # ======================================
+  # JOB 6 : DÉPLOIEMENT AZURE
+  # ======================================
+  deploy:
+    needs: performance
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      id-token: write
+      contents: read
+    steps:
+      - name: Download validated application
+        uses: actions/download-artifact@v7
+        with:
+          name: application
+          path: release
+      - name: Azure Login
+        uses: azure/login@v3
+        with:
+          client-id: ${{ secrets.AZURE_CLIENT_ID }}
+          tenant-id: ${{ secrets.AZURE_TENANT_ID }}
+          subscription-id: ${{ secrets.AZURE_SUBSCRIPTION_ID }}
+      - name: Deploy to Azure
+        uses: azure/webapps-deploy@v3
+        with:
+          app-name: ${{ vars.AZURE_WEBAPP_NAME }}
+          package: release
+      - name: Smoke tests
+        env:
+          APP_URL: ${{ vars.AZURE_WEBAPP_URL }}
+          API_KEY: ${{ secrets.EMATCHING_SMOKE_KEY }}
+        run: bash release/smoke_test.sh "$APP_URL" release

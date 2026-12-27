@@ -1,0 +1,4 @@
+# Dépendances de développement : entraînement, tests et contrôles de qualité.
+# Le projet est installé en mode éditable avec son extra « dev » (pyproject.toml).
+-r requirements.txt
+-e .[dev]

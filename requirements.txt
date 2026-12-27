@@ -1,0 +1,8 @@
+# Dépendances de production, installées par Azure App Service (Oryx).
+# À garder identiques à [project.dependencies] de pyproject.toml.
+fastapi>=0.115,<1
+uvicorn[standard]>=0.30
+pydantic>=2.7,<3
+numpy>=1.26
+prometheus-client>=0.20
+prometheus-fastapi-instrumentator>=7
