@@ -1,5 +1,5 @@
 # Surveille l'API déployée sur Azure.
-# Remplacer VOTRE-APPLICATION par le nom d'hôte réel, sans https://
+# Remplacer anapec-ematching-taquahout par le nom d'hôte réel, sans https://
 global:
   scrape_interval: 15s
 
@@ -9,4 +9,4 @@ scrape_configs:
     metrics_path: /metrics
     static_configs:
       - targets:
-          - "VOTRE-APPLICATION.azurewebsites.net"
+          - "anapec-ematching-taquahout.azurewebsites.net"

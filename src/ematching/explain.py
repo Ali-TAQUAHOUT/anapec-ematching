@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+import os
+
 from .scoring import ScoreDetail
 
 DISCLAIMER = "Indicateur d'aide à la décision : le conseiller reste seul décisionnaire."
