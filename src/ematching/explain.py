@@ -2,15 +2,13 @@
 
 from __future__ import annotations
 
-import os
-
 from .scoring import ScoreDetail
 
 DISCLAIMER = "Indicateur d'aide à la décision : le conseiller reste seul décisionnaire."
 
 
 def _join(items: list[str]) -> str:
-    return ", ".join(items) if items else "aucune"
+    return ", ".join( items ) if items else "aucune"
 
 
 def explain(detail: ScoreDetail, min_experience: float, years: float) -> str:
