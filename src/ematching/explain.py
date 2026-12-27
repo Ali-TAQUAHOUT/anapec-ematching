@@ -8,7 +8,7 @@ DISCLAIMER = "Indicateur d'aide à la décision : le conseiller reste seul déci
 
 
 def _join(items: list[str]) -> str:
-    return ", ".join( items ) if items else "aucune"
+    return ", ".join(items) if items else "aucune"
 
 
 def explain(detail: ScoreDetail, min_experience: float, years: float) -> str:
