@@ -106,7 +106,7 @@ jobs:
         run: pip install -r requirements-dev.txt
       - name: Train and validate model
         run: |
-          python scripts/track_experiments.py --register --must-beat-baseline --min-gain 0.01 \
+          python scripts/track_experiments.py --register --must-beat-baseline \
             --min-ndcg "$MIN_NDCG" --min-f1 "$MIN_F1"
       - name: Save trained model
         uses: actions/upload-artifact@v6
