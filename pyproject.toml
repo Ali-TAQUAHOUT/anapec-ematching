@@ -34,7 +34,7 @@ dev = [
 where = ["src"]
 
 [tool.setuptools.package-data]
-ematching = ["data/*.tsv"]
+ematching = ["data/*.tsv", "static/*.html"]
 
 # --------------------------------------------------------------------------
 # Qualité du code : black formate, ruff vérifie (voir .pre-commit-config.yaml)

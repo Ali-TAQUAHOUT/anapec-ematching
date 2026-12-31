@@ -19,6 +19,7 @@ from .prom import PrometheusMetrics, install_prometheus
 from .seeding import seed_if_empty
 from .store import Store
 from .taxonomy import Taxonomy
+from .ui import install_ui
 
 SECURITY_HEADERS = {
     "X-Content-Type-Options": "nosniff",
@@ -77,6 +78,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
         return response
 
     install_prometheus(app, prom)
+    install_ui(app)
     return app
 
 

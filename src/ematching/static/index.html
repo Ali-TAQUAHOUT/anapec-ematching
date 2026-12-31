@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prototype e-matching</title>
+<style>
+:root { --ink:#17263a; --soft:#5b6b7f; --line:#dbe2ea; --bg:#f4f6f9; --card:#fff;
+  --main:#1f5f8b; --ok:#1c7a4c; --okbg:#e3f4ea; --low:#9a5b00; --lowbg:#fdf0da; --bad:#a82a2a; --badbg:#fbe6e6; }
+* { box-sizing:border-box; }
+body { margin:0; font:16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; color:var(--ink); background:var(--bg); }
+header { background:var(--ink); color:#fff; }
+.wrap { max-width:1120px; margin:0 auto; padding:18px 20px; }
+header .wrap { display:flex; flex-wrap:wrap; gap:12px 24px; align-items:center; justify-content:space-between; }
+h1 { font-size:1.3rem; margin:0; }
+header p { margin:2px 0 0; color:#c4d0dd; font-size:.9rem; }
+label { font-weight:600; font-size:.9rem; display:block; margin-bottom:4px; }
+input, select, button { font:inherit; }
+input[type=password], select { width:100%; padding:9px 10px; border:1px solid #b6c2cf; border-radius:6px; background:#fff; color:var(--ink); }
+button { cursor:pointer; border:1px solid var(--main); background:var(--main); color:#fff; border-radius:6px; padding:9px 16px; font-weight:600; }
+:focus-visible { outline:3px solid #f0a53a; outline-offset:2px; }
+#auth { display:flex; gap:8px; align-items:end; }
+#auth input { width:190px; }
+nav { display:flex; gap:6px; margin-bottom:16px; }
+nav button { background:transparent; color:var(--main); border-color:transparent; border-bottom:3px solid transparent; border-radius:0; }
+nav button[aria-selected=true] { border-bottom-color:var(--main); color:var(--ink); }
+.card { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:18px; margin-bottom:16px; }
+.row { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+.chips { display:flex; flex-wrap:wrap; gap:6px; margin:6px 0 0; padding:0; list-style:none; }
+.chips li { padding:2px 9px; border-radius:5px; font-size:.86rem; background:#eaf0f6; }
+.chips .ok { background:var(--okbg); color:var(--ok); }
+.chips .no { background:var(--badbg); color:var(--bad); }
+table { width:100%; border-collapse:collapse; }
+th { text-align:left; font-size:.85rem; color:var(--soft); font-weight:600; }
+th, td { padding:10px 8px; border-bottom:1px solid var(--line); vertical-align:top; }
+.score { font-size:1.15rem; font-weight:700; font-variant-numeric:tabular-nums; }
+.bar { height:8px; background:#e4e9ef; border-radius:4px; overflow:hidden; margin-top:5px; min-width:90px; }
+.bar i { display:block; height:100%; background:var(--main); }
+.tag { display:inline-block; padding:3px 10px; border-radius:5px; font-weight:600; font-size:.88rem; white-space:nowrap; }
+.forte { background:var(--okbg); color:var(--ok); }
+.faible { background:var(--lowbg); color:var(--low); }
+.big { font-size:3rem; font-weight:700; line-height:1.1; font-variant-numeric:tabular-nums; }
+.skills label { display:flex; gap:9px; align-items:center; font-weight:400; margin:0; padding:6px 0; }
+.skills input { width:18px; height:18px; }
+.parts { display:grid; grid-template-columns:120px 1fr 52px; gap:8px 10px; align-items:center; margin:14px 0; font-size:.93rem; }
+.parts .bar { margin:0; }
+.parts b { text-align:right; font-variant-numeric:tabular-nums; }
+.muted { color:var(--soft); font-size:.92rem; }
+.error { background:var(--badbg); color:var(--bad); padding:10px 14px; border-radius:6px; margin-bottom:16px; }
+[hidden] { display:none !important; }
+@media (max-width:760px) { .row { grid-template-columns:1fr; } #auth input { width:150px; } td:nth-child(4), th:nth-child(4) { display:none; } }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div><h1>Prototype e-matching</h1><p>Projet étudiant EMSI, données synthétiques</p></div>
+  <form id="auth">
+    <div><label for="key">Clé d’API</label><input id="key" type="password" autocomplete="off"></div>
+    <button>Connexion</button>
+  </form>
+</div></header>
+<main class="wrap">
+  <p id="error" class="error" role="alert" hidden></p>
+  <p id="hint" class="card">Saisissez votre clé d’API pour charger les offres.</p>
+  <div id="app" hidden>
+    <nav role="tablist">
+      <button role="tab" id="t1" aria-selected="true" aria-controls="rank">Meilleurs profils</button>
+      <button role="tab" id="t2" aria-selected="false" aria-controls="sim">Simulateur</button>
+    </nav>
+    <section class="card">
+      <label for="offer">Offre d’emploi</label>
+      <select id="offer"></select>
+      <ul id="needs" class="chips" aria-label="Compétences demandées"></ul>
+      <p id="terms" class="muted"></p>
+    </section>
+    <section id="rank" class="card" role="tabpanel" aria-labelledby="t1">
+      <table>
+        <thead><tr><th>Profil</th><th>Score</th><th>Classe</th><th>Compétences</th><th><span class="muted"></span></th></tr></thead>
+        <tbody id="list"></tbody>
+      </table>
+    </section>
+    <section id="sim" role="tabpanel" aria-labelledby="t2" hidden>
+      <div class="row">
+        <div class="card">
+          <label for="seeker">Profil</label>
+          <select id="seeker"></select>
+          <p id="about" class="muted"></p>
+          <strong>Compétences du profil</strong>
+          <p class="muted">Décochez une compétence : le score est recalculé par l’API.</p>
+          <div id="skills" class="skills"></div>
+        </div>
+        <div class="card" aria-live="polite">
+          <div class="big" id="score"></div>
+          <span id="class" class="tag"></span>
+          <div id="parts" class="parts"></div>
+          <p id="why"></p>
+        </div>
+      </div>
+    </section>
+    <p class="muted">Le score est une aide : la décision revient au conseiller.</p>
+  </div>
+  <p id="model" class="muted"></p>
+</main>
+<script>
+const $ = (id) => document.getElementById(id);
+const PARTS = { coverage: "Compétences", level: "Niveau", experience: "Expérience", education: "Formation", location: "Localisation" };
+let apiKey = "", offers = [], seekers = [], threshold = null, request = 0;
+
+function el(tag, text, cls) {
+  const node = document.createElement(tag);
+  if (text !== undefined) node.textContent = text;
+  if (cls) node.className = cls;
+  return node;
+}
+const fixed = (value) => value.toFixed(3).replace(".", ",");
+function bar(value) {
+  const box = el("div", undefined, "bar"), fill = el("i");
+  fill.style.width = `${Math.round(value * 100)}%`;
+  box.append(fill);
+  return box;
+}
+function showClass(node, strong) {
+  node.textContent = strong ? "Adéquation forte" : "Adéquation faible";
+  node.className = `tag ${strong ? "forte" : "faible"}`;
+  return node;
+}
+function fail(message) { $("error").textContent = message; $("error").hidden = !message; }
+
+async function api(path, body) {
+  const options = { headers: { "X-API-Key": apiKey } };
+  if (body) {
+    options.method = "POST";
+    options.headers["Content-Type"] = "application/json";
+    options.body = JSON.stringify(body);
+  }
+  let response;
+  try { response = await fetch(path, options); }
+  catch { throw new Error("L’API ne répond pas. Vérifiez qu’elle est démarrée."); }
+  const data = await response.json();
+  if (!response.ok) throw new Error(`Erreur ${response.status} : ${data.error?.message ?? "requête refusée"}`);
+  return data;
+}
+async function all(path) {
+  const items = [];
+  for (;;) {
+    const page = await api(`${path}?limit=200&offset=${items.length}`);
+    items.push(...page.items);
+    if (!page.items.length || items.length >= page.total) return items;
+  }
+}
+const guard = (action) => async (...args) => {
+  try { fail(""); await action(...args); } catch (error) { fail(error.message); }
+};
+const offer = () => offers.find((o) => o.id === $("offer").value);
+const seeker = () => seekers.find((s) => s.id === $("seeker").value);
+
+const connect = guard(async () => {
+  apiKey = $("key").value.trim();
+  if (!apiKey) throw new Error("Saisissez une clé d’API.");
+  [offers, seekers] = await Promise.all([all("/offers"), all("/seekers")]);
+  if (!offers.length || !seekers.length) throw new Error("La base est vide. Lancez make seed, puis reconnectez-vous.");
+  $("offer").replaceChildren(...offers.map((o) => new Option(`${o.id} : ${o.title}, ${o.region}`, o.id)));
+  const probe = await api("/predict", { offer: offers[0], seeker: seekers[0] });
+  threshold = probe.threshold;
+  $("hint").hidden = true;
+  $("app").hidden = false;
+  await changeOffer();
+});
+
+const changeOffer = guard(async () => {
+  const current = offer();
+  $("needs").replaceChildren(...current.requirements.map((r) =>
+    el("li", `${r.skill}, niveau ${r.min_level}${r.required ? " (obligatoire)" : ""}`)));
+  $("terms").textContent = `Expérience demandée : ${current.min_experience_years} an(s). Télétravail : ${current.remote_ok ? "oui" : "non"}.`;
+  const same = seekers.filter((s) => s.metier === current.metier);
+  const pool = same.length ? same : seekers;
+  $("seeker").replaceChildren(...pool.map((s) => new Option(`${s.id} : ${s.metier}, ${s.region}`, s.id)));
+  const data = await api(`/offers/${encodeURIComponent(current.id)}/matches?k=10`);
+  if (offer().id !== current.id) return;
+  $("list").replaceChildren(...data.results.map(line));
+  changeSeeker();
+});
+
+function line(result) {
+  const row = el("tr"), score = el("td"), chips = el("ul", undefined, "chips"), last = el("td");
+  score.append(el("span", fixed(result.score), "score"), bar(result.score));
+  const tag = el("td");
+  tag.append(showClass(el("span"), result.score >= threshold));
+  result.matched.forEach((s) => chips.append(el("li", `✓ ${s}`, "ok")));
+  result.missing.forEach((s) => chips.append(el("li", `✗ ${s}`, "no")));
+  const skills = el("td");
+  skills.append(chips);
+  const open = el("button", "Détail");
+  open.setAttribute("aria-label", `Détail du profil ${result.seeker_id}`);
+  open.onclick = () => {
+    if (![...$("seeker").options].some((o) => o.value === result.seeker_id)) $("seeker").add(new Option(result.seeker_id, result.seeker_id));
+    $("seeker").value = result.seeker_id;
+    changeSeeker();
+    tab(false);
+  };
+  last.append(open);
+  row.append(el("td", result.seeker_id), score, tag, skills, last);
+  return row;
+}
+
+function changeSeeker() {
+  const s = seeker();
+  $("about").textContent = `${String(s.experience_years).replace(".", ",")} an(s) d’expérience, formation niveau ${s.education_level}, ${s.region}${s.mobile ? ", mobile" : ""}.`;
+  $("skills").replaceChildren(...s.skills.map((skill, i) => {
+    const label = el("label"), box = el("input");
+    box.type = "checkbox"; box.checked = true; box.value = i; box.onchange = predict;
+    label.append(box, el("span", `${skill.name}, niveau ${skill.level}`));
+    return label;
+  }));
+  return predict();
+}
+
+const predict = guard(async () => {
+  const turn = ++request, s = seeker();
+  const kept = [...$("skills").querySelectorAll("input:checked")].map((b) => s.skills[b.value]);
+  if (!kept.length) throw new Error("Gardez au moins une compétence.");
+  const result = await api("/predict", { offer: offer(), seeker: { ...s, skills: kept } });
+  if (turn !== request) return;
+  $("score").textContent = fixed(result.score);
+  showClass($("class"), result.prediction === "adequation_forte");
+  $("parts").replaceChildren(...Object.entries(PARTS).flatMap(([key, name]) =>
+    [el("span", name), bar(result.breakdown[key]), el("b", fixed(result.breakdown[key]))]));
+  $("why").textContent = result.explanation;
+});
+
+function tab(first) {
+  $("rank").hidden = !first; $("sim").hidden = first;
+  $("t1").setAttribute("aria-selected", first); $("t2").setAttribute("aria-selected", !first);
+}
+$("t1").onclick = () => tab(true);
+$("t2").onclick = () => tab(false);
+$("offer").onchange = changeOffer;
+$("seeker").onchange = changeSeeker;
+$("auth").onsubmit = (event) => { event.preventDefault(); connect(); };
+fetch("/health").then((r) => r.json()).then((h) => {
+  $("model").textContent = `Modèle en service : ${h.model_source}, run MLflow ${h.model_run_id}`;
+}).catch(() => {});
+if (["localhost", "127.0.0.1"].includes(location.hostname)) { $("key").value = "dev-reader"; connect(); }
+</script>
+</body>
+</html>
