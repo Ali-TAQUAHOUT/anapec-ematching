@@ -1,80 +1,115 @@
-# ANAPEC e-matching : prototype de rapprochement explicable
+# ANAPEC e-matching
 
-Prototype d'une solution d'e-matching entre **offres d'emploi** et **chercheurs
-d'emploi** (profils structurés), inspiré du CPS de l'appel d'offres n°13/2026 de
-l'ANAPEC. Projet du cours « Déploiement des systèmes intelligents » : le cœur
-métier est volontairement petit, l'effort porte sur la chaîne qualité et
-déploiement (ruff, black, pytest, SonarQube, MLflow, JMeter, GitHub Actions, Azure,
-Prometheus, Grafana).
+[Version française](README.fr.md)
 
-> Ce n'est **pas** la solution du marché (20 mois, 8 phases, SLA 99,5 %). C'est un
-> prototype du moteur de rapprochement, de son intégration par API et de son
-> cycle de vie. Les données sont **synthétiques**, et les jugements de pertinence
-> sont **simulés** : voir `docs/rapport.md`, section Limites.
+**Matches job seekers with job offers, explains every score, and refuses to ship a model that is worse or too slow.**
 
-## Ce que fait le système
+![Removing skills from a profile: the score and its explanation change at once](docs/images/simulateur.gif)
 
-- Reçoit des offres et des profils par API (ou par import en masse depuis le SI).
-- Classe les profils pour une offre, ou les offres pour un profil, avec un **score
-  expliqué** (compétences trouvées, manquantes, écarts de niveau, expérience).
-- Garde l'**humain décisionnaire** : seul un conseiller enregistre une décision, avec
-  un motif pour écarter. L'administrateur ne peut pas décider.
-- Ne contient **aucun attribut sensible** (âge, sexe, nationalité…) : ils ne
-  peuvent donc pas entrer dans le score.
-- Se supervise : latences par route, dérive de la distribution des scores (PSI),
-  journal d'audit sans donnée personnelle, effacement d'un profil.
+*The simulator: remove a skill and the score is explained again. Synthetic data, interface in French.*
 
-## Démarrage rapide
+A prototype inspired by a tender from ANAPEC, the Moroccan employment agency. It is not the agency's solution, and it has no link with it.
+
+## An explained score
+
+| Part | Weight |
+|---|---:|
+| Skills asked and found | 35% |
+| Level of these skills | 25% |
+| Experience | 15% |
+| Location | 15% |
+| Education | 10% |
+
+A missing mandatory skill lowers the total. **Age, sex and nationality are not in the data**, so they cannot enter the score. Only an employment counsellor can record a decision, with a reason when a profile is rejected.
+
+## Results
+
+Six configurations were compared with MLflow:
+
+| Method | nDCG, quality of the ranking | F1 |
+|---|---:|---:|
+| Baseline (Jaccard) | 0.473 | |
+| Skills only | 0.573 | |
+| **Expert weights, kept** | **0.758** | **0.757** |
+| Best of 1,001 weightings | 0.762 | 0.778 |
+| Logistic regression | 0.748 | 0.793 |
+| Random forest | 0.715 | 0.833 |
+
+The expert weights were kept: the best weighting gains almost nothing, and the random forest ranks worse and cannot explain its scores part by part.
+
+With 100 users at once, one bottleneck was found and fixed:
+
+| | Before | After |
+|---|---:|---:|
+| 95% of requests answered within | 1,056 ms | **562 ms** |
+| Requests per second | 136 | **227** |
+
+**These figures come from synthetic data:** 300 profiles, 40 offers, and relevance simulated by a rule close to the score. They show that the chain works, not how it would do with real job seekers.
+
+## A delivery that can say no
+
+```mermaid
+flowchart LR
+  A[Push] --> B[Ruff, Black]
+  A --> C[115 tests<br>85% coverage at least]
+  B --> D[SonarQube]
+  C --> D
+  D --> E{Model better than<br>the baseline?}
+  E -- yes --> F{Fast enough<br>with JMeter?}
+  F -- yes --> G[Azure, then<br>smoke tests]
+  E -- no --> X[Stopped]
+  F -- no --> X
+```
+
+The pipeline is in [`ci-cd.yml`](.github/workflows/ci-cd.yml). The package tested by JMeter is the one sent to Azure. The history of the repository keeps eight experiments that break a rule on purpose, such as an unused import, a wrong assertion or a limit set too strictly.
+
+Once running, the service exposes its response times and the drift of its scores to Prometheus and Grafana.
+
+## Start
+
+Python 3.11 or later:
 
 ```bash
 python -m venv .venv && source .venv/bin/activate
-make install            # pip install -e ".[dev]"
-make ci                 # ruff + black --check + pytest (couverture) + MLflow
-make run                # API sur http://localhost:8000 (documentation : /docs)
-make seed               # dans un autre terminal : charge le jeu de données
+make install
+make run        # http://localhost:8000/ui
+make seed       # in another terminal: loads the synthetic data
 ```
 
-Clés d'API de développement (mode `EMATCHING_ENV=dev` uniquement) :
-`dev-reader`, `dev-counselor`, `dev-admin`, à passer dans l'en-tête `X-API-Key`.
-**En production, les clés sont obligatoires** (`.env.example`).
+Enter the key `dev-counselor` in the page. This key only works in development. The API is documented on http://localhost:8000/docs:
 
 ```bash
 curl -H "X-API-Key: dev-reader" "localhost:8000/offers/O001/matches?k=3"
 ```
 
-## Les outils du cours
+![Best profiles for an offer, with the skills found and missing](docs/images/classement.png)
 
-| Outil | Fichiers | Commande |
-|---|---|---|
-| **black** (format) et **ruff** (lint, sécurité) | `pyproject.toml`, `.pre-commit-config.yaml` | `make lint`, `make format` |
-| **pytest** + couverture (seuil 85 %) | `tests/`, `pyproject.toml` | `make test` |
-| **SonarQube** | `sonar-project.properties`, `docker-compose.yml` | `make sonar` |
-| **MLflow** (runs, registre, porte de validation) | `scripts/track_experiments.py` | `make track`, `make mlflow-ui` |
-| **JMeter** | `performance/` (TP), `loadtest/` (scénarios complémentaires) | `make jmeter` |
-| **CI/CD** (GitHub Actions vers Azure) | `.github/workflows/ci-cd.yml` | automatique au push |
-| **Prometheus et Grafana** | `monitoring/` | `make monitoring-up`, `make traffic` |
-| **Docker** | `Dockerfile`, `docker-compose.yml` | `make docker` |
+## Built with
 
-## Organisation
+FastAPI, SQLite, MLflow, JMeter, SonarQube, GitHub Actions, Azure, Prometheus, Grafana and Docker.
 
+| Folder | Content |
+|---|---|
+| `src/ematching/` | Score, matching, API, security and monitoring |
+| `scripts/` | Data, MLflow comparison and release package |
+| `performance/`, `loadtest/` | JMeter plans and measured results |
+| `monitoring/` | Prometheus, Grafana dashboard and alerts |
+| `tests/` | 115 tests, 99% of the code covered |
+| `docs/` | Project report, in French |
+
+## Limits
+
+- Real judgments from counsellors are needed to know its true quality.
+- The skills dictionary is small, and is not the European ESCO reference.
+- SQLite suits a prototype. A real service would need PostgreSQL.
+- Load was measured on a shared machine with 2 cores, not on Azure.
+
+## Tests
+
+```bash
+make ci     # style, tests, coverage and model comparison
 ```
-src/ematching/   scoring.py (score), matching.py, tuning.py, monitoring.py, api.py,
-                 routes_*.py, store.py (SQLite), security.py, taxonomy.py
-scripts/         gen_dataset.py, track_experiments.py, make_jmx.py, seed_api.py
-tests/           113 tests
-performance/     plan JMeter du TP et décision automatique
-monitoring/      Prometheus, tableau de bord et alertes Grafana
-loadtest/        plans JMeter, outil de secours, résultats mesurés
-models/          poids du score et scores de référence (produits par MLflow)
-docs/            rapport.md (rapport du projet), GUIDE_AR.md (mise en route pas à pas)
-```
 
-## Ce qui a été exécuté, et ce qui ne l'a pas été
+## Context
 
-Exécuté : `ruff`, `black --check`, `pytest` (113 tests, couverture 99 %), la chaîne MLflow
-et ses portes, le package de production avec ses smoke tests, le plan JMeter du TP (en
-local), toutes les requêtes du tableau de bord sur un vrai serveur Prometheus, et
-`actionlint` sur les workflows.
-
-**Non exécuté** (demande vos comptes ou Docker) : SonarQube, GitHub Actions, déploiement
-Azure, affichage dans Grafana, image Docker. Voir `docs/GUIDE_AR.md`.
+Group project for the course "Deployment of intelligent systems", EMSI Marrakech, 2026/2027.
